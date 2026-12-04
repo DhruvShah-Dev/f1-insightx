@@ -2,12 +2,12 @@
   "build_version": "race-analysis-v1",
   "confidence_distribution": {
     "max": 1.0,
-    "mean": 0.774,
+    "mean": 0.768,
     "min": 0.35,
     "tier": "moderate"
   },
-  "generated_at": "2026-11-12T14:56:31Z",
-  "latest_race": "Brazilian Grand Prix",
+  "generated_at": "2026-12-04T02:59:53Z",
+  "latest_race": "Qatar Grand Prix",
   "missing_data_flags": {
     "drs_window": "proxy_only_no_exact_gap_feed",
     "dynamic_gap_feed": "missing",
@@ -18,22 +18,22 @@
     "track_status": "partial",
     "traffic_proxy": "proxy_no_exact_gap_feed"
   },
-  "races_generated": 20,
+  "races_generated": 22,
   "rows": {
-    "index": 20,
-    "links": 60,
+    "index": 22,
+    "links": 66,
     "neutralization_phases": 91,
-    "pace_evolution": 23590,
-    "pit_strategy": 836,
-    "position_changes": 440,
+    "pace_evolution": 25608,
+    "pit_strategy": 896,
+    "position_changes": 482,
     "position_swing_events": 3272,
     "position_timeline": 19586,
-    "stints": 1275,
-    "story_points": 77,
-    "summary": 20,
-    "track_status": 1221,
+    "stints": 1377,
+    "story_points": 81,
+    "summary": 22,
+    "track_status": 1329,
     "traffic_proxy": 19627,
-    "weather_context": 1221
+    "weather_context": 1329
   },
   "season_coverage": [
     2026

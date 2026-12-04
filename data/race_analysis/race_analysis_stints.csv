@@ -1274,3 +1274,105 @@ race_analysis_id,driver,team,stint_number,compound,start_lap,end_lap,stint_lengt
 2026-20-interlagos,VER,Red Bull Racing,2,SOFT,18,45,28,77.139,75.554,74.914,-0.2995,0.9,4.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
 2026-20-interlagos,VER,Red Bull Racing,3,SOFT,46,62,17,76.476,73.648,73.131,0.0955,0.9,1.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
 2026-20-interlagos,VER,Red Bull Racing,4,INTERMEDIATE,63,71,9,87.39,85.026,84.293,-0.9489,0.65,2.0,medium,False,0.755,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,ALB,Williams,1,SOFT,1,1,1,,,,,0.35,,short,False,0.345,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,ALO,Aston Martin,1,SOFT,1,19,19,102.035,100.009,99.208,0.1714,0.9,16.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,ALO,Aston Martin,2,MEDIUM,20,49,30,109.727,100.211,98.56,-1.5754,0.9,16.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,ANT,Mercedes,1,MEDIUM,1,19,19,100.316,98.518,97.486,0.1839,0.9,4.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,ANT,Mercedes,2,SOFT,20,50,31,108.278,97.457,96.235,-1.7474,0.9,9.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,BEA,Haas F1 Team,1,MEDIUM,1,19,19,101.639,99.242,98.791,0.186,0.9,15.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,BEA,Haas F1 Team,2,SOFT,20,50,31,108.314,98.184,97.312,-1.605,0.9,10.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,BOR,Audi,1,SOFT,1,19,19,100.751,98.816,97.764,0.1034,0.9,12.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,BOR,Audi,2,MEDIUM,20,50,31,108.851,98.372,97.087,-1.692,0.9,15.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,BOT,Cadillac,1,SOFT,1,19,19,103.368,100.656,100.122,0.2859,0.9,18.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,BOT,Cadillac,2,MEDIUM,20,20,1,153.572,153.572,153.572,,0.35,18.0,short,False,0.345,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,BOT,Cadillac,3,SOFT,21,50,30,107.139,100.076,98.443,-1.1872,0.9,2.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,COL,Alpine,1,SOFT,1,19,19,100.692,98.784,97.987,0.178,0.9,11.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,COL,Alpine,2,MEDIUM,20,50,31,108.221,97.527,96.207,-1.7271,0.9,6.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,GAS,Alpine,1,SOFT,1,19,19,100.384,98.651,97.905,0.2149,0.9,6.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,GAS,Alpine,2,MEDIUM,20,50,31,108.251,97.671,96.057,-1.7488,0.9,8.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,HAD,Red Bull Racing,1,SOFT,1,19,19,100.133,98.868,97.489,0.1842,0.9,2.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,HAD,Red Bull Racing,2,MEDIUM,20,26,7,148.297,153.465,114.059,-5.4691,0.583,17.0,short,False,0.708,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,HAD,Red Bull Racing,3,SOFT,27,50,24,98.164,96.626,95.944,-0.3727,0.9,1.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,HAM,Ferrari,1,SOFT,1,20,20,102.841,98.84,97.765,0.8384,0.9,17.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,HAM,Ferrari,2,MEDIUM,21,50,30,107.198,97.405,96.452,-1.6562,0.9,2.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,HUL,Audi,1,SOFT,1,19,19,101.183,99.072,98.121,0.1287,0.9,14.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,HUL,Audi,2,MEDIUM,20,50,31,108.396,98.023,97.038,-1.6828,0.9,12.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,LAW,Racing Bulls,1,MEDIUM,1,1,1,,,,,0.35,,short,False,0.345,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,LAW,Racing Bulls,2,SOFT,2,50,49,102.823,98.821,95.591,-0.2195,0.9,1.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,LEC,Ferrari,1,SOFT,1,19,19,100.67,98.629,97.789,0.2117,0.9,10.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,LEC,Ferrari,2,MEDIUM,20,50,31,108.221,97.709,96.601,-1.7131,0.9,6.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,LIN,Racing Bulls,1,SOFT,1,19,19,100.356,98.808,97.883,0.2105,0.9,5.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,LIN,Racing Bulls,2,MEDIUM,20,20,1,,,,,0.35,,short,False,0.345,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,NOR,McLaren,1,SOFT,1,19,19,100.437,99.131,97.043,0.1755,0.9,7.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,NOR,McLaren,2,MEDIUM,20,50,31,108.142,97.537,96.182,-1.7498,0.9,5.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,PER,Cadillac,1,SOFT,1,17,17,100.601,99.915,99.296,-0.2627,0.9,8.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,PIA,McLaren,1,SOFT,1,19,19,100.646,98.692,97.333,0.1886,0.9,9.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,PIA,McLaren,2,MEDIUM,20,50,31,108.039,97.33,96.334,-1.7471,0.9,4.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,RUS,Mercedes,1,SOFT,1,19,19,100.168,98.781,97.711,0.203,0.9,3.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,RUS,Mercedes,2,MEDIUM,20,50,31,108.711,97.736,96.331,-1.6976,0.9,14.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,SAI,Williams,1,SOFT,1,19,19,100.785,98.896,98.267,0.1493,0.9,13.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,SAI,Williams,2,MEDIUM,20,50,31,108.325,97.651,96.716,-1.7145,0.9,11.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,STR,Aston Martin,1,SOFT,1,20,20,105.061,101.031,100.331,0.6996,0.9,19.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,STR,Aston Martin,2,MEDIUM,21,50,30,107.571,99.958,98.805,-1.3007,0.9,3.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,VER,Red Bull Racing,1,SOFT,1,19,19,99.879,98.725,97.933,0.1282,0.9,1.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-21-vegas,VER,Red Bull Racing,2,MEDIUM,20,50,31,108.463,97.471,96.45,-1.7948,0.9,13.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,ALB,Williams,1,MEDIUM,1,16,16,93.003,91.653,90.9,-0.0371,0.883,16.0,medium,False,0.918,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,ALB,Williams,2,HARD,17,33,17,92.335,90.723,89.546,-0.1986,0.9,17.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,ALB,Williams,3,HARD,34,55,22,90.809,89.018,88.498,-0.4358,0.9,16.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,ALO,Aston Martin,1,MEDIUM,1,18,18,92.53,91.334,90.673,-0.0568,0.9,15.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,ALO,Aston Martin,2,MEDIUM,19,34,16,91.578,89.963,89.309,-0.4081,0.883,16.0,medium,False,0.918,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,ANT,Mercedes,1,MEDIUM,1,11,11,89.334,88.154,87.662,0.4343,0.717,2.0,medium,False,0.802,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,ANT,Mercedes,2,HARD,12,35,24,89.037,87.662,86.962,-0.251,0.9,1.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,ANT,Mercedes,3,HARD,36,57,22,87.229,86.108,85.407,-0.2619,0.9,1.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,BEA,Haas F1 Team,1,MEDIUM,1,13,13,92.053,90.369,90.062,0.2281,0.783,12.0,medium,False,0.848,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,BEA,Haas F1 Team,2,MEDIUM,14,31,18,91.145,89.737,88.588,-0.2899,0.9,13.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,BEA,Haas F1 Team,3,HARD,32,56,25,89.302,88.367,87.744,-0.2116,0.9,10.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,BOR,Audi,1,MEDIUM,1,9,9,91.59,90.422,90.024,-0.1299,0.65,10.0,medium,False,0.755,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,BOR,Audi,2,HARD,10,30,21,91.402,89.611,89.294,-0.3615,0.9,14.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,BOR,Audi,3,MEDIUM,31,56,26,89.372,88.387,87.928,-0.2311,0.9,11.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,BOT,Cadillac,1,MEDIUM,1,9,9,93.508,92.308,91.422,-0.2238,0.65,18.0,medium,False,0.755,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,BOT,Cadillac,2,HARD,10,30,21,93.824,92.023,90.563,-0.2761,0.9,19.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,BOT,Cadillac,3,HARD,31,54,24,93.46,91.914,90.572,-0.2472,0.9,18.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,COL,Alpine,1,HARD,1,27,27,91.071,90.506,89.482,-0.0841,0.9,9.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,COL,Alpine,2,HARD,28,46,19,90.551,88.715,88.469,-0.4054,0.9,8.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,COL,Alpine,3,MEDIUM,47,56,10,90.607,88.172,86.722,-1.2111,0.683,15.0,medium,False,0.778,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,GAS,Alpine,1,MEDIUM,1,14,14,92.471,90.878,90.457,0.0942,0.817,14.0,medium,False,0.872,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,GAS,Alpine,2,HARD,15,41,27,90.547,89.489,88.514,-0.2051,0.9,7.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,GAS,Alpine,3,HARD,42,56,15,89.684,87.835,87.292,-0.5882,0.85,12.0,medium,False,0.895,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,HAD,Red Bull Racing,1,MEDIUM,1,11,11,91.002,89.615,88.634,0.6247,0.717,8.0,medium,False,0.802,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,HAD,Red Bull Racing,2,HARD,12,31,20,90.616,88.765,87.207,-0.415,0.9,9.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,HAD,Red Bull Racing,3,HARD,32,57,26,87.954,86.97,86.406,-0.2411,0.9,4.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,HAM,Ferrari,1,MEDIUM,1,16,16,90.804,89.596,88.855,0.1033,0.883,5.0,medium,False,0.918,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,HAM,Ferrari,2,HARD,17,37,21,89.456,88.037,87.614,-0.2529,0.9,4.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,HAM,Ferrari,3,HARD,38,57,20,88.305,87.183,86.693,-0.3106,0.9,7.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,HUL,Audi,1,MEDIUM,1,10,10,92.138,91.029,90.539,-0.1602,0.683,13.0,medium,False,0.778,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,HUL,Audi,2,HARD,11,37,27,90.772,89.443,88.48,-0.2464,0.9,10.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,HUL,Audi,3,MEDIUM,38,56,19,89.709,88.378,87.533,-0.248,0.9,13.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,LAW,Racing Bulls,1,MEDIUM,1,16,16,91.631,90.355,89.892,0.1115,0.883,11.0,medium,False,0.918,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,LAW,Racing Bulls,2,HARD,17,31,15,91.12,89.313,88.77,-0.4938,0.817,12.0,medium,False,0.872,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,LAW,Racing Bulls,3,HARD,32,56,25,89.199,88.303,87.296,-0.2313,0.9,9.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,LEC,Ferrari,1,MEDIUM,1,15,15,90.862,89.586,88.503,0.114,0.85,7.0,medium,False,0.895,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,LEC,Ferrari,2,HARD,16,30,15,90.923,88.299,87.7,-0.7071,0.817,11.0,medium,False,0.872,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,LEC,Ferrari,3,HARD,31,57,27,87.885,87.002,86.471,-0.1984,0.9,3.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,LIN,Racing Bulls,1,MEDIUM,1,12,12,94.01,91.334,90.561,0.3361,0.75,21.0,medium,False,0.825,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,NOR,McLaren,1,MEDIUM,1,11,11,90.811,89.594,88.865,0.4284,0.717,6.0,medium,False,0.802,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,NOR,McLaren,2,HARD,12,38,27,89.091,88.077,87.476,-0.1535,0.9,2.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,NOR,McLaren,3,MEDIUM,39,57,19,88.077,86.986,86.171,-0.312,0.9,5.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,PER,Cadillac,1,HARD,1,21,21,93.74,92.571,91.945,-0.0127,0.9,19.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,PER,Cadillac,2,HARD,22,45,24,92.491,91.113,90.064,-0.09,0.9,18.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,PER,Cadillac,3,MEDIUM,46,55,10,92.017,89.407,88.557,-1.1126,0.683,17.0,medium,False,0.778,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,PIA,McLaren,1,MEDIUM,1,11,11,89.9,88.835,88.645,0.3677,0.717,3.0,medium,False,0.802,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,PIA,McLaren,2,HARD,12,33,22,89.475,88.165,87.671,-0.2496,0.9,5.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,PIA,McLaren,3,MEDIUM,34,57,24,88.094,87.195,86.533,-0.2131,0.9,6.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,RUS,Mercedes,1,MEDIUM,1,11,11,89.164,88.209,87.854,0.4237,0.717,1.0,medium,False,0.802,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,RUS,Mercedes,2,HARD,12,34,23,89.19,88.175,86.852,-0.1775,0.9,3.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,RUS,Mercedes,3,HARD,35,57,23,88.603,87.34,86.444,-0.2933,0.9,8.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,SAI,Williams,1,MEDIUM,1,11,11,93.357,91.299,90.887,0.3592,0.717,17.0,medium,False,0.802,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,SAI,Williams,2,HARD,12,31,20,91.468,89.965,89.547,-0.2728,0.9,15.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,SAI,Williams,3,HARD,32,56,25,90.425,89.103,88.539,-0.2613,0.9,14.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,STR,Aston Martin,1,MEDIUM,1,8,8,93.779,92.225,91.67,-0.3324,0.617,20.0,short,False,0.732,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,STR,Aston Martin,2,MEDIUM,9,24,16,94.961,92.391,90.214,-0.4409,0.883,20.0,medium,False,0.918,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,STR,Aston Martin,3,HARD,25,25,1,177.316,177.316,177.316,,0.35,19.0,short,False,0.345,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,VER,Red Bull Racing,1,MEDIUM,1,11,11,90.198,88.974,88.553,0.3038,0.717,4.0,medium,False,0.802,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,VER,Red Bull Racing,2,HARD,12,31,20,89.868,88.538,87.666,-0.2417,0.9,6.0,medium,False,0.93,Timing-derived; traffic and gaps are not directly measured.
+2026-22-losail,VER,Red Bull Racing,3,HARD,32,57,26,87.822,87.086,86.142,-0.2124,0.9,2.0,long,False,0.93,Timing-derived; traffic and gaps are not directly measured.

@@ -15,6 +15,9 @@ def load_staged_session_frames(settings) -> tuple[pd.DataFrame, pd.DataFrame, pd
     result_frames: list[pd.DataFrame] = []
 
     for session_dir in staged_session_directories(settings):
+        manifest_path = session_dir / "session_manifest.json"
+        if manifest_path.exists() and json.loads(manifest_path.read_text(encoding="utf-8")).get("status") != "complete":
+            continue
         summary = read_csv_or_empty(session_dir / "session_summary.csv")
         if not summary.empty:
             session_summaries.append(summary)

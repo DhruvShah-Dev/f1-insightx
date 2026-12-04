@@ -835,3 +835,63 @@ race_analysis_id,driver,team,pit_stop_number,pit_lap,compound_from,compound_to,s
 2026-20-interlagos,VER,Red Bull Racing,1,17,INTERMEDIATE,SOFT,17,,,,15.084,pit-cycle unknown,low,2.816,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
 2026-20-interlagos,VER,Red Bull Racing,2,45,SOFT,SOFT,28,,,,0.0,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
 2026-20-interlagos,VER,Red Bull Racing,3,62,SOFT,INTERMEDIATE,17,,,,19.203,pit-cycle unknown,low,7.702,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,ALO,Aston Martin,1,19,SOFT,MEDIUM,19,,,,78.765,pit-cycle unknown,low,51.676,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,ANT,Mercedes,1,19,MEDIUM,SOFT,19,,,,87.239,pit-cycle unknown,low,61.793,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,BEA,Haas F1 Team,1,19,MEDIUM,SOFT,19,,,,84.359,pit-cycle unknown,low,55.666,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,BOR,Audi,1,19,SOFT,MEDIUM,19,,,,83.181,pit-cycle unknown,low,60.267,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,BOT,Cadillac,1,19,SOFT,MEDIUM,19,,,,68.356,pit-cycle unknown,low,34.918,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,BOT,Cadillac,2,20,MEDIUM,SOFT,1,,,,93.321,pit-cycle unknown,low,40.171,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,COL,Alpine,1,19,SOFT,MEDIUM,19,,,,85.914,pit-cycle unknown,low,60.669,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,GAS,Alpine,1,19,SOFT,MEDIUM,19,,,,88.249,pit-cycle unknown,low,64.295,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,HAD,Red Bull Racing,1,19,SOFT,MEDIUM,19,,,,86.832,pit-cycle unknown,low,64.254,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,HAD,Red Bull Racing,2,26,MEDIUM,SOFT,7,,,,15.79,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,HAM,Ferrari,1,20,SOFT,MEDIUM,20,,,,109.167,pit-cycle unknown,low,53.888,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,HUL,Audi,1,19,SOFT,MEDIUM,19,,,,86.778,pit-cycle unknown,low,61.438,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,LAW,Racing Bulls,1,1,MEDIUM,SOFT,1,,,,,pit-cycle unknown,low,,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,LEC,Ferrari,1,19,SOFT,MEDIUM,19,,,,88.045,pit-cycle unknown,low,61.004,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,LIN,Racing Bulls,1,19,SOFT,MEDIUM,19,,,,,pit-cycle unknown,low,,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,NOR,McLaren,1,19,SOFT,MEDIUM,19,,,,85.182,pit-cycle unknown,low,60.863,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,PIA,McLaren,1,19,SOFT,MEDIUM,19,,,,90.028,pit-cycle unknown,low,61.764,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,RUS,Mercedes,1,19,SOFT,MEDIUM,19,,,,87.637,pit-cycle unknown,low,64.091,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,SAI,Williams,1,19,SOFT,MEDIUM,19,,,,84.758,pit-cycle unknown,low,61.204,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,STR,Aston Martin,1,20,SOFT,MEDIUM,20,,,,89.639,pit-cycle unknown,low,51.675,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-21-vegas,VER,Red Bull Racing,1,19,SOFT,MEDIUM,19,,,,82.486,pit-cycle unknown,low,64.419,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,ALB,Williams,1,16,MEDIUM,HARD,16,,,,3.675,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,ALB,Williams,2,33,HARD,HARD,17,,,,8.745,pit-cycle unknown,low,1.617,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,ALO,Aston Martin,1,18,MEDIUM,MEDIUM,18,,,,3.35,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,ANT,Mercedes,1,11,MEDIUM,HARD,11,,,,13.816,pit-cycle unknown,low,1.954,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,ANT,Mercedes,2,35,HARD,HARD,24,,,,1.525,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,BEA,Haas F1 Team,1,13,MEDIUM,MEDIUM,13,,,,5.122,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,BEA,Haas F1 Team,2,31,MEDIUM,HARD,18,,,,2.601,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,BOR,Audi,1,9,MEDIUM,HARD,9,,,,15.716,pit-cycle unknown,low,10.338,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,BOR,Audi,2,30,HARD,MEDIUM,21,,,,3.913,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,BOT,Cadillac,1,9,MEDIUM,HARD,9,,,,15.334,pit-cycle unknown,low,10.665,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,BOT,Cadillac,2,30,HARD,HARD,21,,,,4.594,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,COL,Alpine,1,27,HARD,HARD,27,,,,3.615,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,COL,Alpine,2,46,HARD,MEDIUM,19,,,,1.054,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,GAS,Alpine,1,14,MEDIUM,HARD,14,,,,8.296,pit-cycle unknown,low,1.832,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,GAS,Alpine,2,41,HARD,HARD,27,,,,1.222,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,HAD,Red Bull Racing,1,11,MEDIUM,HARD,11,,,,15.289,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,HAD,Red Bull Racing,2,31,HARD,HARD,20,,,,4.824,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,HAM,Ferrari,1,16,MEDIUM,HARD,16,,,,5.153,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,HAM,Ferrari,2,37,HARD,HARD,21,,,,4.136,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,HUL,Audi,1,10,MEDIUM,HARD,10,,,,5.627,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,HUL,Audi,2,37,HARD,MEDIUM,27,,,,1.871,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,LAW,Racing Bulls,1,16,MEDIUM,HARD,16,,,,5.375,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,LAW,Racing Bulls,2,31,HARD,HARD,15,,,,2.975,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,LEC,Ferrari,1,15,MEDIUM,HARD,15,,,,5.456,pit-cycle unknown,low,0.274,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,LEC,Ferrari,2,30,HARD,HARD,15,,,,5.238,pit-cycle unknown,low,0.565,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,NOR,McLaren,1,11,MEDIUM,HARD,11,,,,14.617,pit-cycle unknown,low,0.982,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,NOR,McLaren,2,38,HARD,MEDIUM,27,,,,3.553,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,PER,Cadillac,1,21,HARD,HARD,21,,,,3.765,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,PER,Cadillac,2,45,HARD,MEDIUM,24,,,,3.692,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,PIA,McLaren,1,11,MEDIUM,HARD,11,,,,11.584,pit-cycle unknown,low,0.609,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,PIA,McLaren,2,33,HARD,MEDIUM,22,,,,3.161,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,RUS,Mercedes,1,11,MEDIUM,HARD,11,,,,10.495,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,RUS,Mercedes,2,34,HARD,HARD,23,,,,3.669,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,SAI,Williams,1,11,MEDIUM,HARD,11,,,,16.473,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,SAI,Williams,2,31,HARD,HARD,20,,,,3.867,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,STR,Aston Martin,1,8,MEDIUM,MEDIUM,8,,,,6.235,pit-cycle unknown,low,1.582,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,STR,Aston Martin,2,24,MEDIUM,HARD,16,,,,,pit-cycle unknown,low,,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,VER,Red Bull Racing,1,11,MEDIUM,HARD,11,,,,11.313,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-22-losail,VER,Red Bull Racing,2,31,HARD,HARD,20,,,,3.386,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.

@@ -1,9 +1,9 @@
 {
-  "buildVersion": "analytics_telemetry_traces_20261112T145620Z",
-  "generatedAt": "2026-11-12T14:56:20Z",
+  "buildVersion": "analytics_telemetry_traces_20261204T025933Z",
+  "generatedAt": "2026-12-04T02:59:33Z",
   "sessions": {
     "2026_01_FP3_Australian Grand Prix": {
-      "bytes": 33291,
+      "bytes": 33290,
       "drivers": 20,
       "event": "Australian Grand Prix",
       "file": "2026-01-fp3-australian-grand-prix-0ac4ec0651ab.json.gz",
@@ -15,7 +15,7 @@
       "tracePointCount": 96
     },
     "2026_01_Q_Australian Grand Prix": {
-      "bytes": 31688,
+      "bytes": 31685,
       "drivers": 19,
       "event": "Australian Grand Prix",
       "file": "2026-01-q-australian-grand-prix-4e79f4ec7fee.json.gz",
@@ -39,7 +39,7 @@
       "tracePointCount": 96
     },
     "2026_02_Q_Chinese Grand Prix": {
-      "bytes": 37309,
+      "bytes": 37310,
       "drivers": 22,
       "event": "Chinese Grand Prix",
       "file": "2026-02-q-chinese-grand-prix-9efe5764d4f7.json.gz",
@@ -63,7 +63,7 @@
       "tracePointCount": 96
     },
     "2026_02_SQ_Chinese Grand Prix": {
-      "bytes": 34772,
+      "bytes": 34769,
       "drivers": 21,
       "event": "Chinese Grand Prix",
       "file": "2026-02-sq-chinese-grand-prix-2ad506672ee0.json.gz",
@@ -75,7 +75,7 @@
       "tracePointCount": 96
     },
     "2026_02_S_Chinese Grand Prix": {
-      "bytes": 35442,
+      "bytes": 35443,
       "drivers": 22,
       "event": "Chinese Grand Prix",
       "file": "2026-02-s-chinese-grand-prix-25acd7accb3d.json.gz",
@@ -87,7 +87,7 @@
       "tracePointCount": 96
     },
     "2026_03_Q_Japanese Grand Prix": {
-      "bytes": 35544,
+      "bytes": 35543,
       "drivers": 22,
       "event": "Japanese Grand Prix",
       "file": "2026-03-q-japanese-grand-prix-359a94a6fd62.json.gz",
@@ -99,7 +99,7 @@
       "tracePointCount": 96
     },
     "2026_03_R_Japanese Grand Prix": {
-      "bytes": 37025,
+      "bytes": 37027,
       "drivers": 22,
       "event": "Japanese Grand Prix",
       "file": "2026-03-r-japanese-grand-prix-7f34daf7e18d.json.gz",
@@ -111,7 +111,7 @@
       "tracePointCount": 96
     },
     "2026_04_Q_Miami Grand Prix": {
-      "bytes": 36424,
+      "bytes": 36425,
       "drivers": 22,
       "event": "Miami Grand Prix",
       "file": "2026-04-q-miami-grand-prix-6a1e296ccb26.json.gz",
@@ -123,7 +123,7 @@
       "tracePointCount": 96
     },
     "2026_04_R_Miami Grand Prix": {
-      "bytes": 36480,
+      "bytes": 36479,
       "drivers": 22,
       "event": "Miami Grand Prix",
       "file": "2026-04-r-miami-grand-prix-d159378c1a8e.json.gz",
@@ -147,7 +147,7 @@
       "tracePointCount": 96
     },
     "2026_04_S_Miami Grand Prix": {
-      "bytes": 33505,
+      "bytes": 33506,
       "drivers": 20,
       "event": "Miami Grand Prix",
       "file": "2026-04-s-miami-grand-prix-bf7ca03f74ad.json.gz",
@@ -183,7 +183,7 @@
       "tracePointCount": 96
     },
     "2026_05_SQ_Canadian Grand Prix": {
-      "bytes": 33889,
+      "bytes": 33885,
       "drivers": 20,
       "event": "Canadian Grand Prix",
       "file": "2026-05-sq-canadian-grand-prix-fff664517eb1.json.gz",
@@ -195,7 +195,7 @@
       "tracePointCount": 96
     },
     "2026_05_S_Canadian Grand Prix": {
-      "bytes": 36808,
+      "bytes": 36809,
       "drivers": 22,
       "event": "Canadian Grand Prix",
       "file": "2026-05-s-canadian-grand-prix-404f2ab66caf.json.gz",
@@ -207,7 +207,7 @@
       "tracePointCount": 96
     },
     "2026_06_Q_Monaco Grand Prix": {
-      "bytes": 39659,
+      "bytes": 39660,
       "drivers": 22,
       "event": "Monaco Grand Prix",
       "file": "2026-06-q-monaco-grand-prix-1daf25327e50.json.gz",
@@ -219,7 +219,7 @@
       "tracePointCount": 96
     },
     "2026_06_R_Monaco Grand Prix": {
-      "bytes": 38447,
+      "bytes": 38448,
       "drivers": 21,
       "event": "Monaco Grand Prix",
       "file": "2026-06-r-monaco-grand-prix-b1708efb1f78.json.gz",
@@ -231,7 +231,7 @@
       "tracePointCount": 96
     },
     "2026_07_Q_Barcelona Grand Prix": {
-      "bytes": 37674,
+      "bytes": 37676,
       "drivers": 22,
       "event": "Barcelona Grand Prix",
       "file": "2026-07-q-barcelona-grand-prix-ae48ef083375.json.gz",
@@ -243,7 +243,7 @@
       "tracePointCount": 96
     },
     "2026_07_R_Barcelona Grand Prix": {
-      "bytes": 38899,
+      "bytes": 38900,
       "drivers": 22,
       "event": "Barcelona Grand Prix",
       "file": "2026-07-r-barcelona-grand-prix-deb350088984.json.gz",
@@ -255,7 +255,7 @@
       "tracePointCount": 96
     },
     "2026_08_Q_Austrian Grand Prix": {
-      "bytes": 38111,
+      "bytes": 38114,
       "drivers": 22,
       "event": "Austrian Grand Prix",
       "file": "2026-08-q-austrian-grand-prix-3b0f6adeaebc.json.gz",
@@ -267,7 +267,7 @@
       "tracePointCount": 96
     },
     "2026_08_R_Austrian Grand Prix": {
-      "bytes": 35847,
+      "bytes": 35849,
       "drivers": 21,
       "event": "Austrian Grand Prix",
       "file": "2026-08-r-austrian-grand-prix-0b6cc23fa058.json.gz",
@@ -303,7 +303,7 @@
       "tracePointCount": 96
     },
     "2026_09_SQ_British Grand Prix": {
-      "bytes": 35556,
+      "bytes": 35559,
       "drivers": 22,
       "event": "British Grand Prix",
       "file": "2026-09-sq-british-grand-prix-054e56650ffc.json.gz",
@@ -327,7 +327,7 @@
       "tracePointCount": 96
     },
     "2026_10_FP1_Belgian Grand Prix": {
-      "bytes": 35572,
+      "bytes": 35573,
       "drivers": 22,
       "event": "Belgian Grand Prix",
       "file": "2026-10-fp1-belgian-grand-prix-af688854b170.json.gz",
@@ -387,7 +387,7 @@
       "tracePointCount": 96
     },
     "2026_11_FP1_Hungarian Grand Prix": {
-      "bytes": 39634,
+      "bytes": 39633,
       "drivers": 22,
       "event": "Hungarian Grand Prix",
       "file": "2026-11-fp1-hungarian-grand-prix-c50a16a87958.json.gz",
@@ -399,7 +399,7 @@
       "tracePointCount": 96
     },
     "2026_11_FP2_Hungarian Grand Prix": {
-      "bytes": 37629,
+      "bytes": 37630,
       "drivers": 21,
       "event": "Hungarian Grand Prix",
       "file": "2026-11-fp2-hungarian-grand-prix-2bb4dde1680e.json.gz",
@@ -411,7 +411,7 @@
       "tracePointCount": 96
     },
     "2026_11_FP3_Hungarian Grand Prix": {
-      "bytes": 37829,
+      "bytes": 37827,
       "drivers": 21,
       "event": "Hungarian Grand Prix",
       "file": "2026-11-fp3-hungarian-grand-prix-19d38cd98616.json.gz",
@@ -423,7 +423,7 @@
       "tracePointCount": 96
     },
     "2026_11_Q_Hungarian Grand Prix": {
-      "bytes": 39192,
+      "bytes": 39191,
       "drivers": 22,
       "event": "Hungarian Grand Prix",
       "file": "2026-11-q-hungarian-grand-prix-1942e431a658.json.gz",
@@ -447,7 +447,7 @@
       "tracePointCount": 96
     },
     "2026_12_FP1_Dutch Grand Prix": {
-      "bytes": 37171,
+      "bytes": 37173,
       "drivers": 21,
       "event": "Dutch Grand Prix",
       "file": "2026-12-fp1-dutch-grand-prix-2cdedf5dbf15.json.gz",
@@ -459,7 +459,7 @@
       "tracePointCount": 96
     },
     "2026_12_Q_Dutch Grand Prix": {
-      "bytes": 38324,
+      "bytes": 38325,
       "drivers": 22,
       "event": "Dutch Grand Prix",
       "file": "2026-12-q-dutch-grand-prix-c86ff2be4715.json.gz",
@@ -471,7 +471,7 @@
       "tracePointCount": 96
     },
     "2026_12_R_Dutch Grand Prix": {
-      "bytes": 35506,
+      "bytes": 35505,
       "drivers": 20,
       "event": "Dutch Grand Prix",
       "file": "2026-12-r-dutch-grand-prix-d1236f7da530.json.gz",
@@ -483,7 +483,7 @@
       "tracePointCount": 96
     },
     "2026_12_SQ_Dutch Grand Prix": {
-      "bytes": 38631,
+      "bytes": 38632,
       "drivers": 22,
       "event": "Dutch Grand Prix",
       "file": "2026-12-sq-dutch-grand-prix-8b69d299a775.json.gz",
@@ -507,7 +507,7 @@
       "tracePointCount": 96
     },
     "2026_13_FP1_Italian Grand Prix": {
-      "bytes": 34798,
+      "bytes": 34799,
       "drivers": 22,
       "event": "Italian Grand Prix",
       "file": "2026-13-fp1-italian-grand-prix-458844a7274e.json.gz",
@@ -519,7 +519,7 @@
       "tracePointCount": 96
     },
     "2026_13_FP2_Italian Grand Prix": {
-      "bytes": 34606,
+      "bytes": 34605,
       "drivers": 22,
       "event": "Italian Grand Prix",
       "file": "2026-13-fp2-italian-grand-prix-2f7a4ab1709b.json.gz",
@@ -531,7 +531,7 @@
       "tracePointCount": 96
     },
     "2026_13_FP3_Italian Grand Prix": {
-      "bytes": 34349,
+      "bytes": 34348,
       "drivers": 22,
       "event": "Italian Grand Prix",
       "file": "2026-13-fp3-italian-grand-prix-e9b414d80165.json.gz",
@@ -543,7 +543,7 @@
       "tracePointCount": 96
     },
     "2026_13_Q_Italian Grand Prix": {
-      "bytes": 34592,
+      "bytes": 34594,
       "drivers": 22,
       "event": "Italian Grand Prix",
       "file": "2026-13-q-italian-grand-prix-648e8327bfdc.json.gz",
@@ -615,7 +615,7 @@
       "tracePointCount": 96
     },
     "2026_14_R_Spanish Grand Prix": {
-      "bytes": 38424,
+      "bytes": 38426,
       "drivers": 22,
       "event": "Spanish Grand Prix",
       "file": "2026-14-r-spanish-grand-prix-a06899d349ed.json.gz",
@@ -639,7 +639,7 @@
       "tracePointCount": 96
     },
     "2026_15_FP2_Azerbaijan Grand Prix": {
-      "bytes": 36442,
+      "bytes": 36441,
       "drivers": 22,
       "event": "Azerbaijan Grand Prix",
       "file": "2026-15-fp2-azerbaijan-grand-prix-ac6e4ccc7955.json.gz",
@@ -675,7 +675,7 @@
       "tracePointCount": 96
     },
     "2026_15_R_Azerbaijan Grand Prix": {
-      "bytes": 36270,
+      "bytes": 36271,
       "drivers": 22,
       "event": "Azerbaijan Grand Prix",
       "file": "2026-15-r-azerbaijan-grand-prix-45907696e21e.json.gz",
@@ -699,7 +699,7 @@
       "tracePointCount": 96
     },
     "2026_16_FP2_Bahrain Grand Prix": {
-      "bytes": 37545,
+      "bytes": 37546,
       "drivers": 22,
       "event": "Bahrain Grand Prix",
       "file": "2026-16-fp2-bahrain-grand-prix-0bb2a94c0f48.json.gz",
@@ -711,7 +711,7 @@
       "tracePointCount": 96
     },
     "2026_16_FP3_Bahrain Grand Prix": {
-      "bytes": 37156,
+      "bytes": 37155,
       "drivers": 22,
       "event": "Bahrain Grand Prix",
       "file": "2026-16-fp3-bahrain-grand-prix-a0050b29f0f8.json.gz",
@@ -735,7 +735,7 @@
       "tracePointCount": 96
     },
     "2026_16_R_Bahrain Grand Prix": {
-      "bytes": 38746,
+      "bytes": 38745,
       "drivers": 22,
       "event": "Bahrain Grand Prix",
       "file": "2026-16-r-bahrain-grand-prix-3855b08c78e4.json.gz",
@@ -783,7 +783,7 @@
       "tracePointCount": 96
     },
     "2026_17_SQ_Singapore Grand Prix": {
-      "bytes": 38702,
+      "bytes": 38703,
       "drivers": 22,
       "event": "Singapore Grand Prix",
       "file": "2026-17-sq-singapore-grand-prix-8153e9f088aa.json.gz",
@@ -795,7 +795,7 @@
       "tracePointCount": 96
     },
     "2026_17_S_Singapore Grand Prix": {
-      "bytes": 27059,
+      "bytes": 27058,
       "drivers": 15,
       "event": "Singapore Grand Prix",
       "file": "2026-17-s-singapore-grand-prix-2d48d8ce8b34.json.gz",
@@ -807,7 +807,7 @@
       "tracePointCount": 96
     },
     "2026_18_FP1_United States Grand Prix": {
-      "bytes": 36627,
+      "bytes": 36628,
       "drivers": 21,
       "event": "United States Grand Prix",
       "file": "2026-18-fp1-united-states-grand-prix-e0e9cd095755.json.gz",
@@ -855,7 +855,7 @@
       "tracePointCount": 96
     },
     "2026_18_R_United States Grand Prix": {
-      "bytes": 37766,
+      "bytes": 37765,
       "drivers": 22,
       "event": "United States Grand Prix",
       "file": "2026-18-r-united-states-grand-prix-d984cba7dbeb.json.gz",
@@ -879,7 +879,7 @@
       "tracePointCount": 96
     },
     "2026_19_FP2_Mexico City Grand Prix": {
-      "bytes": 37821,
+      "bytes": 37822,
       "drivers": 22,
       "event": "Mexico City Grand Prix",
       "file": "2026-19-fp2-mexico-city-grand-prix-2d6865f518de.json.gz",
@@ -891,7 +891,7 @@
       "tracePointCount": 96
     },
     "2026_19_FP3_Mexico City Grand Prix": {
-      "bytes": 32717,
+      "bytes": 32716,
       "drivers": 19,
       "event": "Mexico City Grand Prix",
       "file": "2026-19-fp3-mexico-city-grand-prix-224e865b90e0.json.gz",
@@ -903,7 +903,7 @@
       "tracePointCount": 96
     },
     "2026_19_Q_Mexico City Grand Prix": {
-      "bytes": 37707,
+      "bytes": 37708,
       "drivers": 22,
       "event": "Mexico City Grand Prix",
       "file": "2026-19-q-mexico-city-grand-prix-4c8516472b24.json.gz",
@@ -915,7 +915,7 @@
       "tracePointCount": 96
     },
     "2026_19_R_Mexico City Grand Prix": {
-      "bytes": 38158,
+      "bytes": 38159,
       "drivers": 22,
       "event": "Mexico City Grand Prix",
       "file": "2026-19-r-mexico-city-grand-prix-2ad29e0ad867.json.gz",
@@ -927,7 +927,7 @@
       "tracePointCount": 96
     },
     "2026_20_FP1_Brazilian Grand Prix": {
-      "bytes": 37281,
+      "bytes": 37282,
       "drivers": 22,
       "event": "Brazilian Grand Prix",
       "file": "2026-20-fp1-brazilian-grand-prix-998200f4b023.json.gz",
@@ -963,7 +963,7 @@
       "tracePointCount": 96
     },
     "2026_20_Q_Brazilian Grand Prix": {
-      "bytes": 39650,
+      "bytes": 39649,
       "drivers": 22,
       "event": "Brazilian Grand Prix",
       "file": "2026-20-q-brazilian-grand-prix-8b7e5fe0e868.json.gz",
@@ -975,7 +975,7 @@
       "tracePointCount": 96
     },
     "2026_20_R_Brazilian Grand Prix": {
-      "bytes": 36091,
+      "bytes": 36089,
       "drivers": 21,
       "event": "Brazilian Grand Prix",
       "file": "2026-20-r-brazilian-grand-prix-7517674785f8.json.gz",

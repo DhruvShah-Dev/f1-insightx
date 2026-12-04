@@ -83,7 +83,7 @@ export function RaceWeekTrack({ path, reference, name, lengthKm }: { path: Track
         <div><strong>{reference.turns}</strong><span>turns</span></div>
         <div><strong>{reference.laps}</strong><span>race laps</span></div>
       </div> : lengthKm != null ? <p className="rw-track-length">{lengthKm.toFixed(3)} km per lap</p> : null}
-      <p className="rw-detail-intro">{reference ? "The official 2026 circuit reference confirms the markers below. Sector boundaries and pit access are omitted until their positions can be aligned to this path." : "Exact circuit annotations are pending a verified event reference."}</p>
+      <p className="rw-detail-intro">{reference ? markers.length || referenceOnly.length ? "The 2026 circuit reference confirms the details below. Sector boundaries and pit access are omitted until their positions can be aligned to this path." : "The 2026 event reference confirms the circuit facts. Exact marker positions are pending source verification." : "Exact circuit annotations are pending a verified event reference."}</p>
       {markers.length ? <div className="rw-annotation-list" aria-label="Track markers">
         {markers.map((marker) => <button key={marker.id} type="button" aria-pressed={selected === marker.id} onClick={() => setSelected(marker.id)}>
           <span>{marker.label}</span><strong>{marker.distanceM === 0 ? "0 m" : `${marker.distanceM?.toLocaleString()} m`}</strong>
@@ -91,7 +91,7 @@ export function RaceWeekTrack({ path, reference, name, lengthKm }: { path: Track
       </div> : <p className="rw-empty">Exact circuit markers pending source verification.</p>}
       {referenceOnly.length ? <div className="rw-reference-only"><span>Also marked on the official map</span><p>{referenceOnly.map((annotation) => annotation.label).join(" · ")}</p><small>Positions not yet aligned to this lap trace</small></div> : null}
       {selectedMarker ? <p className="rw-selected-marker">{selectedMarker.label} at lap distance {selectedMarker.distanceM?.toLocaleString()} m.</p> : null}
-      {reference ? <p className="rw-source"><a href={reference.sourceUrl} target="_blank" rel="noopener noreferrer">2026 FIA circuit reference ↗</a> · <a href={reference.distanceSourceUrl} target="_blank" rel="noopener noreferrer">Race distance ↗</a></p> : null}
+      {reference ? <p className="rw-source"><a href={reference.sourceUrl} target="_blank" rel="noopener noreferrer">{reference.sourceLabel ?? "2026 FIA circuit reference"} ↗</a> · <a href={reference.distanceSourceUrl} target="_blank" rel="noopener noreferrer">Race distance ↗</a></p> : null}
     </div>
   </div>;
 }

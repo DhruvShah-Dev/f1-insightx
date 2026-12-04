@@ -23,11 +23,19 @@ def read(name: str) -> pd.DataFrame:
 def validate() -> dict:
     errors: list[str] = []
     base = json.loads(REPORT.read_text(encoding="utf-8")) if REPORT.exists() else {}
-    audit_path = DATA / "reports" / "openf1_2026_session_audit.json"
-    audit = json.loads(audit_path.read_text(encoding="utf-8")) if audit_path.exists() else {}
-    if audit.get("status") != "passed":
-        errors.append("2026 OpenF1 session normalization audit is incomplete")
     index = read("index")
+    for row in index.itertuples():
+        if int(row.season) != 2026:
+            continue
+        manifests = (DATA / "staged" / "sessions" / "2026").glob(
+            f"{int(row.round):02d}_*/r/session_manifest.json"
+        )
+        if not any(
+            (item := json.loads(path.read_text(encoding="utf-8"))).get("status") == "complete"
+            and item.get("source_provider") == "openf1"
+            for path in manifests
+        ):
+            errors.append(f"{row.race_analysis_id}: complete OpenF1 race session missing")
     manifest = read("evidence_manifest")
     events = read("events")
     gaps = read("gap_timeline")

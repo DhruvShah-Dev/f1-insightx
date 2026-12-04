@@ -1,15 +1,15 @@
 {
-  "sessions": 82,
+  "sessions": 106,
   "row_cap": 10,
   "rows": {
-    "overview": 18078,
-    "segments": 145199,
-    "corner_segments": 145199,
-    "braking": 145199,
-    "throttle": 145199,
-    "straights": 125212,
-    "energy_proxy": 125212,
-    "lap_pace": 21651
+    "overview": 23329,
+    "segments": 185471,
+    "corner_segments": 185471,
+    "braking": 185471,
+    "throttle": 185471,
+    "straights": 160184,
+    "energy_proxy": 160184,
+    "lap_pace": 23086
   },
   "manifest": "analytics\\indexed\\analytics_session_manifest.json",
   "validation_errors": []

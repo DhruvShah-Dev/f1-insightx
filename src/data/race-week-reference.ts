@@ -25,13 +25,27 @@ export type TrackReference = {
   turns: number;
   venueTimeZone: string;
   sourceUrl: string;
+  sourceLabel?: string;
   distanceSourceUrl: string;
   annotations: TrackAnnotation[];
 };
 
 const FIA_VEGAS_2026 = "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_power_unit_information.pdf";
+const F1_ABU_DHABI_2026 = "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq";
 
 const references: Record<string, TrackReference> = {
+  yas_marina: {
+    circuitId: "yas_marina",
+    season: 2026,
+    lapKm: 5.281,
+    laps: 58,
+    turns: 16,
+    venueTimeZone: "Asia/Dubai",
+    sourceUrl: F1_ABU_DHABI_2026,
+    sourceLabel: "2026 Formula 1 event timetable",
+    distanceSourceUrl: F1_ABU_DHABI_2026,
+    annotations: [],
+  },
   vegas: {
     circuitId: "vegas",
     season: 2026,

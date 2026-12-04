@@ -6,7 +6,7 @@
     "missing_signal_count": 0
   },
   "track_archetype_coverage": {
-    "rows": 20,
+    "rows": 22,
     "archetypes": [
       "braking-heavy",
       "high-degradation",

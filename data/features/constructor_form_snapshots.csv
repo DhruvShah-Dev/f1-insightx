@@ -1,221 +1,243 @@
 id,season,round,race_id,constructor_id,regulation_era,two_car_long_run_pace_s,two_car_quali_pace_s,recent_pace_rank,reliability_index,weather_risk_index,source_label
-2026-01|Alpine,2026,1,2026-01,Alpine,regulations_2026_reset,99.92876041666666,80.85050000000001,,100.0,0.0,fastf1_constructor_form_v1
-2026-01|Aston Martin,2026,1,2026-01,Aston Martin,regulations_2026_reset,107.48715714285713,81.969,,100.0,0.0,fastf1_constructor_form_v1
-2026-01|Audi,2026,1,2026-01,Audi,regulations_2026_reset,94.974,80.262,,100.0,0.0,fastf1_constructor_form_v1
-2026-01|Cadillac,2026,1,2026-01,Cadillac,regulations_2026_reset,97.646,82.9245,,100.0,0.0,fastf1_constructor_form_v1
-2026-01|Ferrari,2026,1,2026-01,Ferrari,regulations_2026_reset,97.71090147058824,79.4025,,100.0,0.0,fastf1_constructor_form_v1
-2026-01|Haas F1 Team,2026,1,2026-01,Haas F1 Team,regulations_2026_reset,98.83101875,80.40100000000001,,100.0,0.0,fastf1_constructor_form_v1
-2026-01|McLaren,2026,1,2026-01,McLaren,regulations_2026_reset,90.81466111111109,79.4275,,100.0,0.0,fastf1_constructor_form_v1
-2026-01|Mercedes,2026,1,2026-01,Mercedes,regulations_2026_reset,94.71996527777777,78.6645,,100.0,0.0,fastf1_constructor_form_v1
-2026-01|Racing Bulls,2026,1,2026-01,Racing Bulls,regulations_2026_reset,97.42471052631579,79.9825,,100.0,0.0,fastf1_constructor_form_v1
-2026-01|Red Bull Racing,2026,1,2026-01,Red Bull Racing,regulations_2026_reset,93.72034375,90.664,,100.0,0.0,fastf1_constructor_form_v1
-2026-01|Williams,2026,1,2026-01,Williams,regulations_2026_reset,98.89335000000001,80.941,,100.0,0.0,fastf1_constructor_form_v1
-2026-02|Alpine,2026,2,2026-02,Alpine,regulations_2026_reset,,93.11500000000001,12.4389,100.0,0.0,fastf1_constructor_form_v1
-2026-02|Aston Martin,2026,2,2026-02,Aston Martin,regulations_2026_reset,,95.599,18.22835,100.0,0.0,fastf1_constructor_form_v1
-2026-02|Audi,2026,2,2026-02,Audi,regulations_2026_reset,,93.45150000000001,11.27265,100.0,0.0,fastf1_constructor_form_v1
-2026-02|Cadillac,2026,2,2026-02,Cadillac,regulations_2026_reset,,96.171,18.655549999999998,100.0,0.0,fastf1_constructor_form_v1
-2026-02|Ferrari,2026,2,2026-02,Ferrari,regulations_2026_reset,,92.42150000000001,4.01115,100.0,0.0,fastf1_constructor_form_v1
-2026-02|Haas F1 Team,2026,2,2026-02,Haas F1 Team,regulations_2026_reset,,93.3675,12.20555,100.0,0.0,fastf1_constructor_form_v1
-2026-02|McLaren,2026,2,2026-02,McLaren,regulations_2026_reset,,92.57900000000001,4.7034,100.0,0.0,fastf1_constructor_form_v1
-2026-02|Mercedes,2026,2,2026-02,Mercedes,regulations_2026_reset,,92.175,5.699999999999999,100.0,0.0,fastf1_constructor_form_v1
-2026-02|Racing Bulls,2026,2,2026-02,Racing Bulls,regulations_2026_reset,,93.7745,10.99445,100.0,0.0,fastf1_constructor_form_v1
-2026-02|Red Bull Racing,2026,2,2026-02,Red Bull Racing,regulations_2026_reset,,93.0615,9.02775,100.0,0.0,fastf1_constructor_form_v1
-2026-02|Williams,2026,2,2026-02,Williams,regulations_2026_reset,,94.5445,12.6315,100.0,0.0,fastf1_constructor_form_v1
-2026-03|Alpine,2026,3,2026-03,Alpine,regulations_2026_reset,,90.15899999999999,11.515149999999998,100.0,0.0,fastf1_constructor_form_v1
-2026-03|Aston Martin,2026,3,2026-03,Aston Martin,regulations_2026_reset,,92.783,18.730249999999998,100.0,0.0,fastf1_constructor_form_v1
-2026-03|Audi,2026,3,2026-03,Audi,regulations_2026_reset,,90.174,11.25865,100.0,0.0,fastf1_constructor_form_v1
-2026-03|Cadillac,2026,3,2026-03,Cadillac,regulations_2026_reset,,92.268,18.7073,100.0,0.0,fastf1_constructor_form_v1
-2026-03|Ferrari,2026,3,2026-03,Ferrari,regulations_2026_reset,,89.435,3.38445,100.0,0.0,fastf1_constructor_form_v1
-2026-03|Haas F1 Team,2026,3,2026-03,Haas F1 Team,regulations_2026_reset,,90.6995,10.934999999999999,100.0,0.0,fastf1_constructor_form_v1
-2026-03|McLaren,2026,3,2026-03,McLaren,regulations_2026_reset,,89.2705,5.8317499999999995,100.0,0.0,fastf1_constructor_form_v1
-2026-03|Mercedes,2026,3,2026-03,Mercedes,regulations_2026_reset,,88.92699999999999,5.8324,100.0,0.0,fastf1_constructor_form_v1
-2026-03|Racing Bulls,2026,3,2026-03,Racing Bulls,regulations_2026_reset,,90.30199999999999,11.073450000000001,100.0,0.0,fastf1_constructor_form_v1
-2026-03|Red Bull Racing,2026,3,2026-03,Red Bull Racing,regulations_2026_reset,,90.12,8.21395,100.0,0.0,fastf1_constructor_form_v1
-2026-03|Williams,2026,3,2026-03,Williams,regulations_2026_reset,,91.0075,14.8427,100.0,0.0,fastf1_constructor_form_v1
-2026-04|Alpine,2026,4,2026-04,Alpine,regulations_2026_reset,,88.786,11.456,100.0,0.0,fastf1_constructor_form_v1
-2026-04|Aston Martin,2026,4,2026-04,Aston Martin,regulations_2026_reset,,91.131,19.12415,100.0,0.0,fastf1_constructor_form_v1
-2026-04|Audi,2026,4,2026-04,Audi,regulations_2026_reset,,91.588,10.94065,100.0,0.0,fastf1_constructor_form_v1
-2026-04|Cadillac,2026,4,2026-04,Cadillac,regulations_2026_reset,,91.798,18.89965,100.0,0.0,fastf1_constructor_form_v1
-2026-04|Ferrari,2026,4,2026-04,Ferrari,regulations_2026_reset,,88.231,3.41615,100.0,0.0,fastf1_constructor_form_v1
-2026-04|Haas F1 Team,2026,4,2026-04,Haas F1 Team,regulations_2026_reset,,89.55600000000001,12.156849999999999,100.0,0.0,fastf1_constructor_form_v1
-2026-04|McLaren,2026,4,2026-04,McLaren,regulations_2026_reset,,88.2575,5.463850000000001,100.0,0.0,fastf1_constructor_form_v1
-2026-04|Mercedes,2026,4,2026-04,Mercedes,regulations_2026_reset,,87.9975,5.2158999999999995,100.0,0.0,fastf1_constructor_form_v1
-2026-04|Racing Bulls,2026,4,2026-04,Racing Bulls,regulations_2026_reset,,89.816,11.18695,100.0,0.0,fastf1_constructor_form_v1
-2026-04|Red Bull Racing,2026,4,2026-04,Red Bull Racing,regulations_2026_reset,,88.3765,8.7254,100.0,0.0,fastf1_constructor_form_v1
-2026-04|Williams,2026,4,2026-04,Williams,regulations_2026_reset,,89.63,15.15005,100.0,0.0,fastf1_constructor_form_v1
-2026-05|Alpine,2026,5,2026-05,Alpine,regulations_2026_reset,,73.94200000000001,10.81265,100.0,0.0,fastf1_constructor_form_v1
-2026-05|Aston Martin,2026,5,2026-05,Aston Martin,regulations_2026_reset,,75.6955,18.7127,100.0,0.0,fastf1_constructor_form_v1
-2026-05|Audi,2026,5,2026-05,Audi,regulations_2026_reset,,73.9785,11.89125,100.0,0.0,fastf1_constructor_form_v1
-2026-05|Cadillac,2026,5,2026-05,Cadillac,regulations_2026_reset,,75.85050000000001,18.40045,100.0,0.0,fastf1_constructor_form_v1
-2026-05|Ferrari,2026,5,2026-05,Ferrari,regulations_2026_reset,,72.922,3.4387,100.0,0.0,fastf1_constructor_form_v1
-2026-05|Haas F1 Team,2026,5,2026-05,Haas F1 Team,regulations_2026_reset,,74.6305,12.91545,100.0,0.0,fastf1_constructor_form_v1
-2026-05|McLaren,2026,5,2026-05,McLaren,regulations_2026_reset,,72.755,5.1151,100.0,12.5,fastf1_constructor_form_v1
-2026-05|Mercedes,2026,5,2026-05,Mercedes,regulations_2026_reset,,72.612,5.3259,100.0,0.0,fastf1_constructor_form_v1
-2026-05|Racing Bulls,2026,5,2026-05,Racing Bulls,regulations_2026_reset,,73.58850000000001,12.951,100.0,0.0,fastf1_constructor_form_v1
-2026-05|Red Bull Racing,2026,5,2026-05,Red Bull Racing,regulations_2026_reset,,72.92099999999999,8.8933,100.0,12.5,fastf1_constructor_form_v1
-2026-05|Williams,2026,5,2026-05,Williams,regulations_2026_reset,,74.562,14.133949999999999,100.0,0.0,fastf1_constructor_form_v1
-2026-06|Alpine,2026,6,2026-06,Alpine,regulations_2026_reset,,73.6105,10.99375,100.0,0.0,fastf1_constructor_form_v1
-2026-06|Aston Martin,2026,6,2026-06,Aston Martin,regulations_2026_reset,,75.70500000000001,19.1068,100.0,0.0,fastf1_constructor_form_v1
-2026-06|Audi,2026,6,2026-06,Audi,regulations_2026_reset,,74.2925,12.411,100.0,0.0,fastf1_constructor_form_v1
-2026-06|Cadillac,2026,6,2026-06,Cadillac,regulations_2026_reset,,75.015,18.471049999999998,100.0,0.0,fastf1_constructor_form_v1
-2026-06|Ferrari,2026,6,2026-06,Ferrari,regulations_2026_reset,,72.315,3.83185,100.0,0.0,fastf1_constructor_form_v1
-2026-06|Haas F1 Team,2026,6,2026-06,Haas F1 Team,regulations_2026_reset,,74.768,13.3736,100.0,0.0,fastf1_constructor_form_v1
-2026-06|McLaren,2026,6,2026-06,McLaren,regulations_2026_reset,,72.6945,5.4001,100.0,0.0,fastf1_constructor_form_v1
-2026-06|Mercedes,2026,6,2026-06,Mercedes,regulations_2026_reset,,72.24799999999999,5.0019,100.0,0.0,fastf1_constructor_form_v1
-2026-06|Racing Bulls,2026,6,2026-06,Racing Bulls,regulations_2026_reset,,73.83000000000001,12.236049999999999,100.0,0.0,fastf1_constructor_form_v1
-2026-06|Red Bull Racing,2026,6,2026-06,Red Bull Racing,regulations_2026_reset,,72.264,7.938000000000001,90.0,0.0,fastf1_constructor_form_v1
-2026-06|Williams,2026,6,2026-06,Williams,regulations_2026_reset,,73.801,13.99905,100.0,0.0,fastf1_constructor_form_v1
-2026-07|Alpine,2026,7,2026-07,Alpine,regulations_2026_reset,,76.226,10.823149999999998,100.0,0.0,fastf1_constructor_form_v1
-2026-07|Aston Martin,2026,7,2026-07,Aston Martin,regulations_2026_reset,,78.78649999999999,19.121499999999997,100.0,0.0,fastf1_constructor_form_v1
-2026-07|Audi,2026,7,2026-07,Audi,regulations_2026_reset,,75.8845,12.60585,100.0,0.0,fastf1_constructor_form_v1
-2026-07|Cadillac,2026,7,2026-07,Cadillac,regulations_2026_reset,,77.65100000000001,18.43425,100.0,0.0,fastf1_constructor_form_v1
-2026-07|Ferrari,2026,7,2026-07,Ferrari,regulations_2026_reset,,75.012,3.8225999999999996,100.0,0.0,fastf1_constructor_form_v1
-2026-07|Haas F1 Team,2026,7,2026-07,Haas F1 Team,regulations_2026_reset,,76.731,13.74495,100.0,0.0,fastf1_constructor_form_v1
-2026-07|McLaren,2026,7,2026-07,McLaren,regulations_2026_reset,,75.0455,5.803050000000001,100.0,0.0,fastf1_constructor_form_v1
-2026-07|Mercedes,2026,7,2026-07,Mercedes,regulations_2026_reset,,74.83850000000001,4.7371,100.0,0.0,fastf1_constructor_form_v1
-2026-07|Racing Bulls,2026,7,2026-07,Racing Bulls,regulations_2026_reset,,75.7125,11.9919,100.0,0.0,fastf1_constructor_form_v1
-2026-07|Red Bull Racing,2026,7,2026-07,Red Bull Racing,regulations_2026_reset,,75.049,7.71205,100.0,0.0,fastf1_constructor_form_v1
-2026-07|Williams,2026,7,2026-07,Williams,regulations_2026_reset,,77.1525,13.959299999999999,100.0,0.0,fastf1_constructor_form_v1
-2026-08|Alpine,2026,8,2026-08,Alpine,regulations_2026_reset,,67.55850000000001,10.9964,100.0,0.0,fastf1_constructor_form_v1
-2026-08|Aston Martin,2026,8,2026-08,Aston Martin,regulations_2026_reset,,70.1525,19.20665,100.0,0.0,fastf1_constructor_form_v1
-2026-08|Audi,2026,8,2026-08,Audi,regulations_2026_reset,,67.452,12.4437,100.0,0.0,fastf1_constructor_form_v1
-2026-08|Cadillac,2026,8,2026-08,Cadillac,regulations_2026_reset,,68.9875,18.50715,100.0,0.0,fastf1_constructor_form_v1
-2026-08|Ferrari,2026,8,2026-08,Ferrari,regulations_2026_reset,,66.3785,4.0392,100.0,0.0,fastf1_constructor_form_v1
-2026-08|Haas F1 Team,2026,8,2026-08,Haas F1 Team,regulations_2026_reset,,67.66999999999999,13.72005,100.0,0.0,fastf1_constructor_form_v1
-2026-08|McLaren,2026,8,2026-08,McLaren,regulations_2026_reset,,66.50649999999999,5.73265,100.0,0.0,fastf1_constructor_form_v1
-2026-08|Mercedes,2026,8,2026-08,Mercedes,regulations_2026_reset,,66.2635,4.945,100.0,0.0,fastf1_constructor_form_v1
-2026-08|Racing Bulls,2026,8,2026-08,Racing Bulls,regulations_2026_reset,,66.981,12.288599999999999,100.0,0.0,fastf1_constructor_form_v1
-2026-08|Red Bull Racing,2026,8,2026-08,Red Bull Racing,regulations_2026_reset,,66.5535,7.64105,100.0,0.0,fastf1_constructor_form_v1
-2026-08|Williams,2026,8,2026-08,Williams,regulations_2026_reset,,68.3805,13.68845,100.0,0.0,fastf1_constructor_form_v1
-2026-09|Alpine,2026,9,2026-09,Alpine,regulations_2026_reset,,90.69200000000001,11.3333,100.0,0.0,fastf1_constructor_form_v1
-2026-09|Aston Martin,2026,9,2026-09,Aston Martin,regulations_2026_reset,,92.8755,19.2132,100.0,0.0,fastf1_constructor_form_v1
-2026-09|Audi,2026,9,2026-09,Audi,regulations_2026_reset,,89.5,12.33075,100.0,0.0,fastf1_constructor_form_v1
-2026-09|Cadillac,2026,9,2026-09,Cadillac,regulations_2026_reset,,91.339,18.520899999999997,100.0,0.0,fastf1_constructor_form_v1
-2026-09|Ferrari,2026,9,2026-09,Ferrari,regulations_2026_reset,,88.372,4.3179,100.0,0.0,fastf1_constructor_form_v1
-2026-09|Haas F1 Team,2026,9,2026-09,Haas F1 Team,regulations_2026_reset,,90.5905,13.648499999999999,100.0,0.0,fastf1_constructor_form_v1
-2026-09|McLaren,2026,9,2026-09,McLaren,regulations_2026_reset,,88.9545,5.88345,100.0,0.0,fastf1_constructor_form_v1
-2026-09|Mercedes,2026,9,2026-09,Mercedes,regulations_2026_reset,,88.29599999999999,4.718999999999999,100.0,0.0,fastf1_constructor_form_v1
-2026-09|Racing Bulls,2026,9,2026-09,Racing Bulls,regulations_2026_reset,,89.30250000000001,11.6524,100.0,0.0,fastf1_constructor_form_v1
-2026-09|Red Bull Racing,2026,9,2026-09,Red Bull Racing,regulations_2026_reset,,88.8195,7.6783,100.0,0.0,fastf1_constructor_form_v1
-2026-09|Williams,2026,9,2026-09,Williams,regulations_2026_reset,,90.6,14.313500000000001,100.0,0.0,fastf1_constructor_form_v1
-2026-10|Alpine,2026,10,2026-10,Alpine,regulations_2026_reset,123.0316,106.3615,12.2025,100.0,0.0,fastf1_constructor_form_v1
-2026-10|Aston Martin,2026,10,2026-10,Aston Martin,regulations_2026_reset,127.98758333333333,110.0895,19.5953,93.33333333333333,0.0,fastf1_constructor_form_v1
-2026-10|Audi,2026,10,2026-10,Audi,regulations_2026_reset,125.61437500000001,106.1495,12.381699999999999,100.0,0.0,fastf1_constructor_form_v1
-2026-10|Cadillac,2026,10,2026-10,Cadillac,regulations_2026_reset,124.33137142857143,107.89699999999999,18.419649999999997,100.0,0.0,fastf1_constructor_form_v1
-2026-10|Ferrari,2026,10,2026-10,Ferrari,regulations_2026_reset,126.114375,104.894,4.319699999999999,100.0,0.0,fastf1_constructor_form_v1
-2026-10|Haas F1 Team,2026,10,2026-10,Haas F1 Team,regulations_2026_reset,122.93708333333333,107.28999999999999,14.2122,100.0,0.0,fastf1_constructor_form_v1
-2026-10|McLaren,2026,10,2026-10,McLaren,regulations_2026_reset,114.9765,104.9085,5.95715,100.0,0.0,fastf1_constructor_form_v1
-2026-10|Mercedes,2026,10,2026-10,Mercedes,regulations_2026_reset,121.43790000000001,104.61500000000001,4.4366,100.0,0.0,fastf1_constructor_form_v1
-2026-10|Racing Bulls,2026,10,2026-10,Racing Bulls,regulations_2026_reset,126.36270833333334,105.6315,11.29225,100.0,0.0,fastf1_constructor_form_v1
-2026-10|Red Bull Racing,2026,10,2026-10,Red Bull Racing,regulations_2026_reset,114.44985416666665,105.25049999999999,7.1263000000000005,100.0,0.0,fastf1_constructor_form_v1
-2026-10|Williams,2026,10,2026-10,Williams,regulations_2026_reset,121.99349999999998,106.9485,14.171,100.0,0.0,fastf1_constructor_form_v1
-2026-11|Alpine,2026,11,2026-11,Alpine,regulations_2026_reset,99.59511538461538,78.93549999999999,12.2362,93.33333333333333,0.0,fastf1_constructor_form_v1
-2026-11|Aston Martin,2026,11,2026-11,Aston Martin,regulations_2026_reset,97.89586666666668,80.2335,19.552500000000002,100.0,0.0,fastf1_constructor_form_v1
-2026-11|Audi,2026,11,2026-11,Audi,regulations_2026_reset,97.07714264705882,78.854,12.062,100.0,0.0,fastf1_constructor_form_v1
-2026-11|Cadillac,2026,11,2026-11,Cadillac,regulations_2026_reset,97.38806746031746,81.104,18.083849999999998,93.33333333333333,0.0,fastf1_constructor_form_v1
-2026-11|Ferrari,2026,11,2026-11,Ferrari,regulations_2026_reset,91.58646428571429,77.332,4.62875,100.0,0.0,fastf1_constructor_form_v1
-2026-11|Haas F1 Team,2026,11,2026-11,Haas F1 Team,regulations_2026_reset,96.33366503267973,79.98349999999999,14.28495,93.33333333333333,0.0,fastf1_constructor_form_v1
-2026-11|McLaren,2026,11,2026-11,McLaren,regulations_2026_reset,93.58599603174602,77.4455,6.44545,93.33333333333333,0.0,fastf1_constructor_form_v1
-2026-11|Mercedes,2026,11,2026-11,Mercedes,regulations_2026_reset,97.02038095238095,77.6195,4.88555,93.33333333333333,0.0,fastf1_constructor_form_v1
-2026-11|Racing Bulls,2026,11,2026-11,Racing Bulls,regulations_2026_reset,93.96573815789475,78.523,10.65525,100.0,0.0,fastf1_constructor_form_v1
-2026-11|Red Bull Racing,2026,11,2026-11,Red Bull Racing,regulations_2026_reset,96.98311111111111,77.7905,7.258649999999999,100.0,0.0,fastf1_constructor_form_v1
-2026-11|Williams,2026,11,2026-11,Williams,regulations_2026_reset,94.22198863636365,80.6395,13.96965,100.0,0.0,fastf1_constructor_form_v1
-2026-12|Alpine,2026,12,2026-12,Alpine,regulations_2026_reset,,72.708,12.39585,100.0,100.0,fastf1_constructor_form_v1
-2026-12|Aston Martin,2026,12,2026-12,Aston Martin,regulations_2026_reset,,73.73400000000001,18.60175,100.0,100.0,fastf1_constructor_form_v1
-2026-12|Audi,2026,12,2026-12,Audi,regulations_2026_reset,,72.43799999999999,11.5825,100.0,90.0,fastf1_constructor_form_v1
-2026-12|Cadillac,2026,12,2026-12,Cadillac,regulations_2026_reset,,74.4855,18.21545,100.0,100.0,fastf1_constructor_form_v1
-2026-12|Ferrari,2026,12,2026-12,Ferrari,regulations_2026_reset,,71.52600000000001,4.37395,100.0,100.0,fastf1_constructor_form_v1
-2026-12|Haas F1 Team,2026,12,2026-12,Haas F1 Team,regulations_2026_reset,,73.4815,14.552050000000001,100.0,90.0,fastf1_constructor_form_v1
-2026-12|McLaren,2026,12,2026-12,McLaren,regulations_2026_reset,,71.23400000000001,6.6601,100.0,100.0,fastf1_constructor_form_v1
-2026-12|Mercedes,2026,12,2026-12,Mercedes,regulations_2026_reset,,71.2805,4.89975,100.0,100.0,fastf1_constructor_form_v1
-2026-12|Racing Bulls,2026,12,2026-12,Racing Bulls,regulations_2026_reset,,72.406,10.6262,100.0,100.0,fastf1_constructor_form_v1
-2026-12|Red Bull Racing,2026,12,2026-12,Red Bull Racing,regulations_2026_reset,,71.6755,9.0749,100.0,100.0,fastf1_constructor_form_v1
-2026-12|Williams,2026,12,2026-12,Williams,regulations_2026_reset,,73.378,14.65455,100.0,100.0,fastf1_constructor_form_v1
-2026-13|Alpine,2026,13,2026-13,Alpine,regulations_2026_reset,103.79397660818714,82.003,14.347066666666668,93.33333333333333,0.0,fastf1_constructor_form_v1
-2026-13|Aston Martin,2026,13,2026-13,Aston Martin,regulations_2026_reset,103.38911764705881,85.186,18.606650000000002,100.0,0.0,fastf1_constructor_form_v1
-2026-13|Audi,2026,13,2026-13,Audi,regulations_2026_reset,103.97655465587044,82.648,11.435300000000002,100.0,0.0,fastf1_constructor_form_v1
-2026-13|Cadillac,2026,13,2026-13,Cadillac,regulations_2026_reset,100.33071362229103,84.4795,19.195566666666668,93.33333333333333,0.0,fastf1_constructor_form_v1
-2026-13|Ferrari,2026,13,2026-13,Ferrari,regulations_2026_reset,97.46894444444445,82.0075,4.44955,100.0,0.0,fastf1_constructor_form_v1
-2026-13|Haas F1 Team,2026,13,2026-13,Haas F1 Team,regulations_2026_reset,99.59345665634675,83.10499999999999,14.84255,100.0,0.0,fastf1_constructor_form_v1
-2026-13|McLaren,2026,13,2026-13,McLaren,regulations_2026_reset,102.25324166666667,82.0165,6.055,100.0,0.0,fastf1_constructor_form_v1
-2026-13|Mercedes,2026,13,2026-13,Mercedes,regulations_2026_reset,97.37388863636363,81.864,4.91625,100.0,0.0,fastf1_constructor_form_v1
-2026-13|Racing Bulls,2026,13,2026-13,Racing Bulls,regulations_2026_reset,98.49632662538698,83.0205,11.15265,100.0,0.0,fastf1_constructor_form_v1
-2026-13|Red Bull Racing,2026,13,2026-13,Red Bull Racing,regulations_2026_reset,96.30653137651821,82.4455,8.7048,93.33333333333333,0.0,fastf1_constructor_form_v1
-2026-13|Williams,2026,13,2026-13,Williams,regulations_2026_reset,99.70447619047619,83.9045,15.0543,93.33333333333333,0.0,fastf1_constructor_form_v1
-2026-14|Alpine,2026,14,2026-14,Alpine,regulations_2026_reset,108.96885909090909,93.328,11.737,100.0,0.0,fastf1_constructor_form_v1
-2026-14|Aston Martin,2026,14,2026-14,Aston Martin,regulations_2026_reset,118.845725,99.5485,18.844949999999997,100.0,0.0,fastf1_constructor_form_v1
-2026-14|Audi,2026,14,2026-14,Audi,regulations_2026_reset,111.95675,93.3055,11.48735,100.0,0.0,fastf1_constructor_form_v1
-2026-14|Cadillac,2026,14,2026-14,Cadillac,regulations_2026_reset,114.62432196969698,96.96199999999999,18.3809,100.0,0.0,fastf1_constructor_form_v1
-2026-14|Ferrari,2026,14,2026-14,Ferrari,regulations_2026_reset,110.37975,92.016,5.10945,100.0,0.0,fastf1_constructor_form_v1
-2026-14|Haas F1 Team,2026,14,2026-14,Haas F1 Team,regulations_2026_reset,111.19864999999999,93.667,14.71455,100.0,0.0,fastf1_constructor_form_v1
-2026-14|McLaren,2026,14,2026-14,McLaren,regulations_2026_reset,113.10154545454544,92.059,6.012700000000001,100.0,0.0,fastf1_constructor_form_v1
-2026-14|Mercedes,2026,14,2026-14,Mercedes,regulations_2026_reset,106.72292727272726,91.99199999999999,5.41005,100.0,0.0,fastf1_constructor_form_v1
-2026-14|Racing Bulls,2026,14,2026-14,Racing Bulls,regulations_2026_reset,106.1160641025641,93.5625,11.338149999999999,100.0,0.0,fastf1_constructor_form_v1
-2026-14|Red Bull Racing,2026,14,2026-14,Red Bull Racing,regulations_2026_reset,114.36524431818182,92.14,8.4061,100.0,0.0,fastf1_constructor_form_v1
-2026-14|Williams,2026,14,2026-14,Williams,regulations_2026_reset,111.230375,95.3095,14.91715,100.0,0.0,fastf1_constructor_form_v1
-2026-15|Alpine,2026,15,2026-15,Alpine,regulations_2026_reset,120.2254015151515,104.36500000000001,11.8904,100.0,0.0,fastf1_constructor_form_v1
-2026-15|Aston Martin,2026,15,2026-15,Aston Martin,regulations_2026_reset,121.53993181818183,106.965,18.35615,100.0,0.0,fastf1_constructor_form_v1
-2026-15|Audi,2026,15,2026-15,Audi,regulations_2026_reset,117.43021022727271,105.8595,11.2486,100.0,0.0,fastf1_constructor_form_v1
-2026-15|Cadillac,2026,15,2026-15,Cadillac,regulations_2026_reset,117.40367500000002,106.9025,18.47305,100.0,0.0,fastf1_constructor_form_v1
-2026-15|Ferrari,2026,15,2026-15,Ferrari,regulations_2026_reset,114.46581818181818,103.6105,5.38585,100.0,0.0,fastf1_constructor_form_v1
-2026-15|Haas F1 Team,2026,15,2026-15,Haas F1 Team,regulations_2026_reset,123.90833333333333,104.8955,14.51445,100.0,0.0,fastf1_constructor_form_v1
-2026-15|McLaren,2026,15,2026-15,McLaren,regulations_2026_reset,114.65745,103.518,6.36055,100.0,0.0,fastf1_constructor_form_v1
-2026-15|Mercedes,2026,15,2026-15,Mercedes,regulations_2026_reset,119.39287499999999,104.015,5.367699999999999,100.0,0.0,fastf1_constructor_form_v1
-2026-15|Racing Bulls,2026,15,2026-15,Racing Bulls,regulations_2026_reset,115.85183333333332,104.983,9.884599999999999,100.0,0.0,fastf1_constructor_form_v1
-2026-15|Red Bull Racing,2026,15,2026-15,Red Bull Racing,regulations_2026_reset,116.16652083333332,103.60300000000001,7.3367,100.0,0.0,fastf1_constructor_form_v1
-2026-15|Williams,2026,15,2026-15,Williams,regulations_2026_reset,117.71804615384616,104.7835,15.017,100.0,0.0,fastf1_constructor_form_v1
-2026-16|Alpine,2026,16,2026-16,Alpine,regulations_2026_reset,111.95668289473684,96.7945,11.99535,100.0,20.0,fastf1_constructor_form_v1
-2026-16|Aston Martin,2026,16,2026-16,Aston Martin,regulations_2026_reset,115.85307894736843,97.393,18.53765,100.0,20.0,fastf1_constructor_form_v1
-2026-16|Audi,2026,16,2026-16,Audi,regulations_2026_reset,109.22676113360326,97.392,11.4692,100.0,20.0,fastf1_constructor_form_v1
-2026-16|Cadillac,2026,16,2026-16,Cadillac,regulations_2026_reset,116.03960130718954,98.772,18.38875,100.0,20.0,fastf1_constructor_form_v1
-2026-16|Ferrari,2026,16,2026-16,Ferrari,regulations_2026_reset,112.56923366013072,95.547,5.5702,100.0,20.0,fastf1_constructor_form_v1
-2026-16|Haas F1 Team,2026,16,2026-16,Haas F1 Team,regulations_2026_reset,111.12549999999999,98.10650000000001,14.21635,100.0,20.0,fastf1_constructor_form_v1
-2026-16|McLaren,2026,16,2026-16,McLaren,regulations_2026_reset,112.38566666666668,95.7595,6.7067,100.0,20.0,fastf1_constructor_form_v1
-2026-16|Mercedes,2026,16,2026-16,Mercedes,regulations_2026_reset,109.24826307189542,95.751,5.58955,100.0,20.0,fastf1_constructor_form_v1
-2026-16|Racing Bulls,2026,16,2026-16,Racing Bulls,regulations_2026_reset,109.8876804347826,97.453,9.84435,100.0,20.0,fastf1_constructor_form_v1
-2026-16|Red Bull Racing,2026,16,2026-16,Red Bull Racing,regulations_2026_reset,109.19839743589743,95.344,7.04025,100.0,20.0,fastf1_constructor_form_v1
-2026-16|Williams,2026,16,2026-16,Williams,regulations_2026_reset,112.3370039473684,98.0635,14.76465,100.0,20.0,fastf1_constructor_form_v1
-2026-17|Alpine,2026,17,2026-17,Alpine,regulations_2026_reset,,92.743,11.80595,100.0,10.0,fastf1_constructor_form_v1
-2026-17|Aston Martin,2026,17,2026-17,Aston Martin,regulations_2026_reset,,94.58449999999999,17.936149999999998,100.0,10.0,fastf1_constructor_form_v1
-2026-17|Audi,2026,17,2026-17,Audi,regulations_2026_reset,,93.221,11.5281,100.0,10.0,fastf1_constructor_form_v1
-2026-17|Cadillac,2026,17,2026-17,Cadillac,regulations_2026_reset,,95.5535,18.4837,100.0,0.0,fastf1_constructor_form_v1
-2026-17|Ferrari,2026,17,2026-17,Ferrari,regulations_2026_reset,,91.4615,5.431699999999999,100.0,20.0,fastf1_constructor_form_v1
-2026-17|Haas F1 Team,2026,17,2026-17,Haas F1 Team,regulations_2026_reset,,93.1155,14.41815,100.0,20.0,fastf1_constructor_form_v1
-2026-17|McLaren,2026,17,2026-17,McLaren,regulations_2026_reset,,91.786,6.72135,100.0,20.0,fastf1_constructor_form_v1
-2026-17|Mercedes,2026,17,2026-17,Mercedes,regulations_2026_reset,,91.6545,6.105,100.0,10.0,fastf1_constructor_form_v1
-2026-17|Racing Bulls,2026,17,2026-17,Racing Bulls,regulations_2026_reset,,92.4085,10.1249,100.0,20.0,fastf1_constructor_form_v1
-2026-17|Red Bull Racing,2026,17,2026-17,Red Bull Racing,regulations_2026_reset,,91.373,6.9534,100.0,10.0,fastf1_constructor_form_v1
-2026-17|Williams,2026,17,2026-17,Williams,regulations_2026_reset,,93.9075,14.869700000000002,100.0,10.0,fastf1_constructor_form_v1
-2026-18|Alpine,2026,18,2026-18,Alpine,regulations_2026_reset,122.96765588235294,95.401,11.8351,100.0,0.0,openf1_constructor_form_v1
-2026-18|Aston Martin,2026,18,2026-18,Aston Martin,regulations_2026_reset,132.23374642857144,96.2475,17.75265,100.0,0.0,openf1_constructor_form_v1
-2026-18|Audi,2026,18,2026-18,Audi,regulations_2026_reset,123.48603571428572,95.39500000000001,11.69165,100.0,0.0,openf1_constructor_form_v1
-2026-18|Cadillac,2026,18,2026-18,Cadillac,regulations_2026_reset,136.3191875,97.47800000000001,18.625,100.0,0.0,openf1_constructor_form_v1
-2026-18|Ferrari,2026,18,2026-18,Ferrari,regulations_2026_reset,131.00603759398496,94.25450000000001,5.2163,100.0,0.0,openf1_constructor_form_v1
-2026-18|Haas F1 Team,2026,18,2026-18,Haas F1 Team,regulations_2026_reset,119.28182142857142,96.0615,14.30265,100.0,0.0,openf1_constructor_form_v1
-2026-18|McLaren,2026,18,2026-18,McLaren,regulations_2026_reset,124.84087878787881,94.59100000000001,6.478400000000001,100.0,0.0,openf1_constructor_form_v1
-2026-18|Mercedes,2026,18,2026-18,Mercedes,regulations_2026_reset,138.9543263888889,94.17,5.98305,100.0,0.0,openf1_constructor_form_v1
-2026-18|Racing Bulls,2026,18,2026-18,Racing Bulls,regulations_2026_reset,123.78873529411767,95.004,10.1445,100.0,0.0,openf1_constructor_form_v1
-2026-18|Red Bull Racing,2026,18,2026-18,Red Bull Racing,regulations_2026_reset,128.2651875,94.232,6.9178,100.0,0.0,openf1_constructor_form_v1
-2026-18|Williams,2026,18,2026-18,Williams,regulations_2026_reset,125.36338980263157,96.8685,15.038499999999999,100.0,0.0,openf1_constructor_form_v1
-2026-19|Alpine,2026,19,2026-19,Alpine,regulations_2026_reset,123.9902825,77.3965,12.125150000000001,93.33333333333333,0.0,openf1_constructor_form_v1
-2026-19|Aston Martin,2026,19,2026-19,Aston Martin,regulations_2026_reset,139.6685761904762,78.99000000000001,18.741600000000002,93.33333333333333,0.0,openf1_constructor_form_v1
-2026-19|Audi,2026,19,2026-19,Audi,regulations_2026_reset,114.20215384615385,77.493,11.61515,93.33333333333333,0.0,openf1_constructor_form_v1
-2026-19|Cadillac,2026,19,2026-19,Cadillac,regulations_2026_reset,111.58114416666666,79.4785,19.541633333333333,93.33333333333333,0.0,openf1_constructor_form_v1
-2026-19|Ferrari,2026,19,2026-19,Ferrari,regulations_2026_reset,106.07589102564103,76.5735,4.9994499999999995,100.0,0.0,openf1_constructor_form_v1
-2026-19|Haas F1 Team,2026,19,2026-19,Haas F1 Team,regulations_2026_reset,121.8953043478261,78.4025,14.978433333333333,93.33333333333333,0.0,openf1_constructor_form_v1
-2026-19|McLaren,2026,19,2026-19,McLaren,regulations_2026_reset,113.68619363636364,77.187,6.160966666666667,93.33333333333333,0.0,openf1_constructor_form_v1
-2026-19|Mercedes,2026,19,2026-19,Mercedes,regulations_2026_reset,134.13252272727274,76.615,5.4392,93.33333333333333,0.0,openf1_constructor_form_v1
-2026-19|Racing Bulls,2026,19,2026-19,Racing Bulls,regulations_2026_reset,115.74830357142858,77.07300000000001,10.096250000000001,93.33333333333333,0.0,openf1_constructor_form_v1
-2026-19|Red Bull Racing,2026,19,2026-19,Red Bull Racing,regulations_2026_reset,127.29591711229946,76.79599999999999,10.453333333333333,93.33333333333333,0.0,openf1_constructor_form_v1
-2026-19|Williams,2026,19,2026-19,Williams,regulations_2026_reset,129.2123325358852,78.5755,13.818833333333332,93.33333333333333,0.0,openf1_constructor_form_v1
-2026-20|Alpine,2026,20,2026-20,Alpine,regulations_2026_reset,102.66956689655173,93.388,14.670566666666666,93.33333333333333,30.0,openf1_constructor_form_v1
-2026-20|Aston Martin,2026,20,2026-20,Aston Martin,regulations_2026_reset,111.4875652173913,91.36250000000001,17.018,100.0,30.0,openf1_constructor_form_v1
-2026-20|Audi,2026,20,2026-20,Audi,regulations_2026_reset,107.13492,94.9625,15.152033333333334,93.33333333333333,24.44333333333333,openf1_constructor_form_v1
-2026-20|Cadillac,2026,20,2026-20,Cadillac,regulations_2026_reset,102.92411153846155,94.14150000000001,19.20573333333333,93.33333333333333,16.666666666666668,openf1_constructor_form_v1
-2026-20|Ferrari,2026,20,2026-20,Ferrari,regulations_2026_reset,102.5961164021164,89.0415,5.125,93.33333333333333,15.0,openf1_constructor_form_v1
-2026-20|Haas F1 Team,2026,20,2026-20,Haas F1 Team,regulations_2026_reset,111.79617111111111,90.3,14.2038,100.0,30.0,openf1_constructor_form_v1
-2026-20|McLaren,2026,20,2026-20,McLaren,regulations_2026_reset,103.73488048245613,88.9195,8.388133333333334,93.33333333333333,23.333333333333332,openf1_constructor_form_v1
-2026-20|Mercedes,2026,20,2026-20,Mercedes,regulations_2026_reset,93.99857598978289,87.42,5.93925,100.0,40.0,openf1_constructor_form_v1
-2026-20|Racing Bulls,2026,20,2026-20,Racing Bulls,regulations_2026_reset,100.1153392857143,89.368,9.948550000000001,100.0,30.0,openf1_constructor_form_v1
-2026-20|Red Bull Racing,2026,20,2026-20,Red Bull Racing,regulations_2026_reset,103.65280803571429,89.22800000000001,7.36405,100.0,30.0,openf1_constructor_form_v1
-2026-20|Williams,2026,20,2026-20,Williams,regulations_2026_reset,103.80131931034481,90.3515,15.0737,93.33333333333333,21.666666666666668,openf1_constructor_form_v1
+2026-01|Alpine,2026,1,2026-01,Alpine,regulations_2026_reset,197.0582142857143,80.85050000000001,,100.0,0.0,openf1_constructor_form_v1
+2026-01|Aston Martin,2026,1,2026-01,Aston Martin,regulations_2026_reset,177.45272222222218,81.969,,100.0,0.0,openf1_constructor_form_v1
+2026-01|Audi,2026,1,2026-01,Audi,regulations_2026_reset,124.07712428571429,80.262,,100.0,0.0,openf1_constructor_form_v1
+2026-01|Cadillac,2026,1,2026-01,Cadillac,regulations_2026_reset,144.6566,82.9245,,100.0,0.0,openf1_constructor_form_v1
+2026-01|Ferrari,2026,1,2026-01,Ferrari,regulations_2026_reset,137.30177237851663,79.4025,,100.0,0.0,openf1_constructor_form_v1
+2026-01|Haas F1 Team,2026,1,2026-01,Haas F1 Team,regulations_2026_reset,141.90355397727274,80.40100000000001,,100.0,0.0,openf1_constructor_form_v1
+2026-01|McLaren,2026,1,2026-01,McLaren,regulations_2026_reset,123.6333844537815,79.4275,,100.0,0.0,openf1_constructor_form_v1
+2026-01|Mercedes,2026,1,2026-01,Mercedes,regulations_2026_reset,139.75758971291867,78.6645,,100.0,0.0,openf1_constructor_form_v1
+2026-01|Racing Bulls,2026,1,2026-01,Racing Bulls,regulations_2026_reset,138.73035357142857,79.9825,,100.0,0.0,openf1_constructor_form_v1
+2026-01|Red Bull Racing,2026,1,2026-01,Red Bull Racing,regulations_2026_reset,133.83500000000004,90.664,,100.0,0.0,openf1_constructor_form_v1
+2026-01|Williams,2026,1,2026-01,Williams,regulations_2026_reset,113.53289523809526,80.941,,100.0,0.0,openf1_constructor_form_v1
+2026-02|Alpine,2026,2,2026-02,Alpine,regulations_2026_reset,,93.11500000000001,12.4389,100.0,0.0,openf1_constructor_form_v1
+2026-02|Aston Martin,2026,2,2026-02,Aston Martin,regulations_2026_reset,,95.599,18.145049999999998,100.0,0.0,openf1_constructor_form_v1
+2026-02|Audi,2026,2,2026-02,Audi,regulations_2026_reset,,93.45150000000001,11.27265,100.0,0.0,openf1_constructor_form_v1
+2026-02|Cadillac,2026,2,2026-02,Cadillac,regulations_2026_reset,,96.171,18.8611,100.0,0.0,openf1_constructor_form_v1
+2026-02|Ferrari,2026,2,2026-02,Ferrari,regulations_2026_reset,,92.42150000000001,4.01115,100.0,0.0,openf1_constructor_form_v1
+2026-02|Haas F1 Team,2026,2,2026-02,Haas F1 Team,regulations_2026_reset,,93.3675,12.20555,100.0,0.0,openf1_constructor_form_v1
+2026-02|McLaren,2026,2,2026-02,McLaren,regulations_2026_reset,,92.57900000000001,4.8034,100.0,0.0,openf1_constructor_form_v1
+2026-02|Mercedes,2026,2,2026-02,Mercedes,regulations_2026_reset,,92.175,5.699999999999999,100.0,0.0,openf1_constructor_form_v1
+2026-02|Racing Bulls,2026,2,2026-02,Racing Bulls,regulations_2026_reset,,93.7745,10.99445,100.0,0.0,openf1_constructor_form_v1
+2026-02|Red Bull Racing,2026,2,2026-02,Red Bull Racing,regulations_2026_reset,,93.0615,8.7722,100.0,0.0,openf1_constructor_form_v1
+2026-02|Williams,2026,2,2026-02,Williams,regulations_2026_reset,,94.5445,12.6315,100.0,0.0,openf1_constructor_form_v1
+2026-03|Alpine,2026,3,2026-03,Alpine,regulations_2026_reset,125.1534785714286,90.15899999999999,11.4643,100.0,0.0,openf1_constructor_form_v1
+2026-03|Aston Martin,2026,3,2026-03,Aston Martin,regulations_2026_reset,150.42075,92.783,18.63795,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-03|Audi,2026,3,2026-03,Audi,regulations_2026_reset,133.75136666666666,90.174,11.3025,100.0,0.0,openf1_constructor_form_v1
+2026-03|Cadillac,2026,3,2026-03,Cadillac,regulations_2026_reset,127.33815,92.268,18.9024,100.0,0.0,openf1_constructor_form_v1
+2026-03|Ferrari,2026,3,2026-03,Ferrari,regulations_2026_reset,136.02581842105263,89.435,3.39025,100.0,0.0,openf1_constructor_form_v1
+2026-03|Haas F1 Team,2026,3,2026-03,Haas F1 Team,regulations_2026_reset,122.92256136363636,90.6995,10.81305,100.0,0.0,openf1_constructor_form_v1
+2026-03|McLaren,2026,3,2026-03,McLaren,regulations_2026_reset,126.6101984126984,89.2705,5.8668,100.0,0.0,openf1_constructor_form_v1
+2026-03|Mercedes,2026,3,2026-03,Mercedes,regulations_2026_reset,115.68418137254903,88.92699999999999,5.6154,100.0,0.0,openf1_constructor_form_v1
+2026-03|Racing Bulls,2026,3,2026-03,Racing Bulls,regulations_2026_reset,131.32454545454547,90.30199999999999,11.4454,100.0,0.0,openf1_constructor_form_v1
+2026-03|Red Bull Racing,2026,3,2026-03,Red Bull Racing,regulations_2026_reset,125.6280378787879,90.12,8.3096,100.0,0.0,openf1_constructor_form_v1
+2026-03|Williams,2026,3,2026-03,Williams,regulations_2026_reset,124.5775707070707,91.0075,14.9165,100.0,0.0,openf1_constructor_form_v1
+2026-04|Alpine,2026,4,2026-04,Alpine,regulations_2026_reset,,88.786,11.39705,100.0,0.0,openf1_constructor_form_v1
+2026-04|Aston Martin,2026,4,2026-04,Aston Martin,regulations_2026_reset,,91.131,18.97225,100.0,0.0,openf1_constructor_form_v1
+2026-04|Audi,2026,4,2026-04,Audi,regulations_2026_reset,,91.588,10.7991,100.0,0.0,openf1_constructor_form_v1
+2026-04|Cadillac,2026,4,2026-04,Cadillac,regulations_2026_reset,,91.798,19.001350000000002,100.0,0.0,openf1_constructor_form_v1
+2026-04|Ferrari,2026,4,2026-04,Ferrari,regulations_2026_reset,,88.231,3.8176,100.0,0.0,openf1_constructor_form_v1
+2026-04|Haas F1 Team,2026,4,2026-04,Haas F1 Team,regulations_2026_reset,,89.55600000000001,11.738,100.0,0.0,openf1_constructor_form_v1
+2026-04|McLaren,2026,4,2026-04,McLaren,regulations_2026_reset,,88.2575,6.05055,100.0,0.0,openf1_constructor_form_v1
+2026-04|Mercedes,2026,4,2026-04,Mercedes,regulations_2026_reset,,87.9975,5.232749999999999,100.0,0.0,openf1_constructor_form_v1
+2026-04|Racing Bulls,2026,4,2026-04,Racing Bulls,regulations_2026_reset,,89.816,11.386849999999999,100.0,0.0,openf1_constructor_form_v1
+2026-04|Red Bull Racing,2026,4,2026-04,Red Bull Racing,regulations_2026_reset,,88.3765,9.02185,100.0,0.0,openf1_constructor_form_v1
+2026-04|Williams,2026,4,2026-04,Williams,regulations_2026_reset,,89.63,14.7743,100.0,0.0,openf1_constructor_form_v1
+2026-05|Alpine,2026,5,2026-05,Alpine,regulations_2026_reset,,73.94200000000001,10.802900000000001,100.0,22.5,openf1_constructor_form_v1
+2026-05|Aston Martin,2026,5,2026-05,Aston Martin,regulations_2026_reset,,75.6955,18.6821,100.0,0.0,openf1_constructor_form_v1
+2026-05|Audi,2026,5,2026-05,Audi,regulations_2026_reset,,73.9785,11.639949999999999,100.0,20.0,openf1_constructor_form_v1
+2026-05|Cadillac,2026,5,2026-05,Cadillac,regulations_2026_reset,,75.85050000000001,19.07275,100.0,0.0,openf1_constructor_form_v1
+2026-05|Ferrari,2026,5,2026-05,Ferrari,regulations_2026_reset,,72.922,3.661,100.0,10.0,openf1_constructor_form_v1
+2026-05|Haas F1 Team,2026,5,2026-05,Haas F1 Team,regulations_2026_reset,,74.6305,12.477,100.0,10.0,openf1_constructor_form_v1
+2026-05|McLaren,2026,5,2026-05,McLaren,regulations_2026_reset,,72.755,5.428850000000001,100.0,10.0,openf1_constructor_form_v1
+2026-05|Mercedes,2026,5,2026-05,Mercedes,regulations_2026_reset,,72.612,5.34515,100.0,10.0,openf1_constructor_form_v1
+2026-05|Racing Bulls,2026,5,2026-05,Racing Bulls,regulations_2026_reset,,73.58850000000001,12.9337,100.0,0.0,openf1_constructor_form_v1
+2026-05|Red Bull Racing,2026,5,2026-05,Red Bull Racing,regulations_2026_reset,,72.92099999999999,8.91415,100.0,0.0,openf1_constructor_form_v1
+2026-05|Williams,2026,5,2026-05,Williams,regulations_2026_reset,,74.562,13.9415,100.0,0.0,openf1_constructor_form_v1
+2026-06|Alpine,2026,6,2026-06,Alpine,regulations_2026_reset,133.79984027777778,73.6105,11.0003,100.0,40.0,openf1_constructor_form_v1
+2026-06|Aston Martin,2026,6,2026-06,Aston Martin,regulations_2026_reset,128.86998412698412,75.70500000000001,18.884999999999998,100.0,30.0,openf1_constructor_form_v1
+2026-06|Audi,2026,6,2026-06,Audi,regulations_2026_reset,124.52272923076922,74.2925,12.217649999999999,100.0,40.0,openf1_constructor_form_v1
+2026-06|Cadillac,2026,6,2026-06,Cadillac,regulations_2026_reset,126.56937719298249,75.015,18.9324,100.0,40.0,openf1_constructor_form_v1
+2026-06|Ferrari,2026,6,2026-06,Ferrari,regulations_2026_reset,113.77290838206628,72.315,3.9444,100.0,40.0,openf1_constructor_form_v1
+2026-06|Haas F1 Team,2026,6,2026-06,Haas F1 Team,regulations_2026_reset,116.96936007957561,74.768,13.027000000000001,100.0,40.0,openf1_constructor_form_v1
+2026-06|McLaren,2026,6,2026-06,McLaren,regulations_2026_reset,117.69880263157894,72.6945,5.6045,100.0,40.0,openf1_constructor_form_v1
+2026-06|Mercedes,2026,6,2026-06,Mercedes,regulations_2026_reset,123.03123076923077,72.24799999999999,4.98055,100.0,40.0,openf1_constructor_form_v1
+2026-06|Racing Bulls,2026,6,2026-06,Racing Bulls,regulations_2026_reset,118.61822192028984,73.83000000000001,12.331050000000001,100.0,30.0,openf1_constructor_form_v1
+2026-06|Red Bull Racing,2026,6,2026-06,Red Bull Racing,regulations_2026_reset,148.08730681818182,72.264,8.088049999999999,100.0,22.5,openf1_constructor_form_v1
+2026-06|Williams,2026,6,2026-06,Williams,regulations_2026_reset,113.17623333333333,73.801,13.913250000000001,100.0,40.0,openf1_constructor_form_v1
+2026-07|Alpine,2026,7,2026-07,Alpine,regulations_2026_reset,111.54028405797104,76.226,10.916250000000002,100.0,0.0,openf1_constructor_form_v1
+2026-07|Aston Martin,2026,7,2026-07,Aston Martin,regulations_2026_reset,178.03360576923077,78.78649999999999,18.985999999999997,100.0,0.0,openf1_constructor_form_v1
+2026-07|Audi,2026,7,2026-07,Audi,regulations_2026_reset,113.60850328947367,75.8845,12.0653,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-07|Cadillac,2026,7,2026-07,Cadillac,regulations_2026_reset,107.12121739130434,77.65100000000001,18.834400000000002,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-07|Ferrari,2026,7,2026-07,Ferrari,regulations_2026_reset,127.74197058823532,75.012,3.8804499999999997,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-07|Haas F1 Team,2026,7,2026-07,Haas F1 Team,regulations_2026_reset,101.71055718954248,76.731,13.2595,100.0,0.0,openf1_constructor_form_v1
+2026-07|McLaren,2026,7,2026-07,McLaren,regulations_2026_reset,104.6567492753623,75.0455,6.252649999999999,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-07|Mercedes,2026,7,2026-07,Mercedes,regulations_2026_reset,111.88437763157896,74.83850000000001,4.8329,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-07|Racing Bulls,2026,7,2026-07,Racing Bulls,regulations_2026_reset,103.67968421052632,75.7125,12.29515,100.0,0.0,openf1_constructor_form_v1
+2026-07|Red Bull Racing,2026,7,2026-07,Red Bull Racing,regulations_2026_reset,106.38029727272726,75.049,7.7927,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-07|Williams,2026,7,2026-07,Williams,regulations_2026_reset,117.93930952380954,77.1525,14.1378,100.0,0.0,openf1_constructor_form_v1
+2026-08|Alpine,2026,8,2026-08,Alpine,regulations_2026_reset,96.64120634920636,67.55850000000001,11.16245,100.0,0.0,openf1_constructor_form_v1
+2026-08|Aston Martin,2026,8,2026-08,Aston Martin,regulations_2026_reset,124.29591557017542,70.1525,19.85223333333333,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-08|Audi,2026,8,2026-08,Audi,regulations_2026_reset,105.85139122807018,67.452,9.842966666666667,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-08|Cadillac,2026,8,2026-08,Cadillac,regulations_2026_reset,109.476,68.9875,18.4072,100.0,0.0,openf1_constructor_form_v1
+2026-08|Ferrari,2026,8,2026-08,Ferrari,regulations_2026_reset,105.66012962962964,66.3785,5.6826333333333325,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-08|Haas F1 Team,2026,8,2026-08,Haas F1 Team,regulations_2026_reset,101.83846,67.66999999999999,13.4688,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-08|McLaren,2026,8,2026-08,McLaren,regulations_2026_reset,117.4930080128205,66.50649999999999,6.154,100.0,0.0,openf1_constructor_form_v1
+2026-08|Mercedes,2026,8,2026-08,Mercedes,regulations_2026_reset,100.9980113122172,66.2635,5.368550000000001,100.0,0.0,openf1_constructor_form_v1
+2026-08|Racing Bulls,2026,8,2026-08,Racing Bulls,regulations_2026_reset,101.4208379120879,66.981,13.995766666666668,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-08|Red Bull Racing,2026,8,2026-08,Red Bull Racing,regulations_2026_reset,128.17329545454547,66.5535,7.849550000000001,100.0,0.0,openf1_constructor_form_v1
+2026-08|Williams,2026,8,2026-08,Williams,regulations_2026_reset,112.13356818181819,68.3805,14.048449999999999,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-09|Alpine,2026,9,2026-09,Alpine,regulations_2026_reset,,90.69200000000001,11.59175,100.0,0.0,openf1_constructor_form_v1
+2026-09|Aston Martin,2026,9,2026-09,Aston Martin,regulations_2026_reset,,92.8755,18.7103,100.0,0.0,openf1_constructor_form_v1
+2026-09|Audi,2026,9,2026-09,Audi,regulations_2026_reset,,89.5,11.5302,100.0,0.0,openf1_constructor_form_v1
+2026-09|Cadillac,2026,9,2026-09,Cadillac,regulations_2026_reset,,91.339,18.47295,100.0,0.0,openf1_constructor_form_v1
+2026-09|Ferrari,2026,9,2026-09,Ferrari,regulations_2026_reset,,88.372,4.22665,100.0,0.0,openf1_constructor_form_v1
+2026-09|Haas F1 Team,2026,9,2026-09,Haas F1 Team,regulations_2026_reset,,90.5905,13.57155,100.0,0.0,openf1_constructor_form_v1
+2026-09|McLaren,2026,9,2026-09,McLaren,regulations_2026_reset,,88.9545,6.47555,100.0,0.0,openf1_constructor_form_v1
+2026-09|Mercedes,2026,9,2026-09,Mercedes,regulations_2026_reset,,88.29599999999999,5.17425,100.0,0.0,openf1_constructor_form_v1
+2026-09|Racing Bulls,2026,9,2026-09,Racing Bulls,regulations_2026_reset,,89.30250000000001,11.65205,100.0,0.0,openf1_constructor_form_v1
+2026-09|Red Bull Racing,2026,9,2026-09,Red Bull Racing,regulations_2026_reset,,88.8195,8.05955,100.0,0.0,openf1_constructor_form_v1
+2026-09|Williams,2026,9,2026-09,Williams,regulations_2026_reset,,90.6,14.376100000000001,100.0,0.0,openf1_constructor_form_v1
+2026-10|Alpine,2026,10,2026-10,Alpine,regulations_2026_reset,247.5248,106.3615,12.1664,100.0,0.0,openf1_constructor_form_v1
+2026-10|Aston Martin,2026,10,2026-10,Aston Martin,regulations_2026_reset,302.35597499999994,110.0895,19.12476666666667,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-10|Audi,2026,10,2026-10,Audi,regulations_2026_reset,304.38975,106.1495,11.6268,100.0,0.0,openf1_constructor_form_v1
+2026-10|Cadillac,2026,10,2026-10,Cadillac,regulations_2026_reset,240.4667777777778,107.89699999999999,18.7691,100.0,0.0,openf1_constructor_form_v1
+2026-10|Ferrari,2026,10,2026-10,Ferrari,regulations_2026_reset,329.76329166666665,104.894,4.2015,100.0,0.0,openf1_constructor_form_v1
+2026-10|Haas F1 Team,2026,10,2026-10,Haas F1 Team,regulations_2026_reset,317.7161666666667,107.28999999999999,14.05395,100.0,0.0,openf1_constructor_form_v1
+2026-10|McLaren,2026,10,2026-10,McLaren,regulations_2026_reset,221.88544444444443,104.9085,6.4148499999999995,100.0,0.0,openf1_constructor_form_v1
+2026-10|Mercedes,2026,10,2026-10,Mercedes,regulations_2026_reset,215.29410000000001,104.61500000000001,4.89035,100.0,0.0,openf1_constructor_form_v1
+2026-10|Racing Bulls,2026,10,2026-10,Racing Bulls,regulations_2026_reset,239.75277083333333,105.6315,11.37455,100.0,0.0,openf1_constructor_form_v1
+2026-10|Red Bull Racing,2026,10,2026-10,Red Bull Racing,regulations_2026_reset,160.22700454545455,105.25049999999999,7.60435,100.0,0.0,openf1_constructor_form_v1
+2026-10|Williams,2026,10,2026-10,Williams,regulations_2026_reset,247.02655555555555,106.9485,14.26445,100.0,0.0,openf1_constructor_form_v1
+2026-11|Alpine,2026,11,2026-11,Alpine,regulations_2026_reset,137.86596666666668,78.93549999999999,10.982833333333334,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-11|Aston Martin,2026,11,2026-11,Aston Martin,regulations_2026_reset,100.18616666666668,80.2335,18.911050000000003,100.0,0.0,openf1_constructor_form_v1
+2026-11|Audi,2026,11,2026-11,Audi,regulations_2026_reset,122.96872321428572,78.854,11.4658,100.0,0.0,openf1_constructor_form_v1
+2026-11|Cadillac,2026,11,2026-11,Cadillac,regulations_2026_reset,112.20581818181819,81.104,19.283133333333335,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-11|Ferrari,2026,11,2026-11,Ferrari,regulations_2026_reset,116.01901262626262,77.332,4.4597999999999995,100.0,0.0,openf1_constructor_form_v1
+2026-11|Haas F1 Team,2026,11,2026-11,Haas F1 Team,regulations_2026_reset,111.99879769736842,79.98349999999999,14.755566666666667,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-11|McLaren,2026,11,2026-11,McLaren,regulations_2026_reset,118.71798232323232,77.4455,8.151266666666666,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-11|Mercedes,2026,11,2026-11,Mercedes,regulations_2026_reset,104.87853787878788,77.6195,8.123866666666666,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-11|Racing Bulls,2026,11,2026-11,Racing Bulls,regulations_2026_reset,110.23161904761903,78.523,10.866150000000001,100.0,0.0,openf1_constructor_form_v1
+2026-11|Red Bull Racing,2026,11,2026-11,Red Bull Racing,regulations_2026_reset,132.6185701754386,77.7905,7.64315,100.0,0.0,openf1_constructor_form_v1
+2026-11|Williams,2026,11,2026-11,Williams,regulations_2026_reset,124.6582425,80.6395,14.1844,100.0,0.0,openf1_constructor_form_v1
+2026-12|Alpine,2026,12,2026-12,Alpine,regulations_2026_reset,,72.708,12.3144,100.0,40.0,openf1_constructor_form_v1
+2026-12|Aston Martin,2026,12,2026-12,Aston Martin,regulations_2026_reset,,73.73400000000001,18.2351,100.0,60.0,openf1_constructor_form_v1
+2026-12|Audi,2026,12,2026-12,Audi,regulations_2026_reset,,72.43799999999999,11.156749999999999,100.0,70.0,openf1_constructor_form_v1
+2026-12|Cadillac,2026,12,2026-12,Cadillac,regulations_2026_reset,,74.4855,18.47755,100.0,40.0,openf1_constructor_form_v1
+2026-12|Ferrari,2026,12,2026-12,Ferrari,regulations_2026_reset,,71.52600000000001,4.274150000000001,100.0,80.0,openf1_constructor_form_v1
+2026-12|Haas F1 Team,2026,12,2026-12,Haas F1 Team,regulations_2026_reset,,73.4815,14.3647,100.0,70.0,openf1_constructor_form_v1
+2026-12|McLaren,2026,12,2026-12,McLaren,regulations_2026_reset,,71.23400000000001,6.8598,100.0,50.0,openf1_constructor_form_v1
+2026-12|Mercedes,2026,12,2026-12,Mercedes,regulations_2026_reset,,71.2805,5.16065,100.0,70.0,openf1_constructor_form_v1
+2026-12|Racing Bulls,2026,12,2026-12,Racing Bulls,regulations_2026_reset,,72.406,10.7856,100.0,80.0,openf1_constructor_form_v1
+2026-12|Red Bull Racing,2026,12,2026-12,Red Bull Racing,regulations_2026_reset,,71.6755,9.1908,100.0,77.5,openf1_constructor_form_v1
+2026-12|Williams,2026,12,2026-12,Williams,regulations_2026_reset,,73.378,14.70835,100.0,80.0,openf1_constructor_form_v1
+2026-13|Alpine,2026,13,2026-13,Alpine,regulations_2026_reset,126.68318421052632,82.003,12.368833333333335,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-13|Aston Martin,2026,13,2026-13,Aston Martin,regulations_2026_reset,131.1703088235294,85.186,18.23045,100.0,0.0,openf1_constructor_form_v1
+2026-13|Audi,2026,13,2026-13,Audi,regulations_2026_reset,122.75950833333336,82.648,11.0889,100.0,0.0,openf1_constructor_form_v1
+2026-13|Cadillac,2026,13,2026-13,Cadillac,regulations_2026_reset,118.78017500000001,84.4795,19.387999999999998,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-13|Ferrari,2026,13,2026-13,Ferrari,regulations_2026_reset,111.36963322368422,82.0075,4.34975,100.0,0.0,openf1_constructor_form_v1
+2026-13|Haas F1 Team,2026,13,2026-13,Haas F1 Team,regulations_2026_reset,115.56255,83.10499999999999,14.65615,100.0,0.0,openf1_constructor_form_v1
+2026-13|McLaren,2026,13,2026-13,McLaren,regulations_2026_reset,133.45175840336134,82.0165,6.33355,100.0,0.0,openf1_constructor_form_v1
+2026-13|Mercedes,2026,13,2026-13,Mercedes,regulations_2026_reset,116.35923550724638,81.864,5.14085,100.0,0.0,openf1_constructor_form_v1
+2026-13|Racing Bulls,2026,13,2026-13,Racing Bulls,regulations_2026_reset,116.52239682539684,83.0205,11.245899999999999,100.0,0.0,openf1_constructor_form_v1
+2026-13|Red Bull Racing,2026,13,2026-13,Red Bull Racing,regulations_2026_reset,117.80425783699059,82.4455,11.5792,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-13|Williams,2026,13,2026-13,Williams,regulations_2026_reset,116.36470709382151,83.9045,15.003966666666665,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-14|Alpine,2026,14,2026-14,Alpine,regulations_2026_reset,176.61546428571427,93.328,11.761949999999999,100.0,0.0,openf1_constructor_form_v1
+2026-14|Aston Martin,2026,14,2026-14,Aston Martin,regulations_2026_reset,155.7189431818182,99.5485,18.41715,100.0,0.0,openf1_constructor_form_v1
+2026-14|Audi,2026,14,2026-14,Audi,regulations_2026_reset,144.8876113445378,93.3055,11.17315,100.0,0.0,openf1_constructor_form_v1
+2026-14|Cadillac,2026,14,2026-14,Cadillac,regulations_2026_reset,176.58188958333335,96.96199999999999,18.595,100.0,0.0,openf1_constructor_form_v1
+2026-14|Ferrari,2026,14,2026-14,Ferrari,regulations_2026_reset,171.24807563025212,92.016,4.9247,100.0,0.0,openf1_constructor_form_v1
+2026-14|Haas F1 Team,2026,14,2026-14,Haas F1 Team,regulations_2026_reset,139.23754385964912,93.667,14.5689,100.0,0.0,openf1_constructor_form_v1
+2026-14|McLaren,2026,14,2026-14,McLaren,regulations_2026_reset,178.0026,92.059,6.26445,100.0,0.0,openf1_constructor_form_v1
+2026-14|Mercedes,2026,14,2026-14,Mercedes,regulations_2026_reset,177.14076875,91.99199999999999,5.5352,100.0,0.0,openf1_constructor_form_v1
+2026-14|Racing Bulls,2026,14,2026-14,Racing Bulls,regulations_2026_reset,174.21954166666663,93.5625,11.204833333333333,100.0,0.0,openf1_constructor_form_v1
+2026-14|Red Bull Racing,2026,14,2026-14,Red Bull Racing,regulations_2026_reset,120.20828571428572,92.14,8.5989,100.0,0.0,openf1_constructor_form_v1
+2026-14|Williams,2026,14,2026-14,Williams,regulations_2026_reset,182.39416517857143,95.3095,14.925,100.0,0.0,openf1_constructor_form_v1
+2026-15|Alpine,2026,15,2026-15,Alpine,regulations_2026_reset,148.39333333333332,104.36500000000001,11.82765,100.0,0.0,openf1_constructor_form_v1
+2026-15|Aston Martin,2026,15,2026-15,Aston Martin,regulations_2026_reset,137.39498333333333,106.965,18.08175,100.0,0.0,openf1_constructor_form_v1
+2026-15|Audi,2026,15,2026-15,Audi,regulations_2026_reset,142.35401666666664,105.8595,10.9885,100.0,0.0,openf1_constructor_form_v1
+2026-15|Cadillac,2026,15,2026-15,Cadillac,regulations_2026_reset,140.1065888888889,106.9025,18.5731,100.0,0.0,openf1_constructor_form_v1
+2026-15|Ferrari,2026,15,2026-15,Ferrari,regulations_2026_reset,150.79851904761904,103.6105,5.1693999999999996,100.0,0.0,openf1_constructor_form_v1
+2026-15|Haas F1 Team,2026,15,2026-15,Haas F1 Team,regulations_2026_reset,139.81,104.8955,14.39485,100.0,0.0,openf1_constructor_form_v1
+2026-15|McLaren,2026,15,2026-15,McLaren,regulations_2026_reset,139.10260714285715,103.518,6.48585,100.0,0.0,openf1_constructor_form_v1
+2026-15|Mercedes,2026,15,2026-15,Mercedes,regulations_2026_reset,143.781,104.015,5.456849999999999,100.0,0.0,openf1_constructor_form_v1
+2026-15|Racing Bulls,2026,15,2026-15,Racing Bulls,regulations_2026_reset,144.78581250000002,104.983,10.030750000000001,100.0,0.0,openf1_constructor_form_v1
+2026-15|Red Bull Racing,2026,15,2026-15,Red Bull Racing,regulations_2026_reset,157.48079743589741,103.60300000000001,7.7514,100.0,0.0,openf1_constructor_form_v1
+2026-15|Williams,2026,15,2026-15,Williams,regulations_2026_reset,144.0414110576923,104.7835,14.96185,100.0,0.0,openf1_constructor_form_v1
+2026-16|Alpine,2026,16,2026-16,Alpine,regulations_2026_reset,114.84768840579709,96.7945,11.90325,100.0,0.0,openf1_constructor_form_v1
+2026-16|Aston Martin,2026,16,2026-16,Aston Martin,regulations_2026_reset,119.43477232142857,97.393,18.2471,100.0,0.0,openf1_constructor_form_v1
+2026-16|Audi,2026,16,2026-16,Audi,regulations_2026_reset,135.64970230263157,97.392,11.187000000000001,100.0,0.0,openf1_constructor_form_v1
+2026-16|Cadillac,2026,16,2026-16,Cadillac,regulations_2026_reset,116.7530909090909,98.772,18.4628,100.0,0.0,openf1_constructor_form_v1
+2026-16|Ferrari,2026,16,2026-16,Ferrari,regulations_2026_reset,121.15998897058824,95.547,5.343299999999999,100.0,0.0,openf1_constructor_form_v1
+2026-16|Haas F1 Team,2026,16,2026-16,Haas F1 Team,regulations_2026_reset,119.24321875,98.10650000000001,14.1213,100.0,0.0,openf1_constructor_form_v1
+2026-16|McLaren,2026,16,2026-16,McLaren,regulations_2026_reset,117.54814230769232,95.7595,6.754149999999999,100.0,0.0,openf1_constructor_form_v1
+2026-16|Mercedes,2026,16,2026-16,Mercedes,regulations_2026_reset,128.02355,95.751,5.6274999999999995,100.0,0.0,openf1_constructor_form_v1
+2026-16|Racing Bulls,2026,16,2026-16,Racing Bulls,regulations_2026_reset,114.84213888888888,97.453,10.18205,100.0,0.0,openf1_constructor_form_v1
+2026-16|Red Bull Racing,2026,16,2026-16,Red Bull Racing,regulations_2026_reset,134.03987499999997,95.344,7.43215,100.0,0.0,openf1_constructor_form_v1
+2026-16|Williams,2026,16,2026-16,Williams,regulations_2026_reset,117.87747117794487,98.0635,14.72145,100.0,0.0,openf1_constructor_form_v1
+2026-17|Alpine,2026,17,2026-17,Alpine,regulations_2026_reset,,92.743,11.84805,100.0,0.0,openf1_constructor_form_v1
+2026-17|Aston Martin,2026,17,2026-17,Aston Martin,regulations_2026_reset,,94.58449999999999,17.7052,100.0,0.0,openf1_constructor_form_v1
+2026-17|Audi,2026,17,2026-17,Audi,regulations_2026_reset,,93.221,11.30765,100.0,0.0,openf1_constructor_form_v1
+2026-17|Cadillac,2026,17,2026-17,Cadillac,regulations_2026_reset,,95.5535,18.54105,100.0,0.0,openf1_constructor_form_v1
+2026-17|Ferrari,2026,17,2026-17,Ferrari,regulations_2026_reset,,91.4615,5.242100000000001,100.0,0.0,openf1_constructor_form_v1
+2026-17|Haas F1 Team,2026,17,2026-17,Haas F1 Team,regulations_2026_reset,,93.1155,14.2299,100.0,0.0,openf1_constructor_form_v1
+2026-17|McLaren,2026,17,2026-17,McLaren,regulations_2026_reset,,91.786,6.7629,100.0,0.0,openf1_constructor_form_v1
+2026-17|Mercedes,2026,17,2026-17,Mercedes,regulations_2026_reset,,91.6545,6.0895,100.0,0.0,openf1_constructor_form_v1
+2026-17|Racing Bulls,2026,17,2026-17,Racing Bulls,regulations_2026_reset,,92.4085,10.3985,100.0,0.0,openf1_constructor_form_v1
+2026-17|Red Bull Racing,2026,17,2026-17,Red Bull Racing,regulations_2026_reset,,177.188,7.3027,100.0,0.0,openf1_constructor_form_v1
+2026-17|Williams,2026,17,2026-17,Williams,regulations_2026_reset,,93.9075,14.79295,100.0,0.0,openf1_constructor_form_v1
+2026-18|Alpine,2026,18,2026-18,Alpine,regulations_2026_reset,122.96765588235294,95.401,11.8985,100.0,0.0,openf1_constructor_form_v1
+2026-18|Aston Martin,2026,18,2026-18,Aston Martin,regulations_2026_reset,132.23374642857144,96.2475,17.6706,100.0,0.0,openf1_constructor_form_v1
+2026-18|Audi,2026,18,2026-18,Audi,regulations_2026_reset,123.48603571428572,95.39500000000001,11.5719,100.0,0.0,openf1_constructor_form_v1
+2026-18|Cadillac,2026,18,2026-18,Cadillac,regulations_2026_reset,136.3191875,97.47800000000001,18.5693,100.0,0.0,openf1_constructor_form_v1
+2026-18|Ferrari,2026,18,2026-18,Ferrari,regulations_2026_reset,131.00603759398496,94.25450000000001,5.066599999999999,100.0,0.0,openf1_constructor_form_v1
+2026-18|Haas F1 Team,2026,18,2026-18,Haas F1 Team,regulations_2026_reset,119.28182142857142,96.0615,14.09955,100.0,0.0,openf1_constructor_form_v1
+2026-18|McLaren,2026,18,2026-18,McLaren,regulations_2026_reset,124.84087878787881,94.59100000000001,6.54,100.0,0.0,openf1_constructor_form_v1
+2026-18|Mercedes,2026,18,2026-18,Mercedes,regulations_2026_reset,138.9543263888889,94.17,6.1204,100.0,0.0,openf1_constructor_form_v1
+2026-18|Racing Bulls,2026,18,2026-18,Racing Bulls,regulations_2026_reset,123.78873529411767,95.004,10.42245,100.0,0.0,openf1_constructor_form_v1
+2026-18|Red Bull Racing,2026,18,2026-18,Red Bull Racing,regulations_2026_reset,128.2651875,94.232,7.566700000000001,100.0,0.0,openf1_constructor_form_v1
+2026-18|Williams,2026,18,2026-18,Williams,regulations_2026_reset,125.36338980263157,96.8685,14.93085,100.0,0.0,openf1_constructor_form_v1
+2026-19|Alpine,2026,19,2026-19,Alpine,regulations_2026_reset,123.9902825,77.3965,12.154250000000001,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-19|Aston Martin,2026,19,2026-19,Aston Martin,regulations_2026_reset,139.6685761904762,78.99000000000001,18.262,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-19|Audi,2026,19,2026-19,Audi,regulations_2026_reset,114.20215384615385,77.493,11.5156,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-19|Cadillac,2026,19,2026-19,Cadillac,regulations_2026_reset,111.58114416666666,79.4785,19.468033333333334,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-19|Ferrari,2026,19,2026-19,Ferrari,regulations_2026_reset,106.07589102564103,76.5735,4.8823,100.0,0.0,openf1_constructor_form_v1
+2026-19|Haas F1 Team,2026,19,2026-19,Haas F1 Team,regulations_2026_reset,121.8953043478261,78.4025,14.846466666666666,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-19|McLaren,2026,19,2026-19,McLaren,regulations_2026_reset,113.68619363636364,77.187,7.038499999999999,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-19|Mercedes,2026,19,2026-19,Mercedes,regulations_2026_reset,134.13252272727274,76.615,6.936233333333334,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-19|Racing Bulls,2026,19,2026-19,Racing Bulls,regulations_2026_reset,115.74830357142858,77.07300000000001,10.3513,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-19|Red Bull Racing,2026,19,2026-19,Red Bull Racing,regulations_2026_reset,127.29591711229946,76.79599999999999,10.813600000000001,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-19|Williams,2026,19,2026-19,Williams,regulations_2026_reset,129.2123325358852,78.5755,14.29,93.33333333333333,0.0,openf1_constructor_form_v1
+2026-20|Alpine,2026,20,2026-20,Alpine,regulations_2026_reset,102.66956689655173,93.388,14.6995,93.33333333333333,30.0,openf1_constructor_form_v1
+2026-20|Aston Martin,2026,20,2026-20,Aston Martin,regulations_2026_reset,111.4875652173913,91.36250000000001,17.0162,100.0,30.0,openf1_constructor_form_v1
+2026-20|Audi,2026,20,2026-20,Audi,regulations_2026_reset,107.13492,94.9625,15.093466666666666,93.33333333333333,24.44333333333333,openf1_constructor_form_v1
+2026-20|Cadillac,2026,20,2026-20,Cadillac,regulations_2026_reset,102.92411153846155,94.14150000000001,19.2129,93.33333333333333,16.666666666666668,openf1_constructor_form_v1
+2026-20|Ferrari,2026,20,2026-20,Ferrari,regulations_2026_reset,102.5961164021164,89.0415,5.8256000000000006,93.33333333333333,15.0,openf1_constructor_form_v1
+2026-20|Haas F1 Team,2026,20,2026-20,Haas F1 Team,regulations_2026_reset,111.79617111111111,90.3,14.1071,100.0,30.0,openf1_constructor_form_v1
+2026-20|McLaren,2026,20,2026-20,McLaren,regulations_2026_reset,103.73488048245613,88.9195,8.3765,93.33333333333333,23.333333333333332,openf1_constructor_form_v1
+2026-20|Mercedes,2026,20,2026-20,Mercedes,regulations_2026_reset,93.99857598978289,87.42,6.055,100.0,40.0,openf1_constructor_form_v1
+2026-20|Racing Bulls,2026,20,2026-20,Racing Bulls,regulations_2026_reset,100.1153392857143,89.368,10.17985,100.0,30.0,openf1_constructor_form_v1
+2026-20|Red Bull Racing,2026,20,2026-20,Red Bull Racing,regulations_2026_reset,103.65280803571429,89.22800000000001,7.84065,100.0,30.0,openf1_constructor_form_v1
+2026-20|Williams,2026,20,2026-20,Williams,regulations_2026_reset,103.80131931034481,90.3515,15.036166666666666,93.33333333333333,21.666666666666668,openf1_constructor_form_v1
+2026-21|Alpine,2026,21,2026-21,Alpine,regulations_2026_reset,147.9919785714286,94.7705,12.0551,100.0,0.0,openf1_constructor_form_v1
+2026-21|Aston Martin,2026,21,2026-21,Aston Martin,regulations_2026_reset,156.64716208791208,97.475,16.879350000000002,100.0,0.0,openf1_constructor_form_v1
+2026-21|Audi,2026,21,2026-21,Audi,regulations_2026_reset,190.03803472222225,95.72649999999999,11.65475,100.0,0.0,openf1_constructor_form_v1
+2026-21|Cadillac,2026,21,2026-21,Cadillac,regulations_2026_reset,192.39283333333336,97.49199999999999,18.59395,100.0,0.0,openf1_constructor_form_v1
+2026-21|Ferrari,2026,21,2026-21,Ferrari,regulations_2026_reset,124.717825,95.1465,5.2364,100.0,0.0,openf1_constructor_form_v1
+2026-21|Haas F1 Team,2026,21,2026-21,Haas F1 Team,regulations_2026_reset,157.69314285714287,108.005,13.9679,100.0,0.0,openf1_constructor_form_v1
+2026-21|McLaren,2026,21,2026-21,McLaren,regulations_2026_reset,181.04871367521366,94.5035,6.7156,100.0,0.0,openf1_constructor_form_v1
+2026-21|Mercedes,2026,21,2026-21,Mercedes,regulations_2026_reset,160.83697902097902,94.05850000000001,6.1817,100.0,0.0,openf1_constructor_form_v1
+2026-21|Racing Bulls,2026,21,2026-21,Racing Bulls,regulations_2026_reset,119.31625,94.858,10.0197,100.0,0.0,openf1_constructor_form_v1
+2026-21|Red Bull Racing,2026,21,2026-21,Red Bull Racing,regulations_2026_reset,162.75829166666665,94.3715,7.76605,100.0,0.0,openf1_constructor_form_v1
+2026-21|Williams,2026,21,2026-21,Williams,regulations_2026_reset,152.60293333333334,95.722,15.124749999999999,100.0,0.0,openf1_constructor_form_v1
+2026-22|Alpine,2026,22,2026-22,Alpine,regulations_2026_reset,140.91222826086954,83.6135,11.595600000000001,100.0,0.0,openf1_constructor_form_v1
+2026-22|Aston Martin,2026,22,2026-22,Aston Martin,regulations_2026_reset,138.87740476190476,84.97999999999999,16.85225,100.0,0.0,openf1_constructor_form_v1
+2026-22|Audi,2026,22,2026-22,Audi,regulations_2026_reset,138.28967749999998,83.76050000000001,11.94185,100.0,0.0,openf1_constructor_form_v1
+2026-22|Cadillac,2026,22,2026-22,Cadillac,regulations_2026_reset,123.468835839599,85.581,18.51525,100.0,0.0,openf1_constructor_form_v1
+2026-22|Ferrari,2026,22,2026-22,Ferrari,regulations_2026_reset,156.50043571428574,83.0315,5.589449999999999,100.0,0.0,openf1_constructor_form_v1
+2026-22|Haas F1 Team,2026,22,2026-22,Haas F1 Team,regulations_2026_reset,106.76756000000002,83.367,14.1758,100.0,0.0,openf1_constructor_form_v1
+2026-22|McLaren,2026,22,2026-22,McLaren,regulations_2026_reset,150.40786956521737,82.21000000000001,6.5892,100.0,0.0,openf1_constructor_form_v1
+2026-22|Mercedes,2026,22,2026-22,Mercedes,regulations_2026_reset,130.84474260869564,81.75899999999999,6.06905,100.0,0.0,openf1_constructor_form_v1
+2026-22|Racing Bulls,2026,22,2026-22,Racing Bulls,regulations_2026_reset,127.2502626811594,83.0795,10.0574,100.0,0.0,openf1_constructor_form_v1
+2026-22|Red Bull Racing,2026,22,2026-22,Red Bull Racing,regulations_2026_reset,151.970169384058,82.3115,7.80505,100.0,0.0,openf1_constructor_form_v1
+2026-22|Williams,2026,22,2026-22,Williams,regulations_2026_reset,153.80828260869566,84.46100000000001,14.88005,100.0,0.0,openf1_constructor_form_v1

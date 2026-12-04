@@ -34,7 +34,7 @@ def iso(value: datetime) -> str:
 
 def first_lap_windows() -> dict[int, tuple[datetime, datetime]]:
     by_round: dict[int, list[tuple[datetime, datetime]]] = defaultdict(list)
-    for row in read_csv(DATA / "canonical_fastf1" / "laps_canonical.csv"):
+    for row in read_csv(DATA / "canonical_sessions" / "laps_canonical.csv"):
         if row["season"] != "2026" or row["session_code"] != "R" or row["lap_number"] != "1":
             continue
         try:

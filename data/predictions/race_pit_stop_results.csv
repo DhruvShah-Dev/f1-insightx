@@ -13,8 +13,11 @@ race_id,season,round,driver_id,pit_duration_s,source_label
 2026-12-zandvoort,2026,12,colapinto,12.0,openf1_pit_v1
 2026-13-monza,2026,13,hulkenberg,24.2,openf1_pit_v1
 2026-14-madring,2026,14,russell,30.6,openf1_pit_v1
+2026-15-baku,2026,15,77,15.0,openf1_pit_v1
 2026-17-marina_bay,2026,17,antonelli,23.5,openf1_pit_v1
 2026-18-americas,2026,18,piastri,23.4,openf1_pit_v1
 2026-19-rodriguez,2026,19,hulkenberg,21.9,openf1_pit_v1
 2026-20-interlagos,2026,20,3,23.346,openf1_pit_v1
+2026-21-vegas,2026,21,3,21.22,openf1_pit_v1
+2026-22-losail,2026,22,bortoleto,27.823,openf1_pit_v1
 2026-16-sepang,2026,16,antonelli,27.2,openf1_pit_v1

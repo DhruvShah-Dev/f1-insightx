@@ -1946,12 +1946,212 @@
           "status": "existing_aggregate"
         }
       }
+    },
+    "11413": {
+      "meeting_key": 1300,
+      "code": "FP1",
+      "endpoints": {
+        "car_data": {
+          "windows_downloaded": 3,
+          "status": "complete_time_windows",
+          "rows": 400664,
+          "reference_driver": 1,
+          "reference_rows": 18212
+        },
+        "location": {
+          "windows_downloaded": 3,
+          "status": "complete_time_windows",
+          "rows": 412918,
+          "reference_driver": 1,
+          "reference_rows": 18769
+        }
+      }
+    },
+    "11414": {
+      "meeting_key": 1300,
+      "code": "FP2",
+      "endpoints": {
+        "car_data": {
+          "windows_downloaded": 4,
+          "status": "complete_time_windows",
+          "rows": 409222,
+          "reference_driver": 1,
+          "reference_rows": 18601
+        },
+        "location": {
+          "windows_downloaded": 4,
+          "status": "complete_time_windows",
+          "rows": 421168,
+          "reference_driver": 1,
+          "reference_rows": 19144
+        }
+      }
+    },
+    "11415": {
+      "meeting_key": 1300,
+      "code": "FP3",
+      "endpoints": {
+        "car_data": {
+          "windows_downloaded": 4,
+          "status": "complete_time_windows",
+          "rows": 397540,
+          "reference_driver": 1,
+          "reference_rows": 18070
+        },
+        "location": {
+          "windows_downloaded": 4,
+          "status": "complete_time_windows",
+          "rows": 410718,
+          "reference_driver": 1,
+          "reference_rows": 18669
+        }
+      }
+    },
+    "11416": {
+      "meeting_key": 1300,
+      "code": "Q",
+      "endpoints": {
+        "car_data": {
+          "windows_downloaded": 4,
+          "status": "complete_time_windows",
+          "rows": 379104,
+          "reference_driver": 1,
+          "reference_rows": 17232
+        },
+        "location": {
+          "windows_downloaded": 5,
+          "status": "complete_time_windows",
+          "rows": 398772,
+          "reference_driver": 1,
+          "reference_rows": 18126
+        }
+      }
+    },
+    "11420": {
+      "meeting_key": 1300,
+      "code": "R",
+      "endpoints": {
+        "car_data": {
+          "windows_downloaded": 6,
+          "status": "complete_time_windows",
+          "rows": 709082,
+          "reference_driver": 1,
+          "reference_rows": 32231
+        },
+        "location": {
+          "windows_downloaded": 6,
+          "status": "complete_time_windows",
+          "rows": 742638,
+          "reference_driver": 1,
+          "reference_rows": 33252
+        }
+      }
+    },
+    "11421": {
+      "meeting_key": 1301,
+      "code": "FP1",
+      "endpoints": {
+        "car_data": {
+          "windows_downloaded": 4,
+          "status": "complete_time_windows",
+          "rows": 362186,
+          "reference_driver": 1,
+          "reference_rows": 16463
+        },
+        "location": {
+          "windows_downloaded": 4,
+          "status": "complete_time_windows",
+          "rows": 376222,
+          "reference_driver": 1,
+          "reference_rows": 17101
+        }
+      }
+    },
+    "11422": {
+      "meeting_key": 1301,
+      "code": "FP2",
+      "endpoints": {
+        "car_data": {
+          "windows_downloaded": 5,
+          "status": "complete_time_windows",
+          "rows": 461846,
+          "reference_driver": 1,
+          "reference_rows": 20993
+        },
+        "location": {
+          "windows_downloaded": 5,
+          "status": "complete_time_windows",
+          "rows": 476432,
+          "reference_driver": 1,
+          "reference_rows": 21656
+        }
+      }
+    },
+    "11423": {
+      "meeting_key": 1301,
+      "code": "FP3",
+      "endpoints": {
+        "car_data": {
+          "windows_downloaded": 4,
+          "status": "complete_time_windows",
+          "rows": 386980,
+          "reference_driver": 1,
+          "reference_rows": 17590
+        },
+        "location": {
+          "windows_downloaded": 4,
+          "status": "complete_time_windows",
+          "rows": 403282,
+          "reference_driver": 1,
+          "reference_rows": 18331
+        }
+      }
+    },
+    "11424": {
+      "meeting_key": 1301,
+      "code": "Q",
+      "endpoints": {
+        "car_data": {
+          "windows_downloaded": 4,
+          "status": "complete_time_windows",
+          "rows": 360206,
+          "reference_driver": 1,
+          "reference_rows": 16373
+        },
+        "location": {
+          "windows_downloaded": 4,
+          "status": "complete_time_windows",
+          "rows": 371888,
+          "reference_driver": 1,
+          "reference_rows": 16904
+        }
+      }
+    },
+    "11428": {
+      "meeting_key": 1301,
+      "code": "R",
+      "endpoints": {
+        "car_data": {
+          "windows_downloaded": 6,
+          "status": "complete_time_windows",
+          "rows": 691548,
+          "reference_driver": 1,
+          "reference_rows": 31434
+        },
+        "location": {
+          "windows_downloaded": 6,
+          "status": "complete_time_windows",
+          "rows": 714890,
+          "reference_driver": 1,
+          "reference_rows": 32495
+        }
+      }
     }
   },
-  "updated_at": "2026-11-17T16:32:29.562074+00:00",
+  "updated_at": "2026-12-04T02:16:30.379041+00:00",
   "counts": {
     "complete": 9,
-    "complete_time_windows": 161,
+    "complete_time_windows": 181,
     "existing_aggregate": 30
   }
 }

@@ -439,3 +439,45 @@ race_analysis_id,driver,team,start_position,finish_position,net_position_change,
 2026-20-interlagos,CAM,Haas F1 Team,,20,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
 2026-20-interlagos,BOT,Cadillac,,,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
 2026-20-interlagos,STR,Aston Martin,,,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,VER,Red Bull Racing,,1,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,NOR,McLaren,,2,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,PIA,McLaren,,3,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,ANT,Mercedes,,4,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,GAS,Alpine,,5,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,COL,Alpine,,6,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,HAM,Ferrari,,7,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,SAI,Williams,,8,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,RUS,Mercedes,,9,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,LEC,Ferrari,,10,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,HUL,Audi,,11,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,BOR,Audi,,12,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,BEA,Haas F1 Team,,13,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,LAW,Racing Bulls,,14,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,HAD,Red Bull Racing,,15,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,STR,Aston Martin,,17,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,BOT,Cadillac,,18,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,ALO,Aston Martin,,19,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,ALB,Williams,,,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,LIN,Racing Bulls,,,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-21-vegas,PER,Cadillac,,,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,ANT,Mercedes,,1,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,RUS,Mercedes,,2,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,PIA,McLaren,,3,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,VER,Red Bull Racing,,4,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,NOR,McLaren,,5,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,HAM,Ferrari,,6,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,LEC,Ferrari,,7,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,HAD,Red Bull Racing,,8,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,LAW,Racing Bulls,,9,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,BOR,Audi,,10,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,BEA,Haas F1 Team,,11,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,HUL,Audi,,12,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,COL,Alpine,,13,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,GAS,Alpine,,14,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,SAI,Williams,,15,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,ALB,Williams,,17,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,PER,Cadillac,,18,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,BOT,Cadillac,,19,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,ALO,Aston Martin,,,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,LIN,Racing Bulls,,,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.
+2026-22-losail,STR,Aston Martin,,,,0.0,0.0,none,none,0.0,0.35,Lap-position movement proxy; pass-by-pass attribution is unavailable.

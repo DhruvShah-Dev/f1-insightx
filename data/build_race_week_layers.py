@@ -283,6 +283,8 @@ def build_canonical_session_layer(
         session_code = session_dir.name.upper()
         manifest_path = session_dir / "session_manifest.json"
         manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {}
+        if manifest.get("status") not in (None, "complete"):
+            continue
         source_provider = str(manifest.get("source_provider") or "fastf1_legacy")
         source_prefix = "openf1" if source_provider == "openf1" else "fastf1_legacy"
         summary = read_csv(session_dir / "session_summary.csv")

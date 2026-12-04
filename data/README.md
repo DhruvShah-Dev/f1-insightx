@@ -21,10 +21,11 @@ Read [`season_state.json`](season_state.json) for the latest validated product
 release and its per-layer freshness. It is generated data; this README does not
 pin a race or round that will become stale after the next refresh.
 
-The separate local 2026 OpenF1 archive was audited on November 17, 2026:
-100 completed sessions have provider data, and 10 scheduled sessions have no
-provider feed. Both car telemetry and GPS are present for all 100 available
-sessions. See the [telemetry coverage](reports/openf1_telemetry_2026_download.json),
+The local 2026 OpenF1 archive audit records completed provider sessions and
+their provider-neutral validation status. A practice session can remain pending
+without blocking a separately validated race session. See the
+[session audit](reports/openf1_2026_session_audit.json),
+[telemetry coverage](reports/openf1_telemetry_2026_download.json),
 [other endpoint coverage](reports/openf1_extras_2026_download.json), and
 [baseline gap report](reports/openf1_missing_2026_download.json). These archive
 downloads are source evidence; a product view changes only after the relevant

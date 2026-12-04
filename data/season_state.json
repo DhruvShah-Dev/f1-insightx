@@ -2,33 +2,33 @@
   "analytics_available": {
     "available": true,
     "latest_race": {
-      "circuit_id": "interlagos",
-      "id": "2026-20-interlagos",
-      "race_name": "Brazilian Grand Prix",
-      "round": 20,
-      "scheduled_at": "2026-11-08T17:00:00Z",
+      "circuit_id": "losail",
+      "id": "2026-22-losail",
+      "race_name": "Qatar Grand Prix",
+      "round": 22,
+      "scheduled_at": "2026-11-29T16:00:00Z",
       "season": 2026,
       "status": "data_available"
     }
   },
-  "build_version": "season_state_20261117T195651Z",
+  "build_version": "season_state_20261204T030718Z",
   "current_race_week": {
     "available": true,
     "product_view_race": {
-      "circuit_id": "vegas",
-      "id": "2026-21-vegas",
-      "race_name": "Las Vegas Grand Prix",
-      "round": 21,
-      "scheduled_at": "2026-11-22T04:00:00Z",
+      "circuit_id": "yas_marina",
+      "id": "2026-23-yas_marina",
+      "race_name": "Abu Dhabi Grand Prix",
+      "round": 23,
+      "scheduled_at": "2026-12-06T13:00:00Z",
       "season": 2026,
       "status": "race_week_product_available"
     },
     "race": {
-      "circuit_id": "vegas",
-      "id": "2026-21-vegas",
-      "race_name": "Las Vegas Grand Prix",
-      "round": 21,
-      "scheduled_at": "2026-11-22T04:00:00Z",
+      "circuit_id": "yas_marina",
+      "id": "2026-23-yas_marina",
+      "race_name": "Abu Dhabi Grand Prix",
+      "round": 23,
+      "scheduled_at": "2026-12-06T13:00:00Z",
       "season": 2026,
       "status": "upcoming"
     }
@@ -45,115 +45,121 @@
   },
   "freshness": {
     "analytics": {
-      "build_version": "analytics_views_20261112T145519Z",
-      "generated_at": "2026-11-12T14:55:19Z",
+      "build_version": "analytics_views_20261204T025808Z",
+      "generated_at": "2026-12-04T02:58:08Z",
       "validation_status": "passed",
       "warnings": []
     },
     "analytics_index": {
-      "build_version": "analytics_index_20261112T145618Z",
-      "generated_at": "2026-11-12T14:56:18Z",
+      "build_version": "analytics_index_20261204T025929Z",
+      "generated_at": "2026-12-04T02:59:29Z",
       "validation_status": "passed",
       "warnings": []
     },
     "canonical_sessions": {
-      "build_version": "canonical_sessions_20261117T194703Z",
-      "generated_at": "2026-11-17T19:47:03Z",
+      "build_version": "canonical_sessions_20261204T025512Z",
+      "generated_at": "2026-12-04T02:55:12Z",
+      "validation_status": "passed",
+      "warnings": []
+    },
+    "opening_evidence": {
+      "build_version": "opening_evidence_20261204T030558Z",
+      "generated_at": "2026-12-04T03:05:58Z",
       "validation_status": "passed",
       "warnings": []
     },
     "race_analysis": {
       "build_version": "race-analysis-v1",
-      "generated_at": "2026-11-12T14:56:31Z",
+      "generated_at": "2026-12-04T02:59:53Z",
       "validation_status": "passed",
       "warnings": []
     },
     "race_evidence": {
-      "build_version": "race_evidence_20261117T195423Z",
-      "generated_at": "2026-11-17T19:54:23Z",
+      "build_version": "race_evidence_20261204T030057Z",
+      "generated_at": "2026-12-04T03:00:57Z",
       "validation_status": "passed",
       "warnings": []
     },
     "race_week": {
-      "build_version": "race_week_20261112T145910Z",
-      "generated_at": "2026-11-12T14:59:10Z",
+      "build_version": "race_week_20261204T030653Z",
+      "generated_at": "2026-12-04T03:06:53Z",
       "validation_status": "passed",
       "warnings": []
     },
     "season_state": {
-      "build_version": "season_state_20261117T194758Z",
-      "generated_at": "2026-11-17T19:47:58Z",
+      "build_version": "season_state_20261204T030711Z",
+      "generated_at": "2026-12-04T03:07:11Z",
       "validation_status": "passed",
       "warnings": []
     },
     "strategy_lab": {
-      "build_version": "strategy_lab_20261112T145912Z",
-      "generated_at": "2026-11-12T14:59:12Z",
+      "build_version": "strategy_lab_20261204T030659Z",
+      "generated_at": "2026-12-04T03:06:59Z",
       "validation_status": "passed",
       "warnings": []
     },
     "telemetry_features": {
-      "build_version": "telemetry_features_20261116T001354Z",
-      "generated_at": "2026-11-16T00:13:54Z",
+      "build_version": "telemetry_features_20261204T025727Z",
+      "generated_at": "2026-12-04T02:57:27Z",
       "validation_status": "passed",
       "warnings": []
     }
   },
-  "generated_at": "2026-11-17T19:56:51Z",
+  "generated_at": "2026-12-04T03:07:18Z",
   "latest_completed_race": {
-    "circuit_id": "interlagos",
-    "id": "2026-20-interlagos",
-    "race_name": "Brazilian Grand Prix",
-    "round": 20,
-    "scheduled_at": "2026-11-08T17:00:00Z",
+    "circuit_id": "losail",
+    "id": "2026-22-losail",
+    "race_name": "Qatar Grand Prix",
+    "round": 22,
+    "scheduled_at": "2026-11-29T16:00:00Z",
     "season": 2026,
     "status": "completed_by_schedule"
   },
   "latest_completed_race_with_analytics": {
-    "circuit_id": "interlagos",
-    "id": "2026-20-interlagos",
-    "race_name": "Brazilian Grand Prix",
-    "round": 20,
-    "scheduled_at": "2026-11-08T17:00:00Z",
+    "circuit_id": "losail",
+    "id": "2026-22-losail",
+    "race_name": "Qatar Grand Prix",
+    "round": 22,
+    "scheduled_at": "2026-11-29T16:00:00Z",
     "season": 2026,
     "status": "data_available"
   },
   "latest_completed_race_with_results": {
-    "circuit_id": "interlagos",
-    "id": "2026-20-interlagos",
-    "race_name": "Brazilian Grand Prix",
-    "round": 20,
-    "scheduled_at": "2026-11-08T17:00:00Z",
+    "circuit_id": "losail",
+    "id": "2026-22-losail",
+    "race_name": "Qatar Grand Prix",
+    "round": 22,
+    "scheduled_at": "2026-11-29T16:00:00Z",
     "season": 2026,
     "status": "results_available"
   },
   "latest_completed_race_with_telemetry": {
-    "circuit_id": "interlagos",
-    "id": "2026-20-interlagos",
-    "race_name": "Brazilian Grand Prix",
-    "round": 20,
-    "scheduled_at": "2026-11-08T17:00:00Z",
+    "circuit_id": "losail",
+    "id": "2026-22-losail",
+    "race_name": "Qatar Grand Prix",
+    "round": 22,
+    "scheduled_at": "2026-11-29T16:00:00Z",
     "season": 2026,
     "status": "data_available"
   },
   "missing_data_flags": [],
   "next_race": {
-    "circuit_id": "vegas",
-    "id": "2026-21-vegas",
-    "race_name": "Las Vegas Grand Prix",
-    "round": 21,
-    "scheduled_at": "2026-11-22T04:00:00Z",
+    "circuit_id": "yas_marina",
+    "id": "2026-23-yas_marina",
+    "race_name": "Abu Dhabi Grand Prix",
+    "round": 23,
+    "scheduled_at": "2026-12-06T13:00:00Z",
     "season": 2026,
     "status": "upcoming"
   },
   "race_analysis_available": {
     "available": true,
     "latest_race": {
-      "circuit_id": "interlagos",
-      "id": "2026-20-interlagos",
-      "race_name": "Brazilian Grand Prix",
-      "round": 20,
-      "scheduled_at": "2026-11-08T17:00:00Z",
+      "circuit_id": "losail",
+      "id": "2026-22-losail",
+      "race_name": "Qatar Grand Prix",
+      "round": 22,
+      "scheduled_at": "2026-11-29T16:00:00Z",
       "season": 2026,
       "status": "race_analysis_available"
     },
@@ -164,10 +170,10 @@
   "strategy_lab_available": {
     "available": true,
     "latest_race": {
-      "circuit_id": "vegas",
-      "id": "2026-21-vegas",
-      "race_name": "Las Vegas Grand Prix",
-      "round": 21,
+      "circuit_id": "yas_marina",
+      "id": "2026-23-yas_marina",
+      "race_name": "Abu Dhabi Grand Prix",
+      "round": 23,
       "scheduled_at": null,
       "season": 2026,
       "status": "strategy_lab_available"
@@ -177,11 +183,11 @@
   "telemetry_available": {
     "available": true,
     "latest_race": {
-      "circuit_id": "interlagos",
-      "id": "2026-20-interlagos",
-      "race_name": "Brazilian Grand Prix",
-      "round": 20,
-      "scheduled_at": "2026-11-08T17:00:00Z",
+      "circuit_id": "losail",
+      "id": "2026-22-losail",
+      "race_name": "Qatar Grand Prix",
+      "round": 22,
+      "scheduled_at": "2026-11-29T16:00:00Z",
       "season": 2026,
       "status": "data_available"
     }

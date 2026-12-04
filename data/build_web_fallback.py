@@ -18,6 +18,7 @@ EVENT_DETAILS = {
     "americas": {"laps": 56, "lapKm": 5.513, "timeZone": "America/Chicago"},
     "rodriguez": {"laps": 71, "lapKm": 4.304, "timeZone": "America/Mexico_City"},
     "vegas": {"laps": 50, "lapKm": 6.201, "timeZone": "America/Los_Angeles"},
+    "yas_marina": {"laps": 58, "lapKm": 5.281, "timeZone": "Asia/Dubai"},
 }
 SESSION_CODES = {
     "Practice 1": "FP1",
@@ -175,10 +176,12 @@ def main() -> None:
     for row in records("race_analysis/race_analysis_stints.csv"):
         stints_by_race_driver.setdefault((row["race_analysis_id"], row["driver"]), []).append(row)
     reports = []
+    analysed_ids = set()
     for row in sorted(records("race_analysis/race_analysis_index.csv"), key=lambda item: int(item["round"]), reverse=True):
         if int(row["season"]) != season:
             continue
         slug = row["race_analysis_id"]
+        analysed_ids.add(slug)
         summary = summary_by_id[slug]
         podium = [code.strip() for code in summary["podium"].split(",") if code.strip()]
         stints = []
@@ -202,6 +205,54 @@ def main() -> None:
             "keyReads": [{"label": label, "value": value, "note": value} for label, value in factors], "stints": stints,
         })
 
+    race_rows = {row["id"]: row for row in records("curated/races.csv") if int(row["season"]) == season}
+    results_by_race: dict[str, list[dict]] = {}
+    for row in records("curated/race_results.csv"):
+        if row["race_id"] in race_rows:
+            results_by_race.setdefault(row["race_id"], []).append(row)
+    qualifying_by_race: dict[str, list[dict]] = {}
+    for row in records("curated/qualifying_results.csv"):
+        if row["race_id"] in race_rows:
+            qualifying_by_race.setdefault(row["race_id"], []).append(row)
+
+    classifications = {}
+    qualifying_results = {}
+    for result_race_id, result_rows in results_by_race.items():
+        ordered = sorted(result_rows, key=lambda item: int(clean(item.get("finish_position")) or 99))
+        classifications[result_race_id] = [{
+            "code": code_by_id.get(row["driver_id"], ""),
+            "name": name_by_code.get(code_by_id.get(row["driver_id"], ""), row["driver_id"]),
+            "team": team_key(row["constructor_id"]),
+            "grid": clean(row.get("grid_position")), "finish": clean(row.get("finish_position")),
+            "status": clean(row.get("finish_status")), "laps": clean(row.get("laps_completed")),
+            "points": clean(row.get("points")), "fastestLapRank": clean(row.get("fastest_lap_rank")),
+        } for row in ordered]
+        qualifying_results[result_race_id] = [{
+            "code": code_by_id.get(row["driver_id"], ""),
+            "name": name_by_code.get(code_by_id.get(row["driver_id"], ""), row["driver_id"]),
+            "team": team_key(row["constructor_id"]),
+            "position": clean(row.get("position")), "q1Ms": clean(row.get("q1_time_ms")),
+            "q2Ms": clean(row.get("q2_time_ms")), "q3Ms": clean(row.get("q3_time_ms")),
+            "status": clean(row.get("status")),
+        } for row in sorted(qualifying_by_race.get(result_race_id, []), key=lambda item: int(clean(item.get("position")) or 99))]
+        if result_race_id in analysed_ids or len(ordered) < 10:
+            continue
+        race = race_rows[result_race_id]
+        podium = ordered[:3]
+        winner = podium[0]
+        winner_code = code_by_id.get(winner["driver_id"], "")
+        reports.append({
+            "round": int(race["round"]), "slug": result_race_id, "name": race["race_name"],
+            "circuit": circuits.get(race["circuit_id"], {}).get("name") or race["circuit_id"],
+            "dateISO": race["scheduled_at"],
+            "winner": {"code": winner_code, "name": name_by_code.get(winner_code, winner_code), "team": team_key(winner["constructor_id"])},
+            "margin": "", "strategy": "Results available; strategy analysis pending",
+            "lede": f"{name_by_code.get(winner_code, winner_code)} won the {race['race_name']}. Classified results are available; detailed telemetry analysis is pending.",
+            "keyReads": [],
+            "stints": [{"code": code_by_id.get(row["driver_id"], ""), "team": team_key(row["constructor_id"]), "plan": "Data pending"} for row in podium],
+        })
+    reports.sort(key=lambda row: row["round"], reverse=True)
+
     existing = SEASON_FILE.read_text(encoding="utf-8")
     teams_block = existing[existing.index("export type TeamKey"):existing.index("export const constructorStandings")]
     report_type = existing[existing.index("export type RaceReport"):existing.index("export const raceReports")]
@@ -217,6 +268,8 @@ def main() -> None:
         f"export const qualiProjection: {{ pos: number; code: string; name: string; team: TeamKey; lap: string; delta: string; conf: number }}[] = {ts_json(projection)};\n\n"
         f"{report_type}"
         f"export const raceReports: RaceReport[] = {ts_json(reports)};\n"
+        f"export const raceClassifications: Record<string, {{ code: string; name: string; team: string; grid: number | null; finish: number | null; status: string | null; laps: number | null; points: number | null; fastestLapRank: number | null }}[]> = {ts_json(classifications)};\n"
+        f"export const raceQualifying: Record<string, {{ code: string; name: string; team: string; position: number | null; q1Ms: number | null; q2Ms: number | null; q3Ms: number | null; status: string | null }}[]> = {ts_json(qualifying_results)};\n"
     )
     SEASON_FILE.write_text(season_file, encoding="utf-8")
 

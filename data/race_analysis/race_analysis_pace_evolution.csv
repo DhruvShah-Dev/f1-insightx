@@ -22055,7 +22055,7 @@ race_analysis_id,driver,team,lap_number,race_phase,compound,stint_number,lap_tim
 2026-19-rodriguez,SAI,Williams,48,middle,SOFT,4,83.329,1.886,18,-743.37,4,3.566,True,0.72
 2026-19-rodriguez,SAI,Williams,49,middle,SOFT,4,81.743,0.933,16,-2.572,5,2.648,True,0.72
 2026-19-rodriguez,SAI,Williams,50,middle,SOFT,4,81.733,0.984,17,1.268,6,2.734,True,0.72
-2026-19-rodriguez,SAI,Williams,51,middle,SOFT,4,81.339,0.338,17,0.752,7,2.123,False,0.72
+2026-19-rodriguez,SAI,Williams,51,middle,SOFT,4,81.339,0.338,17,0.752,7,2.123,True,0.72
 2026-19-rodriguez,SAI,Williams,52,middle,SOFT,4,82.23,1.317,16,0.88,8,3.137,True,0.72
 2026-19-rodriguez,SAI,Williams,53,middle,SOFT,4,82.062,0.976,16,0.877,9,2.831,True,0.72
 2026-19-rodriguez,SAI,Williams,54,closing,SOFT,4,82.757,1.706,16,1.333,10,3.596,True,0.72
@@ -23589,3 +23589,2021 @@ race_analysis_id,driver,team,lap_number,race_phase,compound,stint_number,lap_tim
 2026-20-interlagos,VER,Red Bull Racing,69,closing,INTERMEDIATE,4,85.548,-2.278,3,-1.561,7,0.137,False,0.72
 2026-20-interlagos,VER,Red Bull Racing,70,closing,INTERMEDIATE,4,86.084,-2.392,2,-1.957,8,0.058,False,0.72
 2026-20-interlagos,VER,Red Bull Racing,71,closing,INTERMEDIATE,4,87.947,-1.274,2,-1.981,9,1.211,False,0.72
+2026-21-vegas,ALB,Williams,1,opening,SOFT,1,,,,,1,,False,0.35
+2026-21-vegas,ALO,Aston Martin,1,opening,SOFT,1,112.075,3.97,17,3.97,1,4.005,False,0.72
+2026-21-vegas,ALO,Aston Martin,2,opening,SOFT,1,102.366,1.596,19,2.783,2,1.666,False,0.72
+2026-21-vegas,ALO,Aston Martin,3,opening,SOFT,1,100.508,0.212,13,1.926,3,0.317,False,0.72
+2026-21-vegas,ALO,Aston Martin,4,opening,SOFT,1,100.076,0.808,16,0.872,4,0.948,False,0.72
+2026-21-vegas,ALO,Aston Martin,5,opening,SOFT,1,100.279,0.901,15,0.641,5,1.076,False,0.72
+2026-21-vegas,ALO,Aston Martin,6,opening,SOFT,1,100.483,0.95,18,0.886,6,1.16,False,0.72
+2026-21-vegas,ALO,Aston Martin,7,opening,SOFT,1,100.386,1.496,18,1.116,7,1.741,False,0.72
+2026-21-vegas,ALO,Aston Martin,8,opening,SOFT,1,99.384,0.406,14,0.951,8,0.686,False,0.72
+2026-21-vegas,ALO,Aston Martin,9,opening,SOFT,1,100.009,1.092,18,0.998,9,1.407,False,0.72
+2026-21-vegas,ALO,Aston Martin,10,opening,SOFT,1,99.237,0.025,11,0.507,10,0.375,False,0.72
+2026-21-vegas,ALO,Aston Martin,11,middle,SOFT,1,99.765,0.759,17,0.625,11,1.144,False,0.72
+2026-21-vegas,ALO,Aston Martin,12,middle,SOFT,1,99.559,0.751,13,0.512,12,1.171,False,0.72
+2026-21-vegas,ALO,Aston Martin,13,middle,SOFT,1,99.215,0.249,15,0.586,13,0.704,False,0.72
+2026-21-vegas,ALO,Aston Martin,14,middle,SOFT,1,99.277,0.881,16,0.627,14,1.371,False,0.72
+2026-21-vegas,ALO,Aston Martin,15,middle,SOFT,1,99.361,0.79,17,0.64,15,1.315,False,0.72
+2026-21-vegas,ALO,Aston Martin,16,middle,SOFT,1,99.682,1.269,17,0.98,16,1.829,False,0.72
+2026-21-vegas,ALO,Aston Martin,17,middle,SOFT,1,99.208,0.801,15,0.953,17,1.396,False,0.72
+2026-21-vegas,ALO,Aston Martin,18,middle,SOFT,1,100.636,2.422,16,1.497,18,3.052,False,0.72
+2026-21-vegas,ALO,Aston Martin,19,middle,SOFT,1,127.165,4.554,16,2.592,19,5.219,False,0.72
+2026-21-vegas,ALO,Aston Martin,20,middle,MEDIUM,2,147.4,-6.165,3,0.27,1,-5.465,False,0.72
+2026-21-vegas,ALO,Aston Martin,21,middle,MEDIUM,2,151.752,-7.639,4,-3.083,2,-6.904,False,0.72
+2026-21-vegas,ALO,Aston Martin,22,middle,MEDIUM,2,151.836,-0.538,5,-4.781,3,0.232,False,0.72
+2026-21-vegas,ALO,Aston Martin,23,middle,MEDIUM,2,159.097,4.107,16,-1.357,4,4.912,False,0.72
+2026-21-vegas,ALO,Aston Martin,24,middle,MEDIUM,2,146.11,-3.132,4,0.145,5,-2.292,False,0.72
+2026-21-vegas,ALO,Aston Martin,25,middle,MEDIUM,2,136.777,-6.216,3,-1.747,6,-5.341,False,0.72
+2026-21-vegas,ALO,Aston Martin,26,middle,MEDIUM,2,102.034,1.098,15,-2.75,7,2.008,False,0.72
+2026-21-vegas,ALO,Aston Martin,27,middle,MEDIUM,2,99.809,1.181,14,-1.312,8,2.127,False,0.72
+2026-21-vegas,ALO,Aston Martin,28,middle,MEDIUM,2,98.56,0.585,15,0.955,9,1.565,False,0.72
+2026-21-vegas,ALO,Aston Martin,29,middle,MEDIUM,2,98.884,0.717,13,0.828,10,1.732,False,0.72
+2026-21-vegas,ALO,Aston Martin,30,middle,MEDIUM,2,98.88,0.879,16,0.727,11,1.929,False,0.72
+2026-21-vegas,ALO,Aston Martin,31,middle,MEDIUM,2,101.536,3.544,18,1.713,12,4.629,False,0.72
+2026-21-vegas,ALO,Aston Martin,32,middle,MEDIUM,2,100.67,3.118,18,2.514,13,4.238,False,0.72
+2026-21-vegas,ALO,Aston Martin,33,middle,MEDIUM,2,99.046,1.21,15,2.624,14,2.365,False,0.72
+2026-21-vegas,ALO,Aston Martin,34,middle,MEDIUM,2,99.019,1.203,14,1.844,15,2.393,False,0.72
+2026-21-vegas,ALO,Aston Martin,35,middle,MEDIUM,2,100.487,2.813,18,1.742,16,4.038,False,0.72
+2026-21-vegas,ALO,Aston Martin,36,middle,MEDIUM,2,100.19,2.76,17,2.259,17,4.02,False,0.72
+2026-21-vegas,ALO,Aston Martin,37,middle,MEDIUM,2,100.444,2.883,16,2.818,18,4.178,False,0.72
+2026-21-vegas,ALO,Aston Martin,38,closing,MEDIUM,2,99.77,1.793,14,2.478,19,3.123,False,0.72
+2026-21-vegas,ALO,Aston Martin,39,closing,MEDIUM,2,100.021,2.559,18,2.411,20,3.924,False,0.72
+2026-21-vegas,ALO,Aston Martin,40,closing,MEDIUM,2,99.522,2.177,16,2.176,21,3.577,False,0.72
+2026-21-vegas,ALO,Aston Martin,41,closing,MEDIUM,2,100.232,3.016,18,2.584,22,4.451,False,0.72
+2026-21-vegas,ALO,Aston Martin,42,closing,MEDIUM,2,99.36,2.217,18,2.47,23,3.687,False,0.72
+2026-21-vegas,ALO,Aston Martin,43,closing,MEDIUM,2,100.389,3.588,18,2.941,24,5.093,False,0.72
+2026-21-vegas,ALO,Aston Martin,44,closing,MEDIUM,2,98.862,1.834,16,2.547,25,3.374,False,0.72
+2026-21-vegas,ALO,Aston Martin,45,closing,MEDIUM,2,99.315,2.278,16,2.567,26,3.853,False,0.72
+2026-21-vegas,ALO,Aston Martin,46,closing,MEDIUM,2,99.752,2.749,18,2.287,27,4.359,False,0.72
+2026-21-vegas,ALO,Aston Martin,47,closing,MEDIUM,2,99.65,2.873,16,2.633,28,4.518,False,0.72
+2026-21-vegas,ALO,Aston Martin,48,closing,MEDIUM,2,101.402,4.064,17,3.229,29,5.744,False,0.72
+2026-21-vegas,ALO,Aston Martin,49,closing,MEDIUM,2,101.016,4.105,17,3.681,30,5.82,False,0.72
+2026-21-vegas,ALO,Aston Martin,50,closing,,,,,,4.085,,,False,0.35
+2026-21-vegas,ANT,Mercedes,1,opening,MEDIUM,1,106.511,-1.594,8,-1.594,1,-1.559,False,0.72
+2026-21-vegas,ANT,Mercedes,2,opening,MEDIUM,1,100.857,0.087,11,-0.754,2,0.157,False,0.72
+2026-21-vegas,ANT,Mercedes,3,opening,MEDIUM,1,98.794,-1.502,1,-1.003,3,-1.397,False,0.72
+2026-21-vegas,ANT,Mercedes,4,opening,MEDIUM,1,98.274,-0.994,2,-0.803,4,-0.854,False,0.72
+2026-21-vegas,ANT,Mercedes,5,opening,MEDIUM,1,99.233,-0.145,9,-0.88,5,0.03,False,0.72
+2026-21-vegas,ANT,Mercedes,6,opening,MEDIUM,1,100.341,0.808,17,-0.11,6,1.018,False,0.72
+2026-21-vegas,ANT,Mercedes,7,opening,MEDIUM,1,98.461,-0.428,5,0.078,7,-0.183,False,0.72
+2026-21-vegas,ANT,Mercedes,8,opening,MEDIUM,1,97.842,-1.136,1,-0.252,8,-0.856,False,0.72
+2026-21-vegas,ANT,Mercedes,9,opening,MEDIUM,1,98.925,0.008,11,-0.519,9,0.323,False,0.72
+2026-21-vegas,ANT,Mercedes,10,opening,MEDIUM,1,98.672,-0.54,4,-0.556,10,-0.19,False,0.72
+2026-21-vegas,ANT,Mercedes,11,middle,MEDIUM,1,98.633,-0.373,5,-0.302,11,0.012,False,0.72
+2026-21-vegas,ANT,Mercedes,12,middle,MEDIUM,1,97.643,-1.165,1,-0.693,12,-0.745,False,0.72
+2026-21-vegas,ANT,Mercedes,13,middle,MEDIUM,1,98.189,-0.778,6,-0.772,13,-0.323,False,0.72
+2026-21-vegas,ANT,Mercedes,14,middle,MEDIUM,1,97.886,-0.51,3,-0.818,14,-0.02,False,0.72
+2026-21-vegas,ANT,Mercedes,15,middle,MEDIUM,1,98.518,-0.053,9,-0.447,15,0.472,False,0.72
+2026-21-vegas,ANT,Mercedes,16,middle,MEDIUM,1,98.409,-0.004,10,-0.189,16,0.556,False,0.72
+2026-21-vegas,ANT,Mercedes,17,middle,MEDIUM,1,97.961,-0.446,6,-0.168,17,0.149,False,0.72
+2026-21-vegas,ANT,Mercedes,18,middle,MEDIUM,1,97.486,-0.728,2,-0.393,18,-0.098,False,0.72
+2026-21-vegas,ANT,Mercedes,19,middle,MEDIUM,1,123.365,0.754,11,-0.14,19,1.419,False,0.72
+2026-21-vegas,ANT,Mercedes,20,middle,SOFT,2,157.003,3.438,16,1.155,4,4.138,False,0.72
+2026-21-vegas,ANT,Mercedes,21,middle,SOFT,2,159.712,0.32,11,1.504,5,1.055,False,0.72
+2026-21-vegas,ANT,Mercedes,22,middle,SOFT,2,152.353,-0.021,9,1.246,6,0.749,False,0.72
+2026-21-vegas,ANT,Mercedes,23,middle,SOFT,2,154.423,-0.567,8,-0.089,7,0.238,False,0.72
+2026-21-vegas,ANT,Mercedes,24,middle,SOFT,2,149.871,0.629,14,0.013,8,1.469,False,0.72
+2026-21-vegas,ANT,Mercedes,25,middle,SOFT,2,147.866,4.873,14,1.645,9,5.748,False,0.72
+2026-21-vegas,ANT,Mercedes,26,middle,SOFT,2,100.491,-0.445,8,1.686,10,0.465,False,0.72
+2026-21-vegas,ANT,Mercedes,27,middle,SOFT,2,98.357,-0.27,6,1.386,11,0.675,False,0.72
+2026-21-vegas,ANT,Mercedes,28,middle,SOFT,2,97.819,-0.156,6,-0.29,12,0.824,False,0.72
+2026-21-vegas,ANT,Mercedes,29,middle,SOFT,2,97.679,-0.488,4,-0.305,13,0.527,False,0.72
+2026-21-vegas,ANT,Mercedes,30,middle,SOFT,2,98.027,0.026,10,-0.206,14,1.076,False,0.72
+2026-21-vegas,ANT,Mercedes,31,middle,SOFT,2,97.679,-0.312,8,-0.258,15,0.773,False,0.72
+2026-21-vegas,ANT,Mercedes,32,middle,SOFT,2,97.352,-0.2,6,-0.162,16,0.92,False,0.72
+2026-21-vegas,ANT,Mercedes,33,middle,SOFT,2,97.457,-0.379,2,-0.297,17,0.776,False,0.72
+2026-21-vegas,ANT,Mercedes,34,middle,SOFT,2,97.756,-0.06,8,-0.213,18,1.13,False,0.72
+2026-21-vegas,ANT,Mercedes,35,middle,SOFT,2,97.341,-0.333,4,-0.257,19,0.892,False,0.72
+2026-21-vegas,ANT,Mercedes,36,middle,SOFT,2,97.445,0.015,10,-0.126,20,1.275,False,0.72
+2026-21-vegas,ANT,Mercedes,37,middle,SOFT,2,97.159,-0.402,4,-0.24,21,0.893,False,0.72
+2026-21-vegas,ANT,Mercedes,38,closing,SOFT,2,97.042,-0.935,2,-0.441,22,0.395,False,0.72
+2026-21-vegas,ANT,Mercedes,39,closing,SOFT,2,96.87,-0.592,4,-0.643,23,0.773,False,0.72
+2026-21-vegas,ANT,Mercedes,40,closing,SOFT,2,97.4,0.055,10,-0.491,24,1.455,False,0.72
+2026-21-vegas,ANT,Mercedes,41,closing,SOFT,2,96.52,-0.696,1,-0.411,25,0.739,False,0.72
+2026-21-vegas,ANT,Mercedes,42,closing,SOFT,2,97.191,0.048,11,-0.197,26,1.518,False,0.72
+2026-21-vegas,ANT,Mercedes,43,closing,SOFT,2,96.235,-0.566,1,-0.404,27,0.94,False,0.72
+2026-21-vegas,ANT,Mercedes,44,closing,SOFT,2,97.244,0.216,12,-0.1,28,1.756,False,0.72
+2026-21-vegas,ANT,Mercedes,45,closing,SOFT,2,96.445,-0.593,4,-0.314,29,0.982,False,0.72
+2026-21-vegas,ANT,Mercedes,46,closing,SOFT,2,97.074,0.071,11,-0.102,30,1.681,False,0.72
+2026-21-vegas,ANT,Mercedes,47,closing,SOFT,2,96.31,-0.467,4,-0.33,31,1.178,False,0.72
+2026-21-vegas,ANT,Mercedes,48,closing,SOFT,2,96.833,-0.505,6,-0.3,32,1.175,False,0.72
+2026-21-vegas,ANT,Mercedes,49,closing,SOFT,2,97.716,0.805,13,-0.056,33,2.52,False,0.72
+2026-21-vegas,ANT,Mercedes,50,closing,SOFT,2,97.952,0.561,12,0.287,34,2.311,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,1,opening,MEDIUM,1,111.846,3.741,16,3.741,1,3.776,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,2,opening,MEDIUM,1,101.024,0.254,14,1.997,2,0.324,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,3,opening,MEDIUM,1,100.216,-0.08,10,1.305,3,0.025,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,4,opening,MEDIUM,1,99.537,0.269,14,0.148,4,0.409,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,5,opening,MEDIUM,1,100.374,0.996,16,0.395,5,1.171,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,6,opening,MEDIUM,1,99.637,0.104,12,0.456,6,0.314,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,7,opening,MEDIUM,1,99.749,0.859,15,0.653,7,1.104,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,8,opening,MEDIUM,1,99.935,0.957,17,0.64,8,1.237,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,9,opening,MEDIUM,1,99.192,0.275,13,0.697,9,0.59,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,10,opening,MEDIUM,1,99.242,0.03,12,0.42,10,0.38,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,11,middle,MEDIUM,1,99.033,0.027,11,0.111,11,0.412,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,12,middle,MEDIUM,1,98.911,0.103,11,0.053,12,0.523,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,13,middle,MEDIUM,1,99.194,0.228,14,0.119,13,0.683,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,14,middle,MEDIUM,1,98.791,0.395,14,0.242,14,0.885,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,15,middle,MEDIUM,1,99.088,0.517,15,0.38,15,1.042,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,16,middle,MEDIUM,1,99.206,0.793,16,0.568,16,1.353,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,17,middle,MEDIUM,1,99.168,0.761,14,0.69,17,1.356,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,18,middle,MEDIUM,1,99.149,0.935,14,0.83,18,1.565,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,19,middle,MEDIUM,1,127.851,5.24,17,2.312,19,5.905,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,20,middle,SOFT,2,148.053,-5.512,4,0.221,1,-4.812,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,21,middle,SOFT,2,154.825,-4.567,5,-1.613,2,-3.832,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,22,middle,SOFT,2,151.797,-0.577,4,-3.552,3,0.193,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,23,middle,SOFT,2,156.98,1.99,14,-1.051,4,2.795,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,24,middle,SOFT,2,147.857,-1.386,7,0.009,5,-0.546,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,25,middle,SOFT,2,139.884,-3.109,6,-0.835,6,-2.234,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,26,middle,SOFT,2,101.865,0.929,14,-1.189,7,1.839,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,27,middle,SOFT,2,99.936,1.309,15,-0.291,8,2.254,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,28,middle,SOFT,2,97.898,-0.077,8,0.72,9,0.903,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,29,middle,SOFT,2,98.142,-0.025,9,0.402,10,0.99,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,30,middle,SOFT,2,98.184,0.183,13,0.027,11,1.233,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,31,middle,SOFT,2,98.098,0.106,12,0.088,12,1.191,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,32,middle,SOFT,2,99.718,2.166,16,0.819,13,3.286,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,33,middle,SOFT,2,98.798,0.962,14,1.078,14,2.117,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,34,middle,SOFT,2,99.09,1.274,15,1.468,15,2.464,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,35,middle,SOFT,2,98.307,0.633,13,0.956,16,1.858,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,36,middle,SOFT,2,98.067,0.637,14,0.848,17,1.897,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,37,middle,SOFT,2,97.811,0.25,15,0.506,18,1.545,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,38,closing,SOFT,2,97.644,-0.333,5,0.184,19,0.997,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,39,closing,SOFT,2,97.591,0.129,10,0.015,20,1.494,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,40,closing,SOFT,2,98.611,1.266,15,0.354,21,2.666,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,41,closing,SOFT,2,97.489,0.273,11,0.556,22,1.708,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,42,closing,SOFT,2,97.497,0.354,15,0.631,23,1.824,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,43,closing,SOFT,2,97.312,0.511,14,0.38,24,2.016,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,44,closing,SOFT,2,97.44,0.412,15,0.426,25,1.952,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,45,closing,SOFT,2,97.686,0.649,13,0.524,26,2.224,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,46,closing,SOFT,2,97.667,0.664,15,0.575,27,2.274,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,47,closing,SOFT,2,97.487,0.71,14,0.674,28,2.355,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,48,closing,SOFT,2,97.53,0.192,11,0.522,29,1.872,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,49,closing,SOFT,2,99.24,2.329,14,1.077,30,4.044,False,0.72
+2026-21-vegas,BEA,Haas F1 Team,50,closing,SOFT,2,99.242,1.851,15,1.457,31,3.601,False,0.72
+2026-21-vegas,BOR,Audi,1,opening,SOFT,1,109.787,1.682,14,1.682,1,1.717,False,0.72
+2026-21-vegas,BOR,Audi,2,opening,SOFT,1,100.683,-0.087,10,0.797,2,-0.017,False,0.72
+2026-21-vegas,BOR,Audi,3,opening,SOFT,1,100.65,0.355,16,0.65,3,0.46,False,0.72
+2026-21-vegas,BOR,Audi,4,opening,SOFT,1,99.942,0.674,15,0.314,4,0.814,False,0.72
+2026-21-vegas,BOR,Audi,5,opening,SOFT,1,99.571,0.193,12,0.407,5,0.368,False,0.72
+2026-21-vegas,BOR,Audi,6,opening,SOFT,1,98.922,-0.611,3,0.085,6,-0.401,False,0.72
+2026-21-vegas,BOR,Audi,7,opening,SOFT,1,98.596,-0.293,8,-0.237,7,-0.048,False,0.72
+2026-21-vegas,BOR,Audi,8,opening,SOFT,1,98.758,-0.221,8,-0.375,8,0.059,False,0.72
+2026-21-vegas,BOR,Audi,9,opening,SOFT,1,98.539,-0.378,3,-0.297,9,-0.063,False,0.72
+2026-21-vegas,BOR,Audi,10,opening,SOFT,1,98.619,-0.593,2,-0.397,10,-0.243,False,0.72
+2026-21-vegas,BOR,Audi,11,middle,SOFT,1,98.816,-0.19,7,-0.387,11,0.195,False,0.72
+2026-21-vegas,BOR,Audi,12,middle,SOFT,1,98.449,-0.359,6,-0.381,12,0.061,False,0.72
+2026-21-vegas,BOR,Audi,13,middle,SOFT,1,98.426,-0.54,8,-0.363,13,-0.085,False,0.72
+2026-21-vegas,BOR,Audi,14,middle,SOFT,1,99.534,1.138,17,0.08,14,1.628,False,0.72
+2026-21-vegas,BOR,Audi,15,middle,SOFT,1,98.151,-0.42,6,0.059,15,0.105,False,0.72
+2026-21-vegas,BOR,Audi,16,middle,SOFT,1,97.764,-0.649,4,0.023,16,-0.089,False,0.72
+2026-21-vegas,BOR,Audi,17,middle,SOFT,1,98.504,0.097,12,-0.324,17,0.692,False,0.72
+2026-21-vegas,BOR,Audi,18,middle,SOFT,1,98.893,0.679,13,0.042,18,1.309,False,0.72
+2026-21-vegas,BOR,Audi,19,middle,SOFT,1,121.66,-0.951,5,-0.058,19,-0.286,False,0.72
+2026-21-vegas,BOR,Audi,20,middle,MEDIUM,2,153.664,0.099,11,-0.058,1,0.799,False,0.72
+2026-21-vegas,BOR,Audi,21,middle,MEDIUM,2,159.012,-0.38,7,-0.41,2,0.355,False,0.72
+2026-21-vegas,BOR,Audi,22,middle,MEDIUM,2,152.471,0.097,11,-0.061,3,0.867,False,0.72
+2026-21-vegas,BOR,Audi,23,middle,MEDIUM,2,154.491,-0.499,9,-0.261,4,0.306,False,0.72
+2026-21-vegas,BOR,Audi,24,middle,MEDIUM,2,150.721,1.478,18,0.359,5,2.318,False,0.72
+2026-21-vegas,BOR,Audi,25,middle,MEDIUM,2,144.302,1.309,11,0.763,6,2.184,False,0.72
+2026-21-vegas,BOR,Audi,26,middle,MEDIUM,2,101.695,0.759,12,1.182,7,1.669,False,0.72
+2026-21-vegas,BOR,Audi,27,middle,MEDIUM,2,99.458,0.831,13,0.966,8,1.776,False,0.72
+2026-21-vegas,BOR,Audi,28,middle,MEDIUM,2,98.733,0.758,16,0.782,9,1.738,False,0.72
+2026-21-vegas,BOR,Audi,29,middle,MEDIUM,2,99.235,1.068,17,0.886,10,2.083,False,0.72
+2026-21-vegas,BOR,Audi,30,middle,MEDIUM,2,98.372,0.371,14,0.732,11,1.421,False,0.72
+2026-21-vegas,BOR,Audi,31,middle,MEDIUM,2,98.342,0.35,14,0.596,12,1.435,False,0.72
+2026-21-vegas,BOR,Audi,32,middle,MEDIUM,2,99.037,1.486,14,0.736,13,2.606,False,0.72
+2026-21-vegas,BOR,Audi,33,middle,MEDIUM,2,99.438,1.602,18,1.146,14,2.757,False,0.72
+2026-21-vegas,BOR,Audi,34,middle,MEDIUM,2,99.333,1.517,17,1.535,15,2.707,False,0.72
+2026-21-vegas,BOR,Audi,35,middle,MEDIUM,2,98.365,0.691,14,1.27,16,1.916,False,0.72
+2026-21-vegas,BOR,Audi,36,middle,MEDIUM,2,98.3,0.87,15,1.026,17,2.13,False,0.72
+2026-21-vegas,BOR,Audi,37,middle,MEDIUM,2,97.734,0.172,12,0.578,18,1.467,False,0.72
+2026-21-vegas,BOR,Audi,38,closing,MEDIUM,2,98.012,0.035,10,0.359,19,1.365,False,0.72
+2026-21-vegas,BOR,Audi,39,closing,MEDIUM,2,97.333,-0.129,9,0.026,20,1.236,False,0.72
+2026-21-vegas,BOR,Audi,40,closing,MEDIUM,2,98.211,0.866,13,0.257,21,2.266,False,0.72
+2026-21-vegas,BOR,Audi,41,closing,MEDIUM,2,98.025,0.809,14,0.516,22,2.244,False,0.72
+2026-21-vegas,BOR,Audi,42,closing,MEDIUM,2,97.132,-0.011,9,0.555,23,1.459,False,0.72
+2026-21-vegas,BOR,Audi,43,closing,MEDIUM,2,97.496,0.695,15,0.498,24,2.2,False,0.72
+2026-21-vegas,BOR,Audi,44,closing,MEDIUM,2,97.087,0.059,10,0.248,25,1.599,False,0.72
+2026-21-vegas,BOR,Audi,45,closing,MEDIUM,2,97.907,0.87,14,0.541,26,2.445,False,0.72
+2026-21-vegas,BOR,Audi,46,closing,MEDIUM,2,97.26,0.257,12,0.395,27,1.867,False,0.72
+2026-21-vegas,BOR,Audi,47,closing,MEDIUM,2,97.844,1.067,15,0.731,28,2.712,False,0.72
+2026-21-vegas,BOR,Audi,48,closing,MEDIUM,2,97.179,-0.159,9,0.388,29,1.521,False,0.72
+2026-21-vegas,BOR,Audi,49,closing,MEDIUM,2,99.261,2.35,15,1.086,30,4.065,False,0.72
+2026-21-vegas,BOR,Audi,50,closing,MEDIUM,2,98.918,1.527,14,1.239,31,3.277,False,0.72
+2026-21-vegas,BOT,Cadillac,1,opening,SOFT,1,114.082,5.977,19,5.977,1,6.012,False,0.72
+2026-21-vegas,BOT,Cadillac,2,opening,SOFT,1,102.418,1.648,20,3.812,2,1.718,False,0.72
+2026-21-vegas,BOT,Cadillac,3,opening,SOFT,1,100.583,0.287,15,2.637,3,0.392,False,0.72
+2026-21-vegas,BOT,Cadillac,4,opening,SOFT,1,100.747,1.479,20,1.138,4,1.619,False,0.72
+2026-21-vegas,BOT,Cadillac,5,opening,SOFT,1,102.416,3.038,20,1.602,5,3.213,False,0.72
+2026-21-vegas,BOT,Cadillac,6,opening,SOFT,1,100.901,1.368,19,1.962,6,1.578,False,0.72
+2026-21-vegas,BOT,Cadillac,7,opening,SOFT,1,101.168,2.279,20,2.228,7,2.524,False,0.72
+2026-21-vegas,BOT,Cadillac,8,opening,SOFT,1,101.359,2.38,18,2.009,8,2.66,False,0.72
+2026-21-vegas,BOT,Cadillac,9,opening,SOFT,1,100.656,1.739,20,2.133,9,2.054,False,0.72
+2026-21-vegas,BOT,Cadillac,10,opening,SOFT,1,100.299,1.087,19,1.735,10,1.437,False,0.72
+2026-21-vegas,BOT,Cadillac,11,middle,SOFT,1,100.427,1.421,19,1.416,11,1.806,False,0.72
+2026-21-vegas,BOT,Cadillac,12,middle,SOFT,1,100.135,1.327,16,1.278,12,1.747,False,0.72
+2026-21-vegas,BOT,Cadillac,13,middle,SOFT,1,100.122,1.156,19,1.301,13,1.611,False,0.72
+2026-21-vegas,BOT,Cadillac,14,middle,SOFT,1,100.417,2.021,19,1.501,14,2.511,False,0.72
+2026-21-vegas,BOT,Cadillac,15,middle,SOFT,1,100.453,1.882,19,1.686,15,2.407,False,0.72
+2026-21-vegas,BOT,Cadillac,16,middle,SOFT,1,100.415,2.002,19,1.968,16,2.562,False,0.72
+2026-21-vegas,BOT,Cadillac,17,middle,SOFT,1,100.412,2.005,19,1.963,17,2.6,False,0.72
+2026-21-vegas,BOT,Cadillac,18,middle,SOFT,1,103.129,4.915,18,2.974,18,5.545,False,0.72
+2026-21-vegas,BOT,Cadillac,19,middle,SOFT,1,133.86,11.249,19,6.056,19,11.914,False,0.72
+2026-21-vegas,BOT,Cadillac,20,middle,MEDIUM,2,153.572,0.007,10,5.391,1,0.707,False,0.72
+2026-21-vegas,BOT,Cadillac,21,middle,SOFT,3,135.34,-24.052,1,-4.265,1,-23.317,False,0.72
+2026-21-vegas,BOT,Cadillac,22,middle,SOFT,3,140.593,-11.781,1,-11.942,2,-11.011,False,0.72
+2026-21-vegas,BOT,Cadillac,23,middle,SOFT,3,159.882,4.892,18,-10.314,3,5.697,False,0.72
+2026-21-vegas,BOT,Cadillac,24,middle,SOFT,3,143.631,-5.612,2,-4.167,4,-4.772,False,0.72
+2026-21-vegas,BOT,Cadillac,25,middle,SOFT,3,136.185,-6.808,2,-2.509,5,-5.933,False,0.72
+2026-21-vegas,BOT,Cadillac,26,middle,SOFT,3,101.661,0.725,11,-3.898,6,1.635,False,0.72
+2026-21-vegas,BOT,Cadillac,27,middle,SOFT,3,100.187,1.559,17,-1.508,7,2.505,False,0.72
+2026-21-vegas,BOT,Cadillac,28,middle,SOFT,3,100.054,2.079,18,1.455,8,3.059,False,0.72
+2026-21-vegas,BOT,Cadillac,29,middle,SOFT,3,99.305,1.138,18,1.592,9,2.153,False,0.72
+2026-21-vegas,BOT,Cadillac,30,middle,SOFT,3,99.175,1.174,17,1.464,10,2.224,False,0.72
+2026-21-vegas,BOT,Cadillac,31,middle,SOFT,3,98.776,0.784,15,1.032,11,1.869,False,0.72
+2026-21-vegas,BOT,Cadillac,32,middle,SOFT,3,100.133,2.581,17,1.513,12,3.701,False,0.72
+2026-21-vegas,BOT,Cadillac,33,middle,SOFT,3,99.057,1.221,16,1.529,13,2.376,False,0.72
+2026-21-vegas,BOT,Cadillac,34,middle,SOFT,3,99.013,1.197,13,1.666,14,2.387,False,0.72
+2026-21-vegas,BOT,Cadillac,35,middle,SOFT,3,99.864,2.19,17,1.536,15,3.415,False,0.72
+2026-21-vegas,BOT,Cadillac,36,middle,SOFT,3,100.098,2.668,16,2.018,16,3.928,False,0.72
+2026-21-vegas,BOT,Cadillac,37,middle,SOFT,3,100.557,2.996,17,2.618,17,4.291,False,0.72
+2026-21-vegas,BOT,Cadillac,38,closing,SOFT,3,100.555,2.578,17,2.747,18,3.908,False,0.72
+2026-21-vegas,BOT,Cadillac,39,closing,SOFT,3,99.843,2.381,17,2.651,19,3.746,False,0.72
+2026-21-vegas,BOT,Cadillac,40,closing,SOFT,3,100.464,3.119,18,2.693,20,4.519,False,0.72
+2026-21-vegas,BOT,Cadillac,41,closing,SOFT,3,99.598,2.382,16,2.628,21,3.817,False,0.72
+2026-21-vegas,BOT,Cadillac,42,closing,SOFT,3,98.443,1.3,16,2.267,22,2.77,False,0.72
+2026-21-vegas,BOT,Cadillac,43,closing,SOFT,3,99.477,2.677,17,2.12,23,4.182,False,0.72
+2026-21-vegas,BOT,Cadillac,44,closing,SOFT,3,99.618,2.59,18,2.189,24,4.13,False,0.72
+2026-21-vegas,BOT,Cadillac,45,closing,SOFT,3,100.358,3.321,18,2.863,25,4.896,False,0.72
+2026-21-vegas,BOT,Cadillac,46,closing,SOFT,3,99.244,2.241,17,2.717,26,3.851,False,0.72
+2026-21-vegas,BOT,Cadillac,47,closing,SOFT,3,99.78,3.003,17,2.855,27,4.648,False,0.72
+2026-21-vegas,BOT,Cadillac,48,closing,SOFT,3,100.05,2.712,15,2.652,28,4.392,False,0.72
+2026-21-vegas,BOT,Cadillac,49,closing,SOFT,3,102.247,5.336,18,3.684,29,7.051,False,0.72
+2026-21-vegas,BOT,Cadillac,50,closing,SOFT,3,100.967,3.576,17,3.875,30,5.326,False,0.72
+2026-21-vegas,COL,Alpine,1,opening,SOFT,1,105.758,-2.347,6,-2.347,5,-2.312,False,0.72
+2026-21-vegas,COL,Alpine,2,opening,SOFT,1,101.649,0.879,17,-0.734,6,0.949,False,0.72
+2026-21-vegas,COL,Alpine,3,opening,SOFT,1,101.747,1.451,19,-0.006,7,1.556,False,0.72
+2026-21-vegas,COL,Alpine,4,opening,SOFT,1,98.858,-0.41,6,0.64,8,-0.27,False,0.72
+2026-21-vegas,COL,Alpine,5,opening,SOFT,1,98.784,-0.594,3,0.149,9,-0.419,False,0.72
+2026-21-vegas,COL,Alpine,6,opening,SOFT,1,99.482,-0.051,10,-0.352,10,0.159,False,0.72
+2026-21-vegas,COL,Alpine,7,opening,SOFT,1,98.469,-0.421,6,-0.355,11,-0.176,False,0.72
+2026-21-vegas,COL,Alpine,8,opening,SOFT,1,98.863,-0.115,9,-0.196,12,0.165,False,0.72
+2026-21-vegas,COL,Alpine,9,opening,SOFT,1,98.707,-0.21,7,-0.249,13,0.105,False,0.72
+2026-21-vegas,COL,Alpine,10,opening,SOFT,1,98.249,-0.963,1,-0.43,14,-0.613,False,0.72
+2026-21-vegas,COL,Alpine,11,middle,SOFT,1,99.329,0.323,14,-0.283,15,0.708,False,0.72
+2026-21-vegas,COL,Alpine,12,middle,SOFT,1,98.705,-0.103,10,-0.248,16,0.317,False,0.72
+2026-21-vegas,COL,Alpine,13,middle,SOFT,1,99.718,0.752,17,0.324,17,1.207,False,0.72
+2026-21-vegas,COL,Alpine,14,middle,SOFT,1,98.157,-0.239,7,0.137,18,0.251,False,0.72
+2026-21-vegas,COL,Alpine,15,middle,SOFT,1,98.541,-0.03,10,0.161,19,0.495,False,0.72
+2026-21-vegas,COL,Alpine,16,middle,SOFT,1,97.987,-0.426,6,-0.232,20,0.134,False,0.72
+2026-21-vegas,COL,Alpine,17,middle,SOFT,1,98.433,0.026,11,-0.143,21,0.621,False,0.72
+2026-21-vegas,COL,Alpine,18,middle,SOFT,1,98.025,-0.189,7,-0.196,22,0.441,False,0.72
+2026-21-vegas,COL,Alpine,19,middle,SOFT,1,123.687,1.076,12,0.304,23,1.741,False,0.72
+2026-21-vegas,COL,Alpine,20,middle,MEDIUM,2,156.126,2.561,14,1.149,1,3.261,False,0.72
+2026-21-vegas,COL,Alpine,21,middle,MEDIUM,2,159.111,-0.281,8,1.119,2,0.454,False,0.72
+2026-21-vegas,COL,Alpine,22,middle,MEDIUM,2,152.395,0.021,10,0.767,3,0.791,False,0.72
+2026-21-vegas,COL,Alpine,23,middle,MEDIUM,2,155.643,0.653,11,0.131,4,1.458,False,0.72
+2026-21-vegas,COL,Alpine,24,middle,MEDIUM,2,149.318,0.076,10,0.25,5,0.916,False,0.72
+2026-21-vegas,COL,Alpine,25,middle,MEDIUM,2,143.303,0.31,10,0.346,6,1.185,False,0.72
+2026-21-vegas,COL,Alpine,26,middle,MEDIUM,2,100.244,-0.692,6,-0.102,7,0.218,False,0.72
+2026-21-vegas,COL,Alpine,27,middle,MEDIUM,2,98.443,-0.184,8,-0.189,8,0.761,False,0.72
+2026-21-vegas,COL,Alpine,28,middle,MEDIUM,2,98.441,0.466,14,-0.137,9,1.446,False,0.72
+2026-21-vegas,COL,Alpine,29,middle,MEDIUM,2,99.065,0.898,15,0.393,10,1.913,False,0.72
+2026-21-vegas,COL,Alpine,30,middle,MEDIUM,2,97.355,-0.646,4,0.239,11,0.404,False,0.72
+2026-21-vegas,COL,Alpine,31,middle,MEDIUM,2,96.997,-0.995,1,-0.248,12,0.09,False,0.72
+2026-21-vegas,COL,Alpine,32,middle,MEDIUM,2,97.33,-0.222,4,-0.621,13,0.898,False,0.72
+2026-21-vegas,COL,Alpine,33,middle,MEDIUM,2,97.884,0.048,10,-0.389,14,1.203,False,0.72
+2026-21-vegas,COL,Alpine,34,middle,MEDIUM,2,97.552,-0.264,4,-0.146,15,0.926,False,0.72
+2026-21-vegas,COL,Alpine,35,middle,MEDIUM,2,97.416,-0.258,6,-0.158,16,0.967,False,0.72
+2026-21-vegas,COL,Alpine,36,middle,MEDIUM,2,97.339,-0.091,6,-0.204,17,1.169,False,0.72
+2026-21-vegas,COL,Alpine,37,middle,MEDIUM,2,97.527,-0.034,9,-0.128,18,1.261,False,0.72
+2026-21-vegas,COL,Alpine,38,closing,MEDIUM,2,98.756,0.779,12,0.218,19,2.109,False,0.72
+2026-21-vegas,COL,Alpine,39,closing,MEDIUM,2,98.46,0.998,15,0.581,20,2.363,False,0.72
+2026-21-vegas,COL,Alpine,40,closing,MEDIUM,2,97.026,-0.319,7,0.486,21,1.081,False,0.72
+2026-21-vegas,COL,Alpine,41,closing,MEDIUM,2,96.766,-0.45,3,0.077,22,0.985,False,0.72
+2026-21-vegas,COL,Alpine,42,closing,MEDIUM,2,96.919,-0.224,6,-0.331,23,1.246,False,0.72
+2026-21-vegas,COL,Alpine,43,closing,MEDIUM,2,96.731,-0.07,9,-0.248,24,1.435,False,0.72
+2026-21-vegas,COL,Alpine,44,closing,MEDIUM,2,96.207,-0.821,1,-0.371,25,0.719,False,0.72
+2026-21-vegas,COL,Alpine,45,closing,MEDIUM,2,97.519,0.482,12,-0.136,26,2.057,False,0.72
+2026-21-vegas,COL,Alpine,46,closing,MEDIUM,2,97.477,0.474,13,0.045,27,2.084,False,0.72
+2026-21-vegas,COL,Alpine,47,closing,MEDIUM,2,96.766,-0.011,9,0.315,28,1.634,False,0.72
+2026-21-vegas,COL,Alpine,48,closing,MEDIUM,2,97.838,0.5,13,0.321,29,2.18,False,0.72
+2026-21-vegas,COL,Alpine,49,closing,MEDIUM,2,96.655,-0.256,6,0.078,30,1.459,False,0.72
+2026-21-vegas,COL,Alpine,50,closing,MEDIUM,2,96.248,-1.143,4,-0.3,31,0.607,False,0.72
+2026-21-vegas,GAS,Alpine,1,opening,SOFT,1,105.901,-2.204,7,-2.204,5,-2.169,False,0.72
+2026-21-vegas,GAS,Alpine,2,opening,SOFT,1,100.313,-0.457,7,-1.331,6,-0.387,False,0.72
+2026-21-vegas,GAS,Alpine,3,opening,SOFT,1,98.927,-1.368,3,-1.343,7,-1.263,False,0.72
+2026-21-vegas,GAS,Alpine,4,opening,SOFT,1,98.897,-0.371,7,-0.732,8,-0.231,False,0.72
+2026-21-vegas,GAS,Alpine,5,opening,SOFT,1,99.624,0.246,13,-0.498,9,0.421,False,0.72
+2026-21-vegas,GAS,Alpine,6,opening,SOFT,1,99.255,-0.278,8,-0.134,10,-0.068,False,0.72
+2026-21-vegas,GAS,Alpine,7,opening,SOFT,1,98.153,-0.736,2,-0.256,11,-0.491,False,0.72
+2026-21-vegas,GAS,Alpine,8,opening,SOFT,1,98.623,-0.355,6,-0.457,12,-0.075,False,0.72
+2026-21-vegas,GAS,Alpine,9,opening,SOFT,1,98.616,-0.301,6,-0.464,13,0.014,False,0.72
+2026-21-vegas,GAS,Alpine,10,opening,SOFT,1,99.054,-0.158,9,-0.272,14,0.192,False,0.72
+2026-21-vegas,GAS,Alpine,11,middle,SOFT,1,98.51,-0.496,4,-0.318,15,-0.111,False,0.72
+2026-21-vegas,GAS,Alpine,12,middle,SOFT,1,97.905,-0.903,3,-0.519,16,-0.483,False,0.72
+2026-21-vegas,GAS,Alpine,13,middle,SOFT,1,98.076,-0.891,3,-0.763,17,-0.436,False,0.72
+2026-21-vegas,GAS,Alpine,14,middle,SOFT,1,98.138,-0.258,5,-0.684,18,0.232,False,0.72
+2026-21-vegas,GAS,Alpine,15,middle,SOFT,1,98.651,0.08,12,-0.356,19,0.605,False,0.72
+2026-21-vegas,GAS,Alpine,16,middle,SOFT,1,98.417,0.004,11,-0.058,20,0.564,False,0.72
+2026-21-vegas,GAS,Alpine,17,middle,SOFT,1,99.475,1.068,17,0.384,21,1.663,False,0.72
+2026-21-vegas,GAS,Alpine,18,middle,SOFT,1,98.588,0.374,12,0.482,22,1.004,False,0.72
+2026-21-vegas,GAS,Alpine,19,middle,SOFT,1,122.172,-0.439,9,0.334,23,0.226,False,0.72
+2026-21-vegas,GAS,Alpine,20,middle,MEDIUM,2,151.765,-1.8,6,-0.622,1,-1.1,False,0.72
+2026-21-vegas,GAS,Alpine,21,middle,MEDIUM,2,162.513,3.121,16,0.294,2,3.856,False,0.72
+2026-21-vegas,GAS,Alpine,22,middle,MEDIUM,2,153.095,0.721,14,0.681,3,1.491,False,0.72
+2026-21-vegas,GAS,Alpine,23,middle,MEDIUM,2,154.007,-0.983,5,0.953,4,-0.178,False,0.72
+2026-21-vegas,GAS,Alpine,24,middle,MEDIUM,2,149.533,0.29,13,0.009,5,1.13,False,0.72
+2026-21-vegas,GAS,Alpine,25,middle,MEDIUM,2,148.729,5.736,15,1.681,6,6.611,False,0.72
+2026-21-vegas,GAS,Alpine,26,middle,MEDIUM,2,100.399,-0.537,7,1.83,7,0.373,False,0.72
+2026-21-vegas,GAS,Alpine,27,middle,MEDIUM,2,98.283,-0.344,4,1.618,8,0.601,False,0.72
+2026-21-vegas,GAS,Alpine,28,middle,MEDIUM,2,97.442,-0.533,2,-0.472,9,0.447,False,0.72
+2026-21-vegas,GAS,Alpine,29,middle,MEDIUM,2,98.017,-0.15,7,-0.343,10,0.865,False,0.72
+2026-21-vegas,GAS,Alpine,30,middle,MEDIUM,2,98.105,0.104,12,-0.193,11,1.154,False,0.72
+2026-21-vegas,GAS,Alpine,31,middle,MEDIUM,2,98.0,0.008,10,-0.013,12,1.093,False,0.72
+2026-21-vegas,GAS,Alpine,32,middle,MEDIUM,2,97.289,-0.263,3,-0.05,13,0.857,False,0.72
+2026-21-vegas,GAS,Alpine,33,middle,MEDIUM,2,98.631,0.795,13,0.18,14,1.95,False,0.72
+2026-21-vegas,GAS,Alpine,34,middle,MEDIUM,2,97.671,-0.145,7,0.129,15,1.045,False,0.72
+2026-21-vegas,GAS,Alpine,35,middle,MEDIUM,2,98.625,0.951,15,0.534,16,2.176,False,0.72
+2026-21-vegas,GAS,Alpine,36,middle,MEDIUM,2,97.197,-0.233,3,0.191,17,1.027,False,0.72
+2026-21-vegas,GAS,Alpine,37,middle,MEDIUM,2,97.596,0.035,10,0.251,18,1.33,False,0.72
+2026-21-vegas,GAS,Alpine,38,closing,MEDIUM,2,97.915,-0.062,8,-0.087,19,1.268,False,0.72
+2026-21-vegas,GAS,Alpine,39,closing,MEDIUM,2,97.035,-0.427,5,-0.152,20,0.938,False,0.72
+2026-21-vegas,GAS,Alpine,40,closing,MEDIUM,2,96.645,-0.7,2,-0.396,21,0.7,False,0.72
+2026-21-vegas,GAS,Alpine,41,closing,MEDIUM,2,96.692,-0.524,2,-0.55,22,0.911,False,0.72
+2026-21-vegas,GAS,Alpine,42,closing,MEDIUM,2,97.153,0.01,10,-0.404,23,1.48,False,0.72
+2026-21-vegas,GAS,Alpine,43,closing,MEDIUM,2,96.692,-0.109,8,-0.207,24,1.396,False,0.72
+2026-21-vegas,GAS,Alpine,44,closing,MEDIUM,2,96.76,-0.267,8,-0.122,25,1.273,False,0.72
+2026-21-vegas,GAS,Alpine,45,closing,MEDIUM,2,96.774,-0.263,8,-0.213,26,1.312,False,0.72
+2026-21-vegas,GAS,Alpine,46,closing,MEDIUM,2,96.244,-0.759,3,-0.43,27,0.851,False,0.72
+2026-21-vegas,GAS,Alpine,47,closing,MEDIUM,2,96.246,-0.531,3,-0.518,28,1.114,False,0.72
+2026-21-vegas,GAS,Alpine,48,closing,MEDIUM,2,97.004,-0.334,7,-0.541,29,1.346,False,0.72
+2026-21-vegas,GAS,Alpine,49,closing,MEDIUM,2,96.057,-0.854,1,-0.573,30,0.861,False,0.72
+2026-21-vegas,GAS,Alpine,50,closing,MEDIUM,2,97.681,0.29,10,-0.299,31,2.04,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,1,opening,SOFT,1,104.315,-3.79,3,-3.79,3,-3.755,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,2,opening,SOFT,1,99.546,-1.224,1,-2.507,4,-1.154,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,3,opening,SOFT,1,99.392,-0.904,6,-1.973,5,-0.799,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,4,opening,SOFT,1,99.122,-0.146,8,-0.758,6,-0.006,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,5,opening,SOFT,1,98.778,-0.6,2,-0.55,7,-0.425,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,6,opening,SOFT,1,99.584,0.051,11,-0.232,8,0.261,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,7,opening,SOFT,1,98.594,-0.296,7,-0.281,9,-0.051,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,8,opening,SOFT,1,98.868,-0.111,10,-0.118,10,0.169,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,9,opening,SOFT,1,99.433,0.516,14,0.037,11,0.831,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,10,opening,SOFT,1,99.702,0.49,17,0.298,12,0.84,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,11,middle,SOFT,1,97.838,-1.168,1,-0.054,13,-0.783,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,12,middle,SOFT,1,97.854,-0.954,2,-0.544,14,-0.534,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,13,middle,SOFT,1,98.132,-0.834,4,-0.985,15,-0.379,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,14,middle,SOFT,1,98.391,-0.005,10,-0.598,16,0.485,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,15,middle,SOFT,1,99.113,0.542,16,-0.099,17,1.067,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,16,middle,SOFT,1,97.489,-0.924,2,-0.129,18,-0.364,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,17,middle,SOFT,1,97.756,-0.651,3,-0.344,19,-0.056,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,18,middle,SOFT,1,98.075,-0.139,8,-0.571,20,0.491,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,19,middle,SOFT,1,120.548,-2.063,4,-0.951,21,-1.398,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,20,middle,MEDIUM,2,155.158,1.593,12,-0.203,1,2.293,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,21,middle,MEDIUM,2,162.223,2.832,14,0.787,2,3.567,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,22,middle,MEDIUM,2,153.465,1.091,16,1.839,3,1.861,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,23,middle,MEDIUM,2,153.998,-0.992,4,0.977,4,-0.187,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,24,middle,MEDIUM,2,150.284,1.041,15,0.38,5,1.881,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,25,middle,MEDIUM,2,148.895,5.902,16,1.984,6,6.777,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,26,middle,MEDIUM,2,114.059,13.123,18,6.689,7,14.033,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,27,middle,SOFT,3,128.189,29.561,18,16.195,4,30.506,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,28,middle,SOFT,3,97.67,-0.305,3,14.126,5,0.675,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,29,middle,SOFT,3,97.386,-0.781,1,9.492,6,0.234,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,30,middle,SOFT,3,97.012,-0.989,3,-0.692,7,0.061,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,31,middle,SOFT,3,99.527,1.535,17,-0.078,8,2.62,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,32,middle,SOFT,3,97.151,-0.401,1,0.049,9,0.719,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,33,middle,SOFT,3,97.036,-0.8,1,0.112,10,0.355,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,34,middle,SOFT,3,96.896,-0.92,1,-0.707,11,0.27,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,35,middle,SOFT,3,96.736,-0.938,1,-0.886,12,0.287,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,36,middle,SOFT,3,96.373,-1.057,1,-0.972,13,0.203,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,37,middle,SOFT,3,95.944,-1.617,1,-1.204,14,-0.322,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,38,closing,SOFT,3,96.427,-1.55,1,-1.408,15,-0.22,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,39,closing,SOFT,3,96.309,-1.153,1,-1.44,16,0.212,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,40,closing,SOFT,3,98.425,1.08,14,-0.541,17,2.48,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,41,closing,SOFT,3,97.864,0.648,13,0.192,18,2.083,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,42,closing,SOFT,3,96.56,-0.583,1,0.382,19,0.887,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,43,closing,SOFT,3,96.6,-0.201,4,-0.045,20,1.304,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,44,closing,SOFT,3,96.491,-0.537,5,-0.44,21,1.003,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,45,closing,SOFT,3,96.268,-0.769,1,-0.502,22,0.806,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,46,closing,SOFT,3,96.095,-0.908,1,-0.738,23,0.702,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,47,closing,SOFT,3,95.945,-0.832,1,-0.837,24,0.813,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,48,closing,SOFT,3,96.652,-0.686,4,-0.809,25,0.994,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,49,closing,SOFT,3,96.148,-0.763,2,-0.76,26,0.952,False,0.72
+2026-21-vegas,HAD,Red Bull Racing,50,closing,SOFT,3,96.233,-1.158,3,-0.869,27,0.592,False,0.72
+2026-21-vegas,HAM,Ferrari,1,opening,SOFT,1,107.832,-0.273,9,-0.273,1,-0.238,False,0.72
+2026-21-vegas,HAM,Ferrari,2,opening,SOFT,1,99.746,-1.024,2,-0.649,2,-0.954,False,0.72
+2026-21-vegas,HAM,Ferrari,3,opening,SOFT,1,99.403,-0.892,7,-0.73,3,-0.787,False,0.72
+2026-21-vegas,HAM,Ferrari,4,opening,SOFT,1,97.982,-1.286,1,-1.067,4,-1.146,False,0.72
+2026-21-vegas,HAM,Ferrari,5,opening,SOFT,1,98.798,-0.58,4,-0.919,5,-0.405,False,0.72
+2026-21-vegas,HAM,Ferrari,6,opening,SOFT,1,99.82,0.287,13,-0.526,6,0.497,False,0.72
+2026-21-vegas,HAM,Ferrari,7,opening,SOFT,1,98.883,-0.007,10,-0.1,7,0.238,False,0.72
+2026-21-vegas,HAM,Ferrari,8,opening,SOFT,1,98.608,-0.37,5,-0.03,8,-0.09,False,0.72
+2026-21-vegas,HAM,Ferrari,9,opening,SOFT,1,98.185,-0.732,1,-0.37,9,-0.417,False,0.72
+2026-21-vegas,HAM,Ferrari,10,opening,SOFT,1,99.445,0.233,14,-0.29,10,0.583,False,0.72
+2026-21-vegas,HAM,Ferrari,11,middle,SOFT,1,98.925,-0.081,9,-0.193,11,0.304,False,0.72
+2026-21-vegas,HAM,Ferrari,12,middle,SOFT,1,100.25,1.442,18,0.531,12,1.862,False,0.72
+2026-21-vegas,HAM,Ferrari,13,middle,SOFT,1,98.535,-0.431,9,0.31,13,0.024,False,0.72
+2026-21-vegas,HAM,Ferrari,14,middle,SOFT,1,97.814,-0.582,2,0.143,14,-0.092,False,0.72
+2026-21-vegas,HAM,Ferrari,15,middle,SOFT,1,97.997,-0.574,5,-0.529,15,-0.049,False,0.72
+2026-21-vegas,HAM,Ferrari,16,middle,SOFT,1,97.957,-0.456,5,-0.537,16,0.104,False,0.72
+2026-21-vegas,HAM,Ferrari,17,middle,SOFT,1,97.765,-0.642,4,-0.557,17,-0.047,False,0.72
+2026-21-vegas,HAM,Ferrari,18,middle,SOFT,1,97.905,-0.309,4,-0.469,18,0.321,False,0.72
+2026-21-vegas,HAM,Ferrari,19,middle,SOFT,1,117.803,-4.808,2,-1.92,19,-4.143,False,0.72
+2026-21-vegas,HAM,Ferrari,20,middle,SOFT,1,153.159,-0.406,8,-1.841,20,0.294,False,0.72
+2026-21-vegas,HAM,Ferrari,21,middle,MEDIUM,2,179.225,19.833,18,4.873,1,20.568,False,0.72
+2026-21-vegas,HAM,Ferrari,22,middle,MEDIUM,2,151.768,-0.606,3,6.274,2,0.164,False,0.72
+2026-21-vegas,HAM,Ferrari,23,middle,MEDIUM,2,157.207,2.217,15,7.148,3,3.022,False,0.72
+2026-21-vegas,HAM,Ferrari,24,middle,MEDIUM,2,146.883,-2.359,5,-0.25,4,-1.519,False,0.72
+2026-21-vegas,HAM,Ferrari,25,middle,MEDIUM,2,138.661,-4.332,5,-1.492,5,-3.457,False,0.72
+2026-21-vegas,HAM,Ferrari,26,middle,MEDIUM,2,101.125,0.189,10,-2.167,6,1.099,False,0.72
+2026-21-vegas,HAM,Ferrari,27,middle,MEDIUM,2,97.811,-0.816,2,-1.653,7,0.129,False,0.72
+2026-21-vegas,HAM,Ferrari,28,middle,MEDIUM,2,96.698,-1.277,1,-0.635,8,-0.297,False,0.72
+2026-21-vegas,HAM,Ferrari,29,middle,MEDIUM,2,97.798,-0.369,6,-0.821,9,0.646,False,0.72
+2026-21-vegas,HAM,Ferrari,30,middle,MEDIUM,2,96.82,-1.181,1,-0.942,10,-0.131,False,0.72
+2026-21-vegas,HAM,Ferrari,31,middle,MEDIUM,2,97.654,-0.338,7,-0.629,11,0.747,False,0.72
+2026-21-vegas,HAM,Ferrari,32,middle,MEDIUM,2,97.243,-0.309,2,-0.609,12,0.811,False,0.72
+2026-21-vegas,HAM,Ferrari,33,middle,MEDIUM,2,97.788,-0.048,9,-0.231,13,1.107,False,0.72
+2026-21-vegas,HAM,Ferrari,34,middle,MEDIUM,2,97.139,-0.677,3,-0.345,14,0.513,False,0.72
+2026-21-vegas,HAM,Ferrari,35,middle,MEDIUM,2,97.434,-0.24,7,-0.322,15,0.985,False,0.72
+2026-21-vegas,HAM,Ferrari,36,middle,MEDIUM,2,97.377,-0.053,8,-0.323,16,1.207,False,0.72
+2026-21-vegas,HAM,Ferrari,37,middle,MEDIUM,2,97.197,-0.364,5,-0.219,17,0.931,False,0.72
+2026-21-vegas,HAM,Ferrari,38,closing,MEDIUM,2,105.913,7.936,18,2.506,18,9.266,False,0.72
+2026-21-vegas,HAM,Ferrari,39,closing,MEDIUM,2,97.796,0.334,13,2.635,19,1.699,False,0.72
+2026-21-vegas,HAM,Ferrari,40,closing,MEDIUM,2,97.013,-0.332,6,2.646,20,1.068,False,0.72
+2026-21-vegas,HAM,Ferrari,41,closing,MEDIUM,2,96.865,-0.351,5,-0.116,21,1.084,False,0.72
+2026-21-vegas,HAM,Ferrari,42,closing,MEDIUM,2,96.757,-0.386,3,-0.356,22,1.084,False,0.72
+2026-21-vegas,HAM,Ferrari,43,closing,MEDIUM,2,96.596,-0.204,3,-0.314,23,1.301,False,0.72
+2026-21-vegas,HAM,Ferrari,44,closing,MEDIUM,2,96.452,-0.576,4,-0.389,24,0.964,False,0.72
+2026-21-vegas,HAM,Ferrari,45,closing,MEDIUM,2,96.823,-0.215,9,-0.332,25,1.36,False,0.72
+2026-21-vegas,HAM,Ferrari,46,closing,MEDIUM,2,96.838,-0.165,8,-0.318,26,1.445,False,0.72
+2026-21-vegas,HAM,Ferrari,47,closing,MEDIUM,2,96.788,0.011,10,-0.123,27,1.656,False,0.72
+2026-21-vegas,HAM,Ferrari,48,closing,MEDIUM,2,97.496,0.158,10,0.001,28,1.838,False,0.72
+2026-21-vegas,HAM,Ferrari,49,closing,MEDIUM,2,96.919,0.008,10,0.059,29,1.723,False,0.72
+2026-21-vegas,HAM,Ferrari,50,closing,MEDIUM,2,97.855,0.464,11,0.21,30,2.214,False,0.72
+2026-21-vegas,HUL,Audi,1,opening,SOFT,1,109.615,1.51,13,1.51,1,1.545,False,0.72
+2026-21-vegas,HUL,Audi,2,opening,SOFT,1,100.997,0.227,13,0.868,2,0.297,False,0.72
+2026-21-vegas,HUL,Audi,3,opening,SOFT,1,100.375,0.079,11,0.605,3,0.184,False,0.72
+2026-21-vegas,HUL,Audi,4,opening,SOFT,1,99.299,0.031,11,0.113,4,0.171,False,0.72
+2026-21-vegas,HUL,Audi,5,opening,SOFT,1,99.23,-0.148,8,-0.012,5,0.027,False,0.72
+2026-21-vegas,HUL,Audi,6,opening,SOFT,1,98.728,-0.805,2,-0.307,6,-0.595,False,0.72
+2026-21-vegas,HUL,Audi,7,opening,SOFT,1,98.923,0.034,13,-0.306,7,0.279,False,0.72
+2026-21-vegas,HUL,Audi,8,opening,SOFT,1,103.76,4.782,20,1.337,8,5.062,False,0.72
+2026-21-vegas,HUL,Audi,9,opening,SOFT,1,99.551,0.634,15,1.816,9,0.949,False,0.72
+2026-21-vegas,HUL,Audi,10,opening,SOFT,1,99.187,-0.025,10,1.797,10,0.325,False,0.72
+2026-21-vegas,HUL,Audi,11,middle,SOFT,1,98.979,-0.027,10,0.194,11,0.358,False,0.72
+2026-21-vegas,HUL,Audi,12,middle,SOFT,1,98.681,-0.127,9,-0.06,12,0.293,False,0.72
+2026-21-vegas,HUL,Audi,13,middle,SOFT,1,99.072,0.106,12,-0.016,13,0.561,False,0.72
+2026-21-vegas,HUL,Audi,14,middle,SOFT,1,98.605,0.209,12,0.063,14,0.699,False,0.72
+2026-21-vegas,HUL,Audi,15,middle,SOFT,1,98.225,-0.346,8,-0.01,15,0.179,False,0.72
+2026-21-vegas,HUL,Audi,16,middle,SOFT,1,98.733,0.32,13,0.061,16,0.88,False,0.72
+2026-21-vegas,HUL,Audi,17,middle,SOFT,1,98.381,-0.026,10,-0.017,17,0.569,False,0.72
+2026-21-vegas,HUL,Audi,18,middle,SOFT,1,98.121,-0.093,9,0.067,18,0.537,False,0.72
+2026-21-vegas,HUL,Audi,19,middle,SOFT,1,124.009,1.398,13,0.426,19,2.063,False,0.72
+2026-21-vegas,HUL,Audi,20,middle,MEDIUM,2,150.856,-2.709,5,-0.468,1,-2.009,False,0.72
+2026-21-vegas,HUL,Audi,21,middle,MEDIUM,2,160.106,0.714,13,-0.199,2,1.449,False,0.72
+2026-21-vegas,HUL,Audi,22,middle,MEDIUM,2,151.996,-0.378,6,-0.791,3,0.392,False,0.72
+2026-21-vegas,HUL,Audi,23,middle,MEDIUM,2,156.285,1.295,13,0.544,4,2.1,False,0.72
+2026-21-vegas,HUL,Audi,24,middle,MEDIUM,2,147.764,-1.478,6,-0.187,5,-0.638,False,0.72
+2026-21-vegas,HUL,Audi,25,middle,MEDIUM,2,140.821,-2.172,8,-0.785,6,-1.297,False,0.72
+2026-21-vegas,HUL,Audi,26,middle,MEDIUM,2,102.34,1.404,16,-0.749,7,2.314,False,0.72
+2026-21-vegas,HUL,Audi,27,middle,MEDIUM,2,98.656,0.029,10,-0.246,8,0.974,False,0.72
+2026-21-vegas,HUL,Audi,28,middle,MEDIUM,2,97.752,-0.223,5,0.403,9,0.757,False,0.72
+2026-21-vegas,HUL,Audi,29,middle,MEDIUM,2,99.226,1.059,16,0.288,10,2.074,False,0.72
+2026-21-vegas,HUL,Audi,30,middle,MEDIUM,2,98.489,0.488,15,0.441,11,1.538,False,0.72
+2026-21-vegas,HUL,Audi,31,middle,MEDIUM,2,98.334,0.343,13,0.63,12,1.428,False,0.72
+2026-21-vegas,HUL,Audi,32,middle,MEDIUM,2,98.876,1.325,13,0.718,13,2.445,False,0.72
+2026-21-vegas,HUL,Audi,33,middle,MEDIUM,2,98.048,0.212,11,0.626,14,1.367,False,0.72
+2026-21-vegas,HUL,Audi,34,middle,MEDIUM,2,100.018,2.202,18,1.246,15,3.392,False,0.72
+2026-21-vegas,HUL,Audi,35,middle,MEDIUM,2,98.151,0.477,12,0.964,16,1.702,False,0.72
+2026-21-vegas,HUL,Audi,36,middle,MEDIUM,2,98.023,0.593,13,1.091,17,1.853,False,0.72
+2026-21-vegas,HUL,Audi,37,middle,MEDIUM,2,97.71,0.148,11,0.406,18,1.443,False,0.72
+2026-21-vegas,HUL,Audi,38,closing,MEDIUM,2,97.812,-0.165,7,0.192,19,1.165,False,0.72
+2026-21-vegas,HUL,Audi,39,closing,MEDIUM,2,97.882,0.42,14,0.134,20,1.785,False,0.72
+2026-21-vegas,HUL,Audi,40,closing,MEDIUM,2,97.979,0.634,12,0.296,21,2.034,False,0.72
+2026-21-vegas,HUL,Audi,41,closing,MEDIUM,2,97.502,0.286,12,0.447,22,1.721,False,0.72
+2026-21-vegas,HUL,Audi,42,closing,MEDIUM,2,97.341,0.198,13,0.373,23,1.668,False,0.72
+2026-21-vegas,HUL,Audi,43,closing,MEDIUM,2,97.264,0.463,13,0.316,24,1.968,False,0.72
+2026-21-vegas,HUL,Audi,44,closing,MEDIUM,2,97.406,0.379,14,0.347,25,1.919,False,0.72
+2026-21-vegas,HUL,Audi,45,closing,MEDIUM,2,97.273,0.236,11,0.359,26,1.811,False,0.72
+2026-21-vegas,HUL,Audi,46,closing,MEDIUM,2,97.532,0.529,14,0.381,27,2.139,False,0.72
+2026-21-vegas,HUL,Audi,47,closing,MEDIUM,2,97.359,0.582,12,0.449,28,2.227,False,0.72
+2026-21-vegas,HUL,Audi,48,closing,MEDIUM,2,97.038,-0.3,8,0.27,29,1.38,False,0.72
+2026-21-vegas,HUL,Audi,49,closing,MEDIUM,2,97.051,0.14,11,0.141,30,1.855,False,0.72
+2026-21-vegas,HUL,Audi,50,closing,MEDIUM,2,97.391,0.0,9,-0.053,31,1.75,False,0.72
+2026-21-vegas,LAW,Racing Bulls,1,opening,MEDIUM,1,,,,,1,,False,0.35
+2026-21-vegas,LAW,Racing Bulls,2,opening,SOFT,2,101.635,0.865,16,0.865,1,0.935,False,0.72
+2026-21-vegas,LAW,Racing Bulls,3,opening,SOFT,2,100.93,0.635,17,0.75,2,0.74,False,0.72
+2026-21-vegas,LAW,Racing Bulls,4,opening,SOFT,2,100.405,1.137,18,0.879,3,1.277,True,0.72
+2026-21-vegas,LAW,Racing Bulls,5,opening,SOFT,2,99.767,0.389,14,0.72,4,0.564,False,0.72
+2026-21-vegas,LAW,Racing Bulls,6,opening,SOFT,2,99.978,0.445,15,0.657,5,0.655,False,0.72
+2026-21-vegas,LAW,Racing Bulls,7,opening,SOFT,2,100.271,1.382,17,0.738,6,1.627,False,0.72
+2026-21-vegas,LAW,Racing Bulls,8,opening,SOFT,2,99.404,0.425,15,0.751,7,0.705,False,0.72
+2026-21-vegas,LAW,Racing Bulls,9,opening,SOFT,2,99.828,0.911,17,0.906,8,1.226,False,0.72
+2026-21-vegas,LAW,Racing Bulls,10,opening,SOFT,2,99.505,0.293,16,0.543,9,0.643,False,0.72
+2026-21-vegas,LAW,Racing Bulls,11,middle,SOFT,2,99.197,0.191,12,0.465,10,0.576,False,0.72
+2026-21-vegas,LAW,Racing Bulls,12,middle,SOFT,2,99.208,0.4,12,0.295,11,0.82,False,0.72
+2026-21-vegas,LAW,Racing Bulls,13,middle,SOFT,2,99.055,0.089,11,0.227,12,0.544,False,0.72
+2026-21-vegas,LAW,Racing Bulls,14,middle,SOFT,2,98.897,0.501,15,0.33,13,0.991,False,0.72
+2026-21-vegas,LAW,Racing Bulls,15,middle,SOFT,2,98.739,0.168,13,0.253,14,0.693,False,0.72
+2026-21-vegas,LAW,Racing Bulls,16,middle,SOFT,2,98.868,0.455,15,0.375,15,1.015,False,0.72
+2026-21-vegas,LAW,Racing Bulls,17,middle,SOFT,2,116.071,17.664,20,6.096,16,18.259,False,0.72
+2026-21-vegas,LAW,Racing Bulls,18,middle,SOFT,2,143.474,45.26,19,21.126,17,45.89,False,0.72
+2026-21-vegas,LAW,Racing Bulls,19,middle,SOFT,2,120.401,-2.21,3,20.238,18,-1.545,False,0.72
+2026-21-vegas,LAW,Racing Bulls,20,middle,SOFT,2,120.832,-32.733,1,3.439,19,-32.033,False,0.72
+2026-21-vegas,LAW,Racing Bulls,21,middle,SOFT,2,139.77,-19.621,3,-18.188,20,-18.886,False,0.72
+2026-21-vegas,LAW,Racing Bulls,22,middle,SOFT,2,160.376,8.002,18,-14.784,21,8.772,False,0.72
+2026-21-vegas,LAW,Racing Bulls,23,middle,SOFT,2,108.146,-46.844,1,-19.488,22,-46.039,False,0.72
+2026-21-vegas,LAW,Racing Bulls,24,middle,SOFT,2,100.153,-49.09,1,-29.311,23,-48.249,False,0.72
+2026-21-vegas,LAW,Racing Bulls,25,middle,SOFT,2,99.599,-43.394,1,-46.442,24,-42.519,False,0.72
+2026-21-vegas,LAW,Racing Bulls,26,middle,SOFT,2,99.347,-1.589,2,-31.358,25,-0.679,False,0.72
+2026-21-vegas,LAW,Racing Bulls,27,middle,SOFT,2,98.821,0.194,11,-14.93,26,1.139,False,0.72
+2026-21-vegas,LAW,Racing Bulls,28,middle,SOFT,2,98.338,0.363,13,-0.344,27,1.343,False,0.72
+2026-21-vegas,LAW,Racing Bulls,29,middle,SOFT,2,98.514,0.347,11,0.301,28,1.362,False,0.72
+2026-21-vegas,LAW,Racing Bulls,30,middle,SOFT,2,98.082,0.081,11,0.264,29,1.131,False,0.72
+2026-21-vegas,LAW,Racing Bulls,31,middle,SOFT,2,97.983,-0.008,9,0.14,30,1.077,False,0.72
+2026-21-vegas,LAW,Racing Bulls,32,middle,SOFT,2,97.875,0.323,11,0.132,31,1.443,False,0.72
+2026-21-vegas,LAW,Racing Bulls,33,middle,SOFT,2,97.716,-0.12,6,0.065,32,1.035,False,0.72
+2026-21-vegas,LAW,Racing Bulls,34,middle,SOFT,2,97.876,0.06,11,0.088,33,1.25,False,0.72
+2026-21-vegas,LAW,Racing Bulls,35,middle,SOFT,2,97.686,0.012,10,-0.016,34,1.237,False,0.72
+2026-21-vegas,LAW,Racing Bulls,36,middle,SOFT,2,97.415,-0.015,9,0.019,35,1.245,False,0.72
+2026-21-vegas,LAW,Racing Bulls,37,middle,SOFT,2,97.418,-0.143,7,-0.049,36,1.152,False,0.72
+2026-21-vegas,LAW,Racing Bulls,38,closing,SOFT,2,97.687,-0.29,6,-0.15,37,1.04,False,0.72
+2026-21-vegas,LAW,Racing Bulls,39,closing,SOFT,2,96.862,-0.6,3,-0.345,38,0.765,False,0.72
+2026-21-vegas,LAW,Racing Bulls,40,closing,SOFT,2,97.573,0.228,11,-0.221,39,1.628,False,0.72
+2026-21-vegas,LAW,Racing Bulls,41,closing,SOFT,2,98.156,0.941,15,0.19,40,2.376,False,0.72
+2026-21-vegas,LAW,Racing Bulls,42,closing,SOFT,2,96.617,-0.526,2,0.214,41,0.944,False,0.72
+2026-21-vegas,LAW,Racing Bulls,43,closing,SOFT,2,96.5,-0.3,2,0.038,42,1.205,False,0.72
+2026-21-vegas,LAW,Racing Bulls,44,closing,SOFT,2,96.328,-0.7,2,-0.509,43,0.84,False,0.72
+2026-21-vegas,LAW,Racing Bulls,45,closing,SOFT,2,96.401,-0.636,3,-0.545,44,0.939,False,0.72
+2026-21-vegas,LAW,Racing Bulls,46,closing,SOFT,2,96.2,-0.803,2,-0.713,45,0.807,False,0.72
+2026-21-vegas,LAW,Racing Bulls,47,closing,SOFT,2,96.036,-0.741,2,-0.727,46,0.904,False,0.72
+2026-21-vegas,LAW,Racing Bulls,48,closing,SOFT,2,96.464,-0.874,3,-0.806,47,0.806,False,0.72
+2026-21-vegas,LAW,Racing Bulls,49,closing,SOFT,2,96.354,-0.557,3,-0.724,48,1.158,False,0.72
+2026-21-vegas,LAW,Racing Bulls,50,closing,SOFT,2,95.591,-1.8,1,-1.077,49,-0.05,False,0.72
+2026-21-vegas,LEC,Ferrari,1,opening,SOFT,1,108.105,0.0,10,0,1,0.035,False,0.72
+2026-21-vegas,LEC,Ferrari,2,opening,SOFT,1,100.891,0.121,12,0.06,2,0.191,False,0.72
+2026-21-vegas,LEC,Ferrari,3,opening,SOFT,1,99.407,-0.889,8,-0.256,3,-0.784,False,0.72
+2026-21-vegas,LEC,Ferrari,4,opening,SOFT,1,98.629,-0.639,5,-0.469,4,-0.499,False,0.72
+2026-21-vegas,LEC,Ferrari,5,opening,SOFT,1,98.526,-0.852,1,-0.793,5,-0.677,False,0.72
+2026-21-vegas,LEC,Ferrari,6,opening,SOFT,1,98.922,-0.611,3,-0.701,6,-0.401,False,0.72
+2026-21-vegas,LEC,Ferrari,7,opening,SOFT,1,98.313,-0.576,4,-0.68,7,-0.331,False,0.72
+2026-21-vegas,LEC,Ferrari,8,opening,SOFT,1,99.137,0.159,12,-0.343,8,0.439,False,0.72
+2026-21-vegas,LEC,Ferrari,9,opening,SOFT,1,98.301,-0.616,2,-0.345,9,-0.301,False,0.72
+2026-21-vegas,LEC,Ferrari,10,opening,SOFT,1,98.621,-0.591,3,-0.35,10,-0.241,False,0.72
+2026-21-vegas,LEC,Ferrari,11,middle,SOFT,1,99.314,0.308,13,-0.3,11,0.693,False,0.72
+2026-21-vegas,LEC,Ferrari,12,middle,SOFT,1,100.139,1.331,17,0.349,12,1.751,False,0.72
+2026-21-vegas,LEC,Ferrari,13,middle,SOFT,1,97.88,-1.087,1,0.184,13,-0.632,False,0.72
+2026-21-vegas,LEC,Ferrari,14,middle,SOFT,1,98.401,0.005,11,0.083,14,0.495,False,0.72
+2026-21-vegas,LEC,Ferrari,15,middle,SOFT,1,97.789,-0.782,3,-0.621,15,-0.257,False,0.72
+2026-21-vegas,LEC,Ferrari,16,middle,SOFT,1,98.855,0.442,14,-0.112,16,1.002,False,0.72
+2026-21-vegas,LEC,Ferrari,17,middle,SOFT,1,97.94,-0.467,5,-0.269,17,0.128,False,0.72
+2026-21-vegas,LEC,Ferrari,18,middle,SOFT,1,98.332,0.118,11,0.031,18,0.748,False,0.72
+2026-21-vegas,LEC,Ferrari,19,middle,SOFT,1,125.23,2.619,14,0.757,19,3.284,False,0.72
+2026-21-vegas,LEC,Ferrari,20,middle,MEDIUM,2,153.116,-0.448,7,0.763,1,0.252,False,0.72
+2026-21-vegas,LEC,Ferrari,21,middle,MEDIUM,2,159.194,-0.198,9,0.658,2,0.537,False,0.72
+2026-21-vegas,LEC,Ferrari,22,middle,MEDIUM,2,152.187,-0.187,7,-0.278,3,0.583,False,0.72
+2026-21-vegas,LEC,Ferrari,23,middle,MEDIUM,2,154.194,-0.796,6,-0.394,4,0.009,False,0.72
+2026-21-vegas,LEC,Ferrari,24,middle,MEDIUM,2,150.475,1.232,16,0.083,5,2.072,False,0.72
+2026-21-vegas,LEC,Ferrari,25,middle,MEDIUM,2,146.092,3.099,12,1.178,6,3.974,False,0.72
+2026-21-vegas,LEC,Ferrari,26,middle,MEDIUM,2,100.101,-0.835,4,1.165,7,0.075,False,0.72
+2026-21-vegas,LEC,Ferrari,27,middle,MEDIUM,2,98.401,-0.227,7,0.679,8,0.718,False,0.72
+2026-21-vegas,LEC,Ferrari,28,middle,MEDIUM,2,98.051,0.076,11,-0.329,9,1.056,False,0.72
+2026-21-vegas,LEC,Ferrari,29,middle,MEDIUM,2,97.419,-0.748,3,-0.299,10,0.267,False,0.72
+2026-21-vegas,LEC,Ferrari,30,middle,MEDIUM,2,97.926,-0.075,8,-0.249,11,0.975,False,0.72
+2026-21-vegas,LEC,Ferrari,31,middle,MEDIUM,2,98.034,0.043,11,-0.26,12,1.128,False,0.72
+2026-21-vegas,LEC,Ferrari,32,middle,MEDIUM,2,97.465,-0.087,8,-0.04,13,1.033,False,0.72
+2026-21-vegas,LEC,Ferrari,33,middle,MEDIUM,2,98.078,0.242,12,0.066,14,1.397,False,0.72
+2026-21-vegas,LEC,Ferrari,34,middle,MEDIUM,2,97.848,0.032,10,0.062,15,1.222,False,0.72
+2026-21-vegas,LEC,Ferrari,35,middle,MEDIUM,2,97.287,-0.387,3,-0.038,16,0.838,False,0.72
+2026-21-vegas,LEC,Ferrari,36,middle,MEDIUM,2,96.955,-0.475,2,-0.277,17,0.785,False,0.72
+2026-21-vegas,LEC,Ferrari,37,middle,MEDIUM,2,97.805,0.244,14,-0.206,18,1.539,False,0.72
+2026-21-vegas,LEC,Ferrari,38,closing,MEDIUM,2,100.101,2.124,15,0.631,19,3.454,False,0.72
+2026-21-vegas,LEC,Ferrari,39,closing,MEDIUM,2,97.709,0.247,11,0.871,20,1.612,False,0.72
+2026-21-vegas,LEC,Ferrari,40,closing,MEDIUM,2,97.18,-0.165,8,0.735,21,1.235,False,0.72
+2026-21-vegas,LEC,Ferrari,41,closing,MEDIUM,2,96.939,-0.277,6,-0.065,22,1.158,False,0.72
+2026-21-vegas,LEC,Ferrari,42,closing,MEDIUM,2,96.886,-0.257,5,-0.233,23,1.213,False,0.72
+2026-21-vegas,LEC,Ferrari,43,closing,MEDIUM,2,96.618,-0.183,5,-0.239,24,1.322,False,0.72
+2026-21-vegas,LEC,Ferrari,44,closing,MEDIUM,2,96.601,-0.427,7,-0.289,25,1.113,False,0.72
+2026-21-vegas,LEC,Ferrari,45,closing,MEDIUM,2,97.252,0.215,10,-0.132,26,1.79,False,0.72
+2026-21-vegas,LEC,Ferrari,46,closing,MEDIUM,2,96.749,-0.254,7,-0.155,27,1.356,False,0.72
+2026-21-vegas,LEC,Ferrari,47,closing,MEDIUM,2,96.668,-0.109,8,-0.049,28,1.536,False,0.72
+2026-21-vegas,LEC,Ferrari,48,closing,MEDIUM,2,97.618,0.28,12,-0.028,29,1.96,False,0.72
+2026-21-vegas,LEC,Ferrari,49,closing,MEDIUM,2,97.061,0.15,12,0.107,30,1.865,False,0.72
+2026-21-vegas,LEC,Ferrari,50,closing,MEDIUM,2,96.834,-0.557,6,-0.042,31,1.193,False,0.72
+2026-21-vegas,LIN,Racing Bulls,1,opening,SOFT,1,104.868,-3.237,5,-3.237,1,-3.202,False,0.72
+2026-21-vegas,LIN,Racing Bulls,2,opening,SOFT,1,100.516,-0.254,9,-1.746,2,-0.184,False,0.72
+2026-21-vegas,LIN,Racing Bulls,3,opening,SOFT,1,98.808,-1.487,2,-1.66,3,-1.382,False,0.72
+2026-21-vegas,LIN,Racing Bulls,4,opening,SOFT,1,98.626,-0.642,4,-0.794,4,-0.502,False,0.72
+2026-21-vegas,LIN,Racing Bulls,5,opening,SOFT,1,99.49,0.112,11,-0.672,5,0.287,False,0.72
+2026-21-vegas,LIN,Racing Bulls,6,opening,SOFT,1,98.983,-0.55,6,-0.36,6,-0.34,False,0.72
+2026-21-vegas,LIN,Racing Bulls,7,opening,SOFT,1,98.896,0.007,11,-0.144,7,0.252,False,0.72
+2026-21-vegas,LIN,Racing Bulls,8,opening,SOFT,1,99.321,0.343,13,-0.067,8,0.623,False,0.72
+2026-21-vegas,LIN,Racing Bulls,9,opening,SOFT,1,98.56,-0.357,5,-0.003,9,-0.042,False,0.72
+2026-21-vegas,LIN,Racing Bulls,10,opening,SOFT,1,99.702,0.49,17,0.158,10,0.84,False,0.72
+2026-21-vegas,LIN,Racing Bulls,11,middle,SOFT,1,98.905,-0.101,8,0.011,11,0.284,False,0.72
+2026-21-vegas,LIN,Racing Bulls,12,middle,SOFT,1,98.678,-0.13,8,0.086,12,0.29,False,0.72
+2026-21-vegas,LIN,Racing Bulls,13,middle,SOFT,1,98.01,-0.956,2,-0.396,13,-0.501,False,0.72
+2026-21-vegas,LIN,Racing Bulls,14,middle,SOFT,1,98.135,-0.261,4,-0.449,14,0.229,False,0.72
+2026-21-vegas,LIN,Racing Bulls,15,middle,SOFT,1,97.883,-0.688,4,-0.635,15,-0.163,False,0.72
+2026-21-vegas,LIN,Racing Bulls,16,middle,SOFT,1,98.48,0.067,12,-0.294,16,0.627,False,0.72
+2026-21-vegas,LIN,Racing Bulls,17,middle,SOFT,1,98.289,-0.118,9,-0.246,17,0.477,False,0.72
+2026-21-vegas,LIN,Racing Bulls,18,middle,SOFT,1,97.998,-0.216,6,-0.089,18,0.414,False,0.72
+2026-21-vegas,LIN,Racing Bulls,19,middle,SOFT,1,122.611,0.0,10,-0.111,19,0.665,False,0.72
+2026-21-vegas,LIN,Racing Bulls,20,middle,MEDIUM,2,,,,-0.108,1,,False,0.35
+2026-21-vegas,NOR,McLaren,1,opening,SOFT,1,104.482,-3.623,4,-3.623,1,-3.588,False,0.72
+2026-21-vegas,NOR,McLaren,2,opening,SOFT,1,100.12,-0.65,5,-2.137,2,-0.58,False,0.72
+2026-21-vegas,NOR,McLaren,3,opening,SOFT,1,99.329,-0.967,4,-1.747,3,-0.862,False,0.72
+2026-21-vegas,NOR,McLaren,4,opening,SOFT,1,99.131,-0.137,9,-0.584,4,0.003,False,0.72
+2026-21-vegas,NOR,McLaren,5,opening,SOFT,1,100.52,1.142,17,0.013,5,1.317,False,0.72
+2026-21-vegas,NOR,McLaren,6,opening,SOFT,1,99.921,0.388,14,0.464,6,0.598,False,0.72
+2026-21-vegas,NOR,McLaren,7,opening,SOFT,1,97.963,-0.927,1,0.201,7,-0.682,False,0.72
+2026-21-vegas,NOR,McLaren,8,opening,SOFT,1,98.269,-0.709,2,-0.416,8,-0.429,False,0.72
+2026-21-vegas,NOR,McLaren,9,opening,SOFT,1,98.91,-0.007,10,-0.548,9,0.308,False,0.72
+2026-21-vegas,NOR,McLaren,10,opening,SOFT,1,99.467,0.255,15,-0.154,10,0.605,False,0.72
+2026-21-vegas,NOR,McLaren,11,middle,SOFT,1,99.55,0.544,15,0.264,11,0.929,False,0.72
+2026-21-vegas,NOR,McLaren,12,middle,SOFT,1,101.781,2.973,20,1.257,12,3.393,False,0.72
+2026-21-vegas,NOR,McLaren,13,middle,SOFT,1,99.129,0.163,13,1.227,13,0.618,False,0.72
+2026-21-vegas,NOR,McLaren,14,middle,SOFT,1,98.21,-0.186,8,0.983,14,0.304,False,0.72
+2026-21-vegas,NOR,McLaren,15,middle,SOFT,1,97.578,-0.993,2,-0.339,15,-0.468,False,0.72
+2026-21-vegas,NOR,McLaren,16,middle,SOFT,1,97.096,-1.317,1,-0.832,16,-0.757,False,0.72
+2026-21-vegas,NOR,McLaren,17,middle,SOFT,1,97.711,-0.696,2,-1.002,17,-0.101,False,0.72
+2026-21-vegas,NOR,McLaren,18,middle,SOFT,1,97.043,-1.171,1,-1.061,18,-0.541,False,0.72
+2026-21-vegas,NOR,McLaren,19,middle,SOFT,1,122.099,-0.512,7,-0.793,19,0.153,False,0.72
+2026-21-vegas,NOR,McLaren,20,middle,MEDIUM,2,156.332,2.767,15,0.361,1,3.467,False,0.72
+2026-21-vegas,NOR,McLaren,21,middle,MEDIUM,2,158.643,-0.749,6,0.502,2,-0.014,False,0.72
+2026-21-vegas,NOR,McLaren,22,middle,MEDIUM,2,152.673,0.299,13,0.773,3,1.069,False,0.72
+2026-21-vegas,NOR,McLaren,23,middle,MEDIUM,2,153.901,-1.089,2,-0.513,4,-0.284,False,0.72
+2026-21-vegas,NOR,McLaren,24,middle,MEDIUM,2,150.617,1.374,17,0.195,5,2.214,False,0.72
+2026-21-vegas,NOR,McLaren,25,middle,MEDIUM,2,146.981,3.988,13,1.424,6,4.863,False,0.72
+2026-21-vegas,NOR,McLaren,26,middle,MEDIUM,2,100.142,-0.794,5,1.523,7,0.116,False,0.72
+2026-21-vegas,NOR,McLaren,27,middle,MEDIUM,2,98.064,-0.564,3,0.877,8,0.381,False,0.72
+2026-21-vegas,NOR,McLaren,28,middle,MEDIUM,2,98.144,0.169,12,-0.396,9,1.149,False,0.72
+2026-21-vegas,NOR,McLaren,29,middle,MEDIUM,2,97.712,-0.455,5,-0.283,10,0.56,False,0.72
+2026-21-vegas,NOR,McLaren,30,middle,MEDIUM,2,97.609,-0.392,6,-0.226,11,0.658,False,0.72
+2026-21-vegas,NOR,McLaren,31,middle,MEDIUM,2,97.537,-0.454,3,-0.434,12,0.631,False,0.72
+2026-21-vegas,NOR,McLaren,32,middle,MEDIUM,2,97.394,-0.157,7,-0.335,13,0.963,False,0.72
+2026-21-vegas,NOR,McLaren,33,middle,MEDIUM,2,97.506,-0.33,4,-0.314,14,0.825,False,0.72
+2026-21-vegas,NOR,McLaren,34,middle,MEDIUM,2,97.614,-0.202,5,-0.23,15,0.988,False,0.72
+2026-21-vegas,NOR,McLaren,35,middle,MEDIUM,2,97.765,0.091,11,-0.147,16,1.316,False,0.72
+2026-21-vegas,NOR,McLaren,36,middle,MEDIUM,2,97.795,0.365,12,0.085,17,1.625,False,0.72
+2026-21-vegas,NOR,McLaren,37,middle,MEDIUM,2,97.756,0.195,13,0.217,18,1.49,False,0.72
+2026-21-vegas,NOR,McLaren,38,closing,MEDIUM,2,97.1,-0.877,3,-0.106,19,0.453,False,0.72
+2026-21-vegas,NOR,McLaren,39,closing,MEDIUM,2,97.14,-0.322,6,-0.335,20,1.043,False,0.72
+2026-21-vegas,NOR,McLaren,40,closing,MEDIUM,2,96.749,-0.596,3,-0.598,21,0.804,False,0.72
+2026-21-vegas,NOR,McLaren,41,closing,MEDIUM,2,96.814,-0.402,4,-0.44,22,1.033,False,0.72
+2026-21-vegas,NOR,McLaren,42,closing,MEDIUM,2,97.07,-0.073,8,-0.357,23,1.397,False,0.72
+2026-21-vegas,NOR,McLaren,43,closing,MEDIUM,2,96.686,-0.114,7,-0.196,24,1.391,False,0.72
+2026-21-vegas,NOR,McLaren,44,closing,MEDIUM,2,97.172,0.144,11,-0.014,25,1.684,False,0.72
+2026-21-vegas,NOR,McLaren,45,closing,MEDIUM,2,96.536,-0.501,6,-0.157,26,1.074,False,0.72
+2026-21-vegas,NOR,McLaren,46,closing,MEDIUM,2,96.712,-0.291,5,-0.216,27,1.319,False,0.72
+2026-21-vegas,NOR,McLaren,47,closing,MEDIUM,2,97.388,0.611,13,-0.06,28,2.256,False,0.72
+2026-21-vegas,NOR,McLaren,48,closing,MEDIUM,2,96.297,-1.041,1,-0.24,29,0.639,False,0.72
+2026-21-vegas,NOR,McLaren,49,closing,MEDIUM,2,96.361,-0.55,4,-0.327,30,1.165,False,0.72
+2026-21-vegas,NOR,McLaren,50,closing,MEDIUM,2,96.182,-1.209,2,-0.933,31,0.541,False,0.72
+2026-21-vegas,PER,Cadillac,1,opening,SOFT,1,110.351,2.246,15,2.246,1,2.281,False,0.72
+2026-21-vegas,PER,Cadillac,2,opening,SOFT,1,101.368,0.598,15,1.422,2,0.668,False,0.72
+2026-21-vegas,PER,Cadillac,3,opening,SOFT,1,100.542,0.246,14,1.03,3,0.351,False,0.72
+2026-21-vegas,PER,Cadillac,4,opening,SOFT,1,100.102,0.834,17,0.56,4,0.974,False,0.72
+2026-21-vegas,PER,Cadillac,5,opening,SOFT,1,100.869,1.491,18,0.857,5,1.666,False,0.72
+2026-21-vegas,PER,Cadillac,6,opening,SOFT,1,99.985,0.452,16,0.926,6,0.662,False,0.72
+2026-21-vegas,PER,Cadillac,7,opening,SOFT,1,99.915,1.026,16,0.99,7,1.271,False,0.72
+2026-21-vegas,PER,Cadillac,8,opening,SOFT,1,99.641,0.663,16,0.713,8,0.943,False,0.72
+2026-21-vegas,PER,Cadillac,9,opening,SOFT,1,99.584,0.667,16,0.785,9,0.982,False,0.72
+2026-21-vegas,PER,Cadillac,10,opening,SOFT,1,99.296,0.084,13,0.471,10,0.434,False,0.72
+2026-21-vegas,PER,Cadillac,11,middle,SOFT,1,99.55,0.544,15,0.432,11,0.929,False,0.72
+2026-21-vegas,PER,Cadillac,12,middle,SOFT,1,99.888,1.08,15,0.569,12,1.5,False,0.72
+2026-21-vegas,PER,Cadillac,13,middle,SOFT,1,99.814,0.847,18,0.824,13,1.302,False,0.72
+2026-21-vegas,PER,Cadillac,14,middle,SOFT,1,99.918,1.522,18,1.15,14,2.012,False,0.72
+2026-21-vegas,PER,Cadillac,15,middle,SOFT,1,100.137,1.566,18,1.312,15,2.091,False,0.72
+2026-21-vegas,PER,Cadillac,16,middle,SOFT,1,99.91,1.497,18,1.528,16,2.057,False,0.72
+2026-21-vegas,PER,Cadillac,17,middle,SOFT,1,99.344,0.937,16,1.333,17,1.532,False,0.72
+2026-21-vegas,PER,Cadillac,18,middle,,,,,,1.217,,,False,0.35
+2026-21-vegas,PIA,McLaren,1,opening,SOFT,1,109.287,1.182,12,1.182,1,1.217,False,0.72
+2026-21-vegas,PIA,McLaren,2,opening,SOFT,1,100.209,-0.561,6,0.31,2,-0.491,False,0.72
+2026-21-vegas,PIA,McLaren,3,opening,SOFT,1,100.449,0.153,12,0.258,3,0.258,False,0.72
+2026-21-vegas,PIA,McLaren,4,opening,SOFT,1,98.42,-0.848,3,-0.418,4,-0.708,False,0.72
+2026-21-vegas,PIA,McLaren,5,opening,SOFT,1,98.851,-0.527,5,-0.407,5,-0.352,False,0.72
+2026-21-vegas,PIA,McLaren,6,opening,SOFT,1,98.021,-1.512,1,-0.962,6,-1.302,False,0.72
+2026-21-vegas,PIA,McLaren,7,opening,SOFT,1,98.2,-0.689,3,-0.909,7,-0.444,False,0.72
+2026-21-vegas,PIA,McLaren,8,opening,SOFT,1,98.503,-0.475,3,-0.892,8,-0.195,False,0.72
+2026-21-vegas,PIA,McLaren,9,opening,SOFT,1,98.81,-0.107,8,-0.424,9,0.208,False,0.72
+2026-21-vegas,PIA,McLaren,10,opening,SOFT,1,98.692,-0.52,5,-0.368,10,-0.17,False,0.72
+2026-21-vegas,PIA,McLaren,11,middle,SOFT,1,99.802,0.796,18,0.056,11,1.181,False,0.72
+2026-21-vegas,PIA,McLaren,12,middle,SOFT,1,99.593,0.785,14,0.354,12,1.205,False,0.72
+2026-21-vegas,PIA,McLaren,13,middle,SOFT,1,98.878,-0.088,10,0.498,13,0.367,False,0.72
+2026-21-vegas,PIA,McLaren,14,middle,SOFT,1,97.333,-1.063,1,-0.122,14,-0.573,False,0.72
+2026-21-vegas,PIA,McLaren,15,middle,SOFT,1,97.34,-1.231,1,-0.794,15,-0.706,False,0.72
+2026-21-vegas,PIA,McLaren,16,middle,SOFT,1,98.036,-0.377,7,-0.89,16,0.183,False,0.72
+2026-21-vegas,PIA,McLaren,17,middle,SOFT,1,97.541,-0.866,1,-0.825,17,-0.271,False,0.72
+2026-21-vegas,PIA,McLaren,18,middle,SOFT,1,98.214,0.0,10,-0.414,18,0.63,False,0.72
+2026-21-vegas,PIA,McLaren,19,middle,SOFT,1,126.089,3.478,15,0.871,19,4.143,False,0.72
+2026-21-vegas,PIA,McLaren,20,middle,MEDIUM,2,159.961,6.397,18,3.291,1,7.097,False,0.72
+2026-21-vegas,PIA,McLaren,21,middle,MEDIUM,2,159.589,0.197,10,3.357,2,0.932,False,0.72
+2026-21-vegas,PIA,McLaren,22,middle,MEDIUM,2,151.751,-0.623,2,1.99,3,0.147,False,0.72
+2026-21-vegas,PIA,McLaren,23,middle,MEDIUM,2,155.809,0.819,12,0.131,4,1.624,False,0.72
+2026-21-vegas,PIA,McLaren,24,middle,MEDIUM,2,149.494,0.251,12,0.149,5,1.091,False,0.72
+2026-21-vegas,PIA,McLaren,25,middle,MEDIUM,2,140.771,-2.222,7,-0.384,6,-1.347,False,0.72
+2026-21-vegas,PIA,McLaren,26,middle,MEDIUM,2,100.747,-0.189,9,-0.72,7,0.721,False,0.72
+2026-21-vegas,PIA,McLaren,27,middle,MEDIUM,2,97.733,-0.894,1,-1.102,8,0.051,False,0.72
+2026-21-vegas,PIA,McLaren,28,middle,MEDIUM,2,97.917,-0.058,9,-0.38,9,0.922,False,0.72
+2026-21-vegas,PIA,McLaren,29,middle,MEDIUM,2,97.416,-0.751,2,-0.568,10,0.264,False,0.72
+2026-21-vegas,PIA,McLaren,30,middle,MEDIUM,2,96.896,-1.105,2,-0.638,11,-0.055,False,0.72
+2026-21-vegas,PIA,McLaren,31,middle,MEDIUM,2,97.604,-0.388,4,-0.748,12,0.697,False,0.72
+2026-21-vegas,PIA,McLaren,32,middle,MEDIUM,2,97.33,-0.222,4,-0.571,13,0.898,False,0.72
+2026-21-vegas,PIA,McLaren,33,middle,MEDIUM,2,97.517,-0.319,5,-0.309,14,0.836,False,0.72
+2026-21-vegas,PIA,McLaren,34,middle,MEDIUM,2,97.037,-0.779,2,-0.44,15,0.411,False,0.72
+2026-21-vegas,PIA,McLaren,35,middle,MEDIUM,2,97.662,-0.012,9,-0.37,16,1.213,False,0.72
+2026-21-vegas,PIA,McLaren,36,middle,MEDIUM,2,97.374,-0.056,7,-0.282,17,1.204,False,0.72
+2026-21-vegas,PIA,McLaren,37,middle,MEDIUM,2,97.139,-0.422,3,-0.164,18,0.873,False,0.72
+2026-21-vegas,PIA,McLaren,38,closing,MEDIUM,2,98.867,0.89,13,0.137,19,2.22,False,0.72
+2026-21-vegas,PIA,McLaren,39,closing,MEDIUM,2,96.643,-0.819,2,-0.117,20,0.546,False,0.72
+2026-21-vegas,PIA,McLaren,40,closing,MEDIUM,2,96.413,-0.932,1,-0.287,21,0.468,False,0.72
+2026-21-vegas,PIA,McLaren,41,closing,MEDIUM,2,97.054,-0.162,8,-0.637,22,1.273,False,0.72
+2026-21-vegas,PIA,McLaren,42,closing,MEDIUM,2,97.313,0.17,12,-0.308,23,1.64,False,0.72
+2026-21-vegas,PIA,McLaren,43,closing,MEDIUM,2,97.007,0.207,11,0.072,24,1.712,False,0.72
+2026-21-vegas,PIA,McLaren,44,closing,MEDIUM,2,96.334,-0.694,3,-0.106,25,0.846,False,0.72
+2026-21-vegas,PIA,McLaren,45,closing,MEDIUM,2,96.51,-0.527,5,-0.338,26,1.048,False,0.72
+2026-21-vegas,PIA,McLaren,46,closing,MEDIUM,2,96.581,-0.422,4,-0.548,27,1.188,False,0.72
+2026-21-vegas,PIA,McLaren,47,closing,MEDIUM,2,96.531,-0.246,6,-0.398,28,1.399,False,0.72
+2026-21-vegas,PIA,McLaren,48,closing,MEDIUM,2,96.391,-0.947,2,-0.538,29,0.733,False,0.72
+2026-21-vegas,PIA,McLaren,49,closing,MEDIUM,2,96.829,-0.082,8,-0.425,30,1.633,False,0.72
+2026-21-vegas,PIA,McLaren,50,closing,MEDIUM,2,96.989,-0.402,7,-0.477,31,1.348,False,0.72
+2026-21-vegas,RUS,Mercedes,1,opening,SOFT,1,103.497,-4.608,2,-4.608,4,-4.573,False,0.72
+2026-21-vegas,RUS,Mercedes,2,opening,SOFT,1,99.862,-0.908,3,-2.758,5,-0.838,False,0.72
+2026-21-vegas,RUS,Mercedes,3,opening,SOFT,1,99.96,-0.336,9,-1.951,6,-0.231,False,0.72
+2026-21-vegas,RUS,Mercedes,4,opening,SOFT,1,99.391,0.123,12,-0.373,7,0.263,False,0.72
+2026-21-vegas,RUS,Mercedes,5,opening,SOFT,1,99.113,-0.265,7,-0.159,8,-0.09,False,0.72
+2026-21-vegas,RUS,Mercedes,6,opening,SOFT,1,98.936,-0.597,5,-0.246,9,-0.387,False,0.72
+2026-21-vegas,RUS,Mercedes,7,opening,SOFT,1,99.032,0.142,14,-0.24,10,0.387,False,0.72
+2026-21-vegas,RUS,Mercedes,8,opening,SOFT,1,98.732,-0.246,7,-0.234,11,0.034,False,0.72
+2026-21-vegas,RUS,Mercedes,9,opening,SOFT,1,98.839,-0.078,9,-0.061,12,0.237,False,0.72
+2026-21-vegas,RUS,Mercedes,10,opening,SOFT,1,98.746,-0.466,7,-0.264,13,-0.116,False,0.72
+2026-21-vegas,RUS,Mercedes,11,middle,SOFT,1,98.386,-0.62,3,-0.388,14,-0.235,False,0.72
+2026-21-vegas,RUS,Mercedes,12,middle,SOFT,1,98.271,-0.537,5,-0.541,15,-0.117,False,0.72
+2026-21-vegas,RUS,Mercedes,13,middle,SOFT,1,98.16,-0.806,5,-0.654,16,-0.351,False,0.72
+2026-21-vegas,RUS,Mercedes,14,middle,SOFT,1,98.149,-0.247,6,-0.53,17,0.243,False,0.72
+2026-21-vegas,RUS,Mercedes,15,middle,SOFT,1,98.781,0.21,14,-0.281,18,0.735,False,0.72
+2026-21-vegas,RUS,Mercedes,16,middle,SOFT,1,97.711,-0.702,3,-0.246,19,-0.142,False,0.72
+2026-21-vegas,RUS,Mercedes,17,middle,SOFT,1,98.044,-0.363,7,-0.285,20,0.232,False,0.72
+2026-21-vegas,RUS,Mercedes,18,middle,SOFT,1,97.808,-0.406,3,-0.49,21,0.224,False,0.72
+2026-21-vegas,RUS,Mercedes,19,middle,SOFT,1,121.767,-0.844,6,-0.538,22,-0.179,False,0.72
+2026-21-vegas,RUS,Mercedes,20,middle,MEDIUM,2,153.557,-0.008,9,-0.419,1,0.692,False,0.72
+2026-21-vegas,RUS,Mercedes,21,middle,MEDIUM,2,162.312,2.921,15,0.69,2,3.656,False,0.72
+2026-21-vegas,RUS,Mercedes,22,middle,MEDIUM,2,153.247,0.873,15,1.262,3,1.643,False,0.72
+2026-21-vegas,RUS,Mercedes,23,middle,MEDIUM,2,154.299,-0.691,7,1.034,4,0.114,False,0.72
+2026-21-vegas,RUS,Mercedes,24,middle,MEDIUM,2,149.425,0.183,11,0.121,5,1.023,False,0.72
+2026-21-vegas,RUS,Mercedes,25,middle,MEDIUM,2,150.203,7.21,17,2.234,6,8.085,False,0.72
+2026-21-vegas,RUS,Mercedes,26,middle,MEDIUM,2,99.603,-1.333,3,2.02,7,-0.423,False,0.72
+2026-21-vegas,RUS,Mercedes,27,middle,MEDIUM,2,98.338,-0.29,5,1.862,8,0.655,False,0.72
+2026-21-vegas,RUS,Mercedes,28,middle,MEDIUM,2,97.736,-0.239,4,-0.621,9,0.741,False,0.72
+2026-21-vegas,RUS,Mercedes,29,middle,MEDIUM,2,98.803,0.636,12,0.036,10,1.651,False,0.72
+2026-21-vegas,RUS,Mercedes,30,middle,MEDIUM,2,97.776,-0.225,7,0.057,11,0.825,False,0.72
+2026-21-vegas,RUS,Mercedes,31,middle,MEDIUM,2,97.158,-0.834,2,-0.141,12,0.251,False,0.72
+2026-21-vegas,RUS,Mercedes,32,middle,MEDIUM,2,97.957,0.405,12,-0.218,13,1.525,False,0.72
+2026-21-vegas,RUS,Mercedes,33,middle,MEDIUM,2,97.47,-0.366,3,-0.265,14,0.789,False,0.72
+2026-21-vegas,RUS,Mercedes,34,middle,MEDIUM,2,98.479,0.663,12,0.234,15,1.853,False,0.72
+2026-21-vegas,RUS,Mercedes,35,middle,MEDIUM,2,97.11,-0.564,2,-0.089,16,0.661,False,0.72
+2026-21-vegas,RUS,Mercedes,36,middle,MEDIUM,2,97.22,-0.21,4,-0.037,17,1.05,False,0.72
+2026-21-vegas,RUS,Mercedes,37,middle,MEDIUM,2,97.08,-0.481,2,-0.419,18,0.814,False,0.72
+2026-21-vegas,RUS,Mercedes,38,closing,MEDIUM,2,97.943,-0.034,9,-0.242,19,1.296,False,0.72
+2026-21-vegas,RUS,Mercedes,39,closing,MEDIUM,2,97.295,-0.167,8,-0.228,20,1.198,False,0.72
+2026-21-vegas,RUS,Mercedes,40,closing,MEDIUM,2,96.977,-0.368,4,-0.19,21,1.032,False,0.72
+2026-21-vegas,RUS,Mercedes,41,closing,MEDIUM,2,97.257,0.041,10,-0.164,22,1.476,False,0.72
+2026-21-vegas,RUS,Mercedes,42,closing,MEDIUM,2,96.982,-0.161,7,-0.162,23,1.309,False,0.72
+2026-21-vegas,RUS,Mercedes,43,closing,MEDIUM,2,96.87,0.07,10,-0.017,24,1.575,False,0.72
+2026-21-vegas,RUS,Mercedes,44,closing,MEDIUM,2,96.529,-0.499,6,-0.197,25,1.041,False,0.72
+2026-21-vegas,RUS,Mercedes,45,closing,MEDIUM,2,96.385,-0.652,2,-0.36,26,0.923,False,0.72
+2026-21-vegas,RUS,Mercedes,46,closing,MEDIUM,2,97.015,0.012,10,-0.38,27,1.622,False,0.72
+2026-21-vegas,RUS,Mercedes,47,closing,MEDIUM,2,96.331,-0.446,5,-0.362,28,1.199,False,0.72
+2026-21-vegas,RUS,Mercedes,48,closing,MEDIUM,2,107.932,10.594,18,3.387,29,12.274,False,0.72
+2026-21-vegas,RUS,Mercedes,49,closing,MEDIUM,2,96.577,-0.334,5,3.271,30,1.381,False,0.72
+2026-21-vegas,RUS,Mercedes,50,closing,MEDIUM,2,98.171,0.78,13,3.68,31,2.53,False,0.72
+2026-21-vegas,SAI,Williams,1,opening,SOFT,1,108.772,0.667,11,0.667,1,0.702,False,0.72
+2026-21-vegas,SAI,Williams,2,opening,SOFT,1,100.365,-0.405,8,0.131,2,-0.335,False,0.72
+2026-21-vegas,SAI,Williams,3,opening,SOFT,1,101.131,0.835,18,0.366,3,0.94,False,0.72
+2026-21-vegas,SAI,Williams,4,opening,SOFT,1,99.453,0.185,13,0.205,4,0.325,False,0.72
+2026-21-vegas,SAI,Williams,5,opening,SOFT,1,99.08,-0.298,6,0.241,5,-0.123,False,0.72
+2026-21-vegas,SAI,Williams,6,opening,SOFT,1,98.997,-0.536,7,-0.216,6,-0.326,False,0.72
+2026-21-vegas,SAI,Williams,7,opening,SOFT,1,98.896,0.007,11,-0.276,7,0.252,False,0.72
+2026-21-vegas,SAI,Williams,8,opening,SOFT,1,98.588,-0.391,4,-0.307,8,-0.111,False,0.72
+2026-21-vegas,SAI,Williams,9,opening,SOFT,1,98.544,-0.373,4,-0.252,9,-0.058,False,0.72
+2026-21-vegas,SAI,Williams,10,opening,SOFT,1,98.753,-0.459,8,-0.408,10,-0.109,False,0.72
+2026-21-vegas,SAI,Williams,11,middle,SOFT,1,98.709,-0.297,6,-0.376,11,0.088,False,0.72
+2026-21-vegas,SAI,Williams,12,middle,SOFT,1,98.563,-0.245,7,-0.334,12,0.175,False,0.72
+2026-21-vegas,SAI,Williams,13,middle,SOFT,1,99.38,0.413,16,-0.043,13,0.868,False,0.72
+2026-21-vegas,SAI,Williams,14,middle,SOFT,1,98.768,0.372,13,0.18,14,0.862,False,0.72
+2026-21-vegas,SAI,Williams,15,middle,SOFT,1,98.601,0.03,11,0.272,15,0.555,False,0.72
+2026-21-vegas,SAI,Williams,16,middle,SOFT,1,98.267,-0.146,9,0.085,16,0.414,False,0.72
+2026-21-vegas,SAI,Williams,17,middle,SOFT,1,98.672,0.265,13,0.05,17,0.86,False,0.72
+2026-21-vegas,SAI,Williams,18,middle,SOFT,1,99.259,1.045,15,0.388,18,1.675,False,0.72
+2026-21-vegas,SAI,Williams,19,middle,SOFT,1,122.108,-0.503,8,0.269,19,0.162,False,0.72
+2026-21-vegas,SAI,Williams,20,middle,MEDIUM,2,155.316,1.751,13,0.764,1,2.451,False,0.72
+2026-21-vegas,SAI,Williams,21,middle,MEDIUM,2,159.757,0.365,12,0.538,2,1.1,False,0.72
+2026-21-vegas,SAI,Williams,22,middle,MEDIUM,2,152.556,0.182,12,0.766,3,0.952,False,0.72
+2026-21-vegas,SAI,Williams,23,middle,MEDIUM,2,155.489,0.499,10,0.349,4,1.304,False,0.72
+2026-21-vegas,SAI,Williams,24,middle,MEDIUM,2,148.798,-0.445,8,0.079,5,0.395,False,0.72
+2026-21-vegas,SAI,Williams,25,middle,MEDIUM,2,142.683,-0.31,9,-0.085,6,0.565,False,0.72
+2026-21-vegas,SAI,Williams,26,middle,MEDIUM,2,102.502,1.566,17,0.27,7,2.476,False,0.72
+2026-21-vegas,SAI,Williams,27,middle,MEDIUM,2,98.599,-0.028,9,0.409,8,0.917,False,0.72
+2026-21-vegas,SAI,Williams,28,middle,MEDIUM,2,97.894,-0.081,7,0.486,9,0.899,False,0.72
+2026-21-vegas,SAI,Williams,29,middle,MEDIUM,2,98.067,-0.1,8,-0.07,10,0.915,False,0.72
+2026-21-vegas,SAI,Williams,30,middle,MEDIUM,2,97.519,-0.482,5,-0.221,11,0.568,False,0.72
+2026-21-vegas,SAI,Williams,31,middle,MEDIUM,2,97.608,-0.383,5,-0.322,12,0.702,False,0.72
+2026-21-vegas,SAI,Williams,32,middle,MEDIUM,2,97.632,0.081,10,-0.262,13,1.201,False,0.72
+2026-21-vegas,SAI,Williams,33,middle,MEDIUM,2,97.734,-0.102,7,-0.135,14,1.053,False,0.72
+2026-21-vegas,SAI,Williams,34,middle,MEDIUM,2,97.651,-0.165,6,-0.062,15,1.025,False,0.72
+2026-21-vegas,SAI,Williams,35,middle,MEDIUM,2,97.529,-0.145,8,-0.137,16,1.08,False,0.72
+2026-21-vegas,SAI,Williams,36,middle,MEDIUM,2,97.261,-0.169,5,-0.16,17,1.091,False,0.72
+2026-21-vegas,SAI,Williams,37,middle,MEDIUM,2,97.424,-0.137,8,-0.151,18,1.158,False,0.72
+2026-21-vegas,SAI,Williams,38,closing,MEDIUM,2,98.406,0.429,11,0.041,19,1.759,False,0.72
+2026-21-vegas,SAI,Williams,39,closing,MEDIUM,2,97.72,0.258,12,0.183,20,1.623,False,0.72
+2026-21-vegas,SAI,Williams,40,closing,MEDIUM,2,97.29,-0.055,9,0.211,21,1.345,False,0.72
+2026-21-vegas,SAI,Williams,41,closing,MEDIUM,2,97.174,-0.041,9,0.054,22,1.394,False,0.72
+2026-21-vegas,SAI,Williams,42,closing,MEDIUM,2,97.41,0.267,14,0.057,23,1.737,False,0.72
+2026-21-vegas,SAI,Williams,43,closing,MEDIUM,2,97.059,0.258,12,0.161,24,1.763,False,0.72
+2026-21-vegas,SAI,Williams,44,closing,MEDIUM,2,97.369,0.341,13,0.289,25,1.881,False,0.72
+2026-21-vegas,SAI,Williams,45,closing,MEDIUM,2,97.914,0.877,15,0.492,26,2.452,False,0.72
+2026-21-vegas,SAI,Williams,46,closing,MEDIUM,2,96.991,-0.012,9,0.402,27,1.598,False,0.72
+2026-21-vegas,SAI,Williams,47,closing,MEDIUM,2,96.856,0.079,11,0.315,28,1.724,False,0.72
+2026-21-vegas,SAI,Williams,48,closing,MEDIUM,2,97.938,0.6,14,0.222,29,2.28,False,0.72
+2026-21-vegas,SAI,Williams,49,closing,MEDIUM,2,96.716,-0.195,7,0.161,30,1.52,False,0.72
+2026-21-vegas,SAI,Williams,50,closing,MEDIUM,2,97.208,-0.183,8,0.074,31,1.567,False,0.72
+2026-21-vegas,STR,Aston Martin,1,opening,SOFT,1,113.653,5.548,18,5.548,1,5.583,False,0.72
+2026-21-vegas,STR,Aston Martin,2,opening,SOFT,1,102.08,1.31,18,3.429,2,1.38,False,0.72
+2026-21-vegas,STR,Aston Martin,3,opening,SOFT,1,101.823,1.527,20,2.795,3,1.632,False,0.72
+2026-21-vegas,STR,Aston Martin,4,opening,SOFT,1,100.646,1.378,19,1.405,4,1.518,False,0.72
+2026-21-vegas,STR,Aston Martin,5,opening,SOFT,1,101.782,2.404,19,1.77,5,2.579,False,0.72
+2026-21-vegas,STR,Aston Martin,6,opening,SOFT,1,101.707,2.174,20,1.985,6,2.384,False,0.72
+2026-21-vegas,STR,Aston Martin,7,opening,SOFT,1,100.923,2.034,19,2.204,7,2.279,False,0.72
+2026-21-vegas,STR,Aston Martin,8,opening,SOFT,1,101.516,2.538,19,2.248,8,2.818,False,0.72
+2026-21-vegas,STR,Aston Martin,9,opening,SOFT,1,100.567,1.65,19,2.074,9,1.965,False,0.72
+2026-21-vegas,STR,Aston Martin,10,opening,SOFT,1,101.14,1.928,20,2.038,10,2.278,False,0.72
+2026-21-vegas,STR,Aston Martin,11,middle,SOFT,1,100.799,1.793,20,1.79,11,2.178,False,0.72
+2026-21-vegas,STR,Aston Martin,12,middle,SOFT,1,100.345,1.537,19,1.753,12,1.957,False,0.72
+2026-21-vegas,STR,Aston Martin,13,middle,SOFT,1,100.592,1.626,20,1.652,13,2.081,False,0.72
+2026-21-vegas,STR,Aston Martin,14,middle,SOFT,1,100.767,2.371,20,1.845,14,2.861,False,0.72
+2026-21-vegas,STR,Aston Martin,15,middle,SOFT,1,100.563,1.992,20,1.996,15,2.517,False,0.72
+2026-21-vegas,STR,Aston Martin,16,middle,SOFT,1,100.487,2.074,20,2.146,16,2.634,False,0.72
+2026-21-vegas,STR,Aston Martin,17,middle,SOFT,1,100.331,1.924,18,1.997,17,2.519,False,0.72
+2026-21-vegas,STR,Aston Martin,18,middle,SOFT,1,102.254,4.04,17,2.679,18,4.67,False,0.72
+2026-21-vegas,STR,Aston Martin,19,middle,SOFT,1,130.758,8.147,18,4.704,19,8.812,False,0.72
+2026-21-vegas,STR,Aston Martin,20,middle,SOFT,1,138.489,-15.076,2,-0.963,20,-14.376,False,0.72
+2026-21-vegas,STR,Aston Martin,21,middle,MEDIUM,2,137.829,-21.562,2,-9.497,1,-20.828,False,0.72
+2026-21-vegas,STR,Aston Martin,22,middle,MEDIUM,2,152.2,-0.174,8,-12.271,2,0.596,False,0.72
+2026-21-vegas,STR,Aston Martin,23,middle,MEDIUM,2,159.633,4.643,17,-5.698,3,5.448,False,0.72
+2026-21-vegas,STR,Aston Martin,24,middle,MEDIUM,2,144.693,-4.549,3,-0.027,4,-3.709,False,0.72
+2026-21-vegas,STR,Aston Martin,25,middle,MEDIUM,2,137.095,-5.898,4,-1.935,5,-5.023,False,0.72
+2026-21-vegas,STR,Aston Martin,26,middle,MEDIUM,2,101.794,0.858,13,-3.197,6,1.768,False,0.72
+2026-21-vegas,STR,Aston Martin,27,middle,MEDIUM,2,99.995,1.368,16,-1.224,7,2.313,False,0.72
+2026-21-vegas,STR,Aston Martin,28,middle,MEDIUM,2,99.367,1.392,17,1.206,8,2.372,False,0.72
+2026-21-vegas,STR,Aston Martin,29,middle,MEDIUM,2,98.916,0.749,14,1.17,9,1.764,False,0.72
+2026-21-vegas,STR,Aston Martin,30,middle,MEDIUM,2,99.92,1.919,18,1.353,10,2.969,False,0.72
+2026-21-vegas,STR,Aston Martin,31,middle,MEDIUM,2,99.387,1.395,16,1.354,11,2.48,False,0.72
+2026-21-vegas,STR,Aston Martin,32,middle,MEDIUM,2,99.514,1.962,15,1.759,12,3.082,False,0.72
+2026-21-vegas,STR,Aston Martin,33,middle,MEDIUM,2,99.327,1.491,17,1.616,13,2.646,False,0.72
+2026-21-vegas,STR,Aston Martin,34,middle,MEDIUM,2,99.229,1.413,16,1.622,14,2.603,False,0.72
+2026-21-vegas,STR,Aston Martin,35,middle,MEDIUM,2,99.797,2.123,16,1.676,15,3.348,False,0.72
+2026-21-vegas,STR,Aston Martin,36,middle,MEDIUM,2,100.402,2.972,18,2.169,16,4.232,False,0.72
+2026-21-vegas,STR,Aston Martin,37,middle,MEDIUM,2,100.575,3.014,18,2.703,17,4.309,False,0.72
+2026-21-vegas,STR,Aston Martin,38,closing,MEDIUM,2,100.359,2.382,16,2.789,18,3.712,False,0.72
+2026-21-vegas,STR,Aston Martin,39,closing,MEDIUM,2,99.756,2.294,16,2.563,19,3.659,False,0.72
+2026-21-vegas,STR,Aston Martin,40,closing,MEDIUM,2,100.448,3.103,17,2.593,20,4.503,False,0.72
+2026-21-vegas,STR,Aston Martin,41,closing,MEDIUM,2,100.185,2.969,17,2.789,21,4.404,False,0.72
+2026-21-vegas,STR,Aston Martin,42,closing,MEDIUM,2,99.31,2.167,17,2.747,22,3.637,False,0.72
+2026-21-vegas,STR,Aston Martin,43,closing,MEDIUM,2,98.805,2.005,16,2.38,23,3.51,False,0.72
+2026-21-vegas,STR,Aston Martin,44,closing,MEDIUM,2,99.387,2.359,17,2.177,24,3.899,False,0.72
+2026-21-vegas,STR,Aston Martin,45,closing,MEDIUM,2,100.045,3.008,17,2.457,25,4.583,False,0.72
+2026-21-vegas,STR,Aston Martin,46,closing,MEDIUM,2,98.899,1.896,16,2.421,26,3.506,False,0.72
+2026-21-vegas,STR,Aston Martin,47,closing,MEDIUM,2,100.007,3.23,18,2.711,27,4.875,False,0.72
+2026-21-vegas,STR,Aston Martin,48,closing,MEDIUM,2,101.218,3.88,16,3.002,28,5.56,False,0.72
+2026-21-vegas,STR,Aston Martin,49,closing,MEDIUM,2,99.556,2.645,16,3.252,29,4.36,False,0.72
+2026-21-vegas,STR,Aston Martin,50,closing,MEDIUM,2,99.483,2.092,16,2.872,30,3.842,False,0.72
+2026-21-vegas,VER,Red Bull Racing,1,opening,SOFT,1,103.26,-4.845,1,-4.845,4,-4.81,False,0.72
+2026-21-vegas,VER,Red Bull Racing,2,opening,SOFT,1,99.965,-0.805,4,-2.825,5,-0.735,False,0.72
+2026-21-vegas,VER,Red Bull Racing,3,opening,SOFT,1,99.339,-0.957,5,-2.202,6,-0.852,False,0.72
+2026-21-vegas,VER,Red Bull Racing,4,opening,SOFT,1,99.236,-0.032,10,-0.598,7,0.108,False,0.72
+2026-21-vegas,VER,Red Bull Racing,5,opening,SOFT,1,99.266,-0.112,10,-0.367,8,0.063,False,0.72
+2026-21-vegas,VER,Red Bull Racing,6,opening,SOFT,1,99.303,-0.23,9,-0.125,9,-0.02,False,0.72
+2026-21-vegas,VER,Red Bull Racing,7,opening,SOFT,1,98.712,-0.177,9,-0.173,10,0.068,False,0.72
+2026-21-vegas,VER,Red Bull Racing,8,opening,SOFT,1,99.089,0.111,11,-0.099,11,0.391,False,0.72
+2026-21-vegas,VER,Red Bull Racing,9,opening,SOFT,1,99.05,0.133,12,0.022,12,0.448,False,0.72
+2026-21-vegas,VER,Red Bull Racing,10,opening,SOFT,1,98.725,-0.487,6,-0.081,13,-0.137,False,0.72
+2026-21-vegas,VER,Red Bull Racing,11,middle,SOFT,1,98.227,-0.779,2,-0.378,14,-0.394,False,0.72
+2026-21-vegas,VER,Red Bull Racing,12,middle,SOFT,1,98.202,-0.606,4,-0.624,15,-0.186,False,0.72
+2026-21-vegas,VER,Red Bull Racing,13,middle,SOFT,1,98.334,-0.632,7,-0.672,16,-0.177,False,0.72
+2026-21-vegas,VER,Red Bull Racing,14,middle,SOFT,1,98.269,-0.127,9,-0.455,17,0.363,False,0.72
+2026-21-vegas,VER,Red Bull Racing,15,middle,SOFT,1,98.195,-0.376,7,-0.378,18,0.149,False,0.72
+2026-21-vegas,VER,Red Bull Racing,16,middle,SOFT,1,98.102,-0.311,8,-0.271,19,0.249,False,0.72
+2026-21-vegas,VER,Red Bull Racing,17,middle,SOFT,1,98.243,-0.164,8,-0.284,20,0.431,False,0.72
+2026-21-vegas,VER,Red Bull Racing,18,middle,SOFT,1,97.933,-0.281,5,-0.252,21,0.349,False,0.72
+2026-21-vegas,VER,Red Bull Racing,19,middle,SOFT,1,116.26,-6.351,1,-2.265,22,-5.686,False,0.72
+2026-21-vegas,VER,Red Bull Racing,20,middle,MEDIUM,2,157.806,4.242,17,-0.797,1,4.942,False,0.72
+2026-21-vegas,VER,Red Bull Racing,21,middle,MEDIUM,2,162.613,3.221,17,0.371,2,3.956,False,0.72
+2026-21-vegas,VER,Red Bull Racing,22,middle,MEDIUM,2,153.477,1.103,17,2.855,3,1.873,False,0.72
+2026-21-vegas,VER,Red Bull Racing,23,middle,MEDIUM,2,153.959,-1.031,3,1.098,4,-0.226,False,0.72
+2026-21-vegas,VER,Red Bull Racing,24,middle,MEDIUM,2,149.167,-0.076,9,-0.001,5,0.764,False,0.72
+2026-21-vegas,VER,Red Bull Racing,25,middle,MEDIUM,2,150.934,7.941,18,2.278,6,8.816,False,0.72
+2026-21-vegas,VER,Red Bull Racing,26,middle,MEDIUM,2,99.284,-1.652,1,2.071,7,-0.742,False,0.72
+2026-21-vegas,VER,Red Bull Racing,27,middle,MEDIUM,2,99.111,0.484,12,2.258,8,1.429,False,0.72
+2026-21-vegas,VER,Red Bull Racing,28,middle,MEDIUM,2,98.033,0.058,10,-0.37,9,1.038,False,0.72
+2026-21-vegas,VER,Red Bull Racing,29,middle,MEDIUM,2,98.192,0.025,10,0.189,10,1.04,False,0.72
+2026-21-vegas,VER,Red Bull Racing,30,middle,MEDIUM,2,97.975,-0.026,9,0.019,11,1.024,False,0.72
+2026-21-vegas,VER,Red Bull Racing,31,middle,MEDIUM,2,97.619,-0.373,6,-0.125,12,0.712,False,0.72
+2026-21-vegas,VER,Red Bull Racing,32,middle,MEDIUM,2,97.471,-0.081,9,-0.16,13,1.039,False,0.72
+2026-21-vegas,VER,Red Bull Racing,33,middle,MEDIUM,2,97.74,-0.096,8,-0.183,14,1.059,False,0.72
+2026-21-vegas,VER,Red Bull Racing,34,middle,MEDIUM,2,97.784,-0.032,9,-0.07,15,1.158,False,0.72
+2026-21-vegas,VER,Red Bull Racing,35,middle,MEDIUM,2,97.407,-0.267,5,-0.132,16,0.958,False,0.72
+2026-21-vegas,VER,Red Bull Racing,36,middle,MEDIUM,2,97.677,0.247,11,-0.017,17,1.507,False,0.72
+2026-21-vegas,VER,Red Bull Racing,37,middle,MEDIUM,2,97.222,-0.34,6,-0.12,18,0.955,False,0.72
+2026-21-vegas,VER,Red Bull Racing,38,closing,MEDIUM,2,97.291,-0.686,4,-0.26,19,0.644,False,0.72
+2026-21-vegas,VER,Red Bull Racing,39,closing,MEDIUM,2,97.148,-0.314,7,-0.447,20,1.051,False,0.72
+2026-21-vegas,VER,Red Bull Racing,40,closing,MEDIUM,2,97.007,-0.338,5,-0.446,21,1.062,False,0.72
+2026-21-vegas,VER,Red Bull Racing,41,closing,MEDIUM,2,96.992,-0.224,7,-0.292,22,1.211,False,0.72
+2026-21-vegas,VER,Red Bull Racing,42,closing,MEDIUM,2,96.815,-0.328,4,-0.296,23,1.142,False,0.72
+2026-21-vegas,VER,Red Bull Racing,43,closing,MEDIUM,2,96.636,-0.165,6,-0.239,24,1.34,False,0.72
+2026-21-vegas,VER,Red Bull Racing,44,closing,MEDIUM,2,96.968,-0.059,9,-0.184,25,1.481,False,0.72
+2026-21-vegas,VER,Red Bull Racing,45,closing,MEDIUM,2,96.609,-0.428,7,-0.218,26,1.147,False,0.72
+2026-21-vegas,VER,Red Bull Racing,46,closing,MEDIUM,2,96.732,-0.271,6,-0.253,27,1.339,False,0.72
+2026-21-vegas,VER,Red Bull Racing,47,closing,MEDIUM,2,96.563,-0.214,7,-0.304,28,1.431,False,0.72
+2026-21-vegas,VER,Red Bull Racing,48,closing,MEDIUM,2,96.773,-0.565,5,-0.35,29,1.115,False,0.72
+2026-21-vegas,VER,Red Bull Racing,49,closing,MEDIUM,2,96.904,-0.007,9,-0.262,30,1.708,False,0.72
+2026-21-vegas,VER,Red Bull Racing,50,closing,MEDIUM,2,96.45,-0.941,5,-0.504,31,0.809,False,0.72
+2026-22-losail,ALB,Williams,1,opening,MEDIUM,1,99.035,2.459,16,2.459,1,2.494,False,0.72
+2026-22-losail,ALB,Williams,2,opening,MEDIUM,1,92.345,1.456,20,1.958,2,1.526,False,0.72
+2026-22-losail,ALB,Williams,3,opening,MEDIUM,1,92.679,2.316,21,2.077,3,2.421,False,0.72
+2026-22-losail,ALB,Williams,4,opening,MEDIUM,1,91.177,1.027,17,1.6,4,1.167,False,0.72
+2026-22-losail,ALB,Williams,5,opening,MEDIUM,1,90.98,0.63,14,1.324,5,0.805,False,0.72
+2026-22-losail,ALB,Williams,6,opening,MEDIUM,1,91.162,0.601,16,0.753,6,0.811,False,0.72
+2026-22-losail,ALB,Williams,7,opening,MEDIUM,1,91.588,1.243,18,0.825,7,1.488,False,0.72
+2026-22-losail,ALB,Williams,8,opening,MEDIUM,1,91.561,1.004,18,0.949,8,1.284,False,0.72
+2026-22-losail,ALB,Williams,9,opening,MEDIUM,1,93.083,2.322,18,1.523,9,2.637,False,0.72
+2026-22-losail,ALB,Williams,10,opening,MEDIUM,1,91.717,1.213,16,1.513,10,1.563,False,0.72
+2026-22-losail,ALB,Williams,11,opening,MEDIUM,1,102.687,1.246,15,1.594,11,1.631,False,0.72
+2026-22-losail,ALB,Williams,12,middle,MEDIUM,1,91.157,0.272,12,0.91,12,0.692,False,0.72
+2026-22-losail,ALB,Williams,13,middle,MEDIUM,1,91.005,1.102,18,0.873,13,1.557,False,0.72
+2026-22-losail,ALB,Williams,14,middle,MEDIUM,1,90.9,1.075,15,0.816,14,1.565,False,0.72
+2026-22-losail,ALB,Williams,15,middle,MEDIUM,1,91.722,1.96,17,1.379,15,2.485,False,0.72
+2026-22-losail,ALB,Williams,16,middle,MEDIUM,1,95.251,4.367,19,2.467,16,4.927,False,0.72
+2026-22-losail,ALB,Williams,17,middle,HARD,2,112.262,22.512,20,9.613,1,23.107,False,0.72
+2026-22-losail,ALB,Williams,18,middle,HARD,2,89.87,0.529,15,9.136,2,1.159,False,0.72
+2026-22-losail,ALB,Williams,19,middle,HARD,2,89.857,0.358,16,7.8,3,1.023,False,0.72
+2026-22-losail,ALB,Williams,20,middle,HARD,2,91.214,1.734,17,0.874,4,2.434,False,0.72
+2026-22-losail,ALB,Williams,21,middle,HARD,2,89.546,0.03,11,0.708,5,0.765,False,0.72
+2026-22-losail,ALB,Williams,22,middle,HARD,2,89.802,0.229,8,0.664,6,0.999,False,0.72
+2026-22-losail,ALB,Williams,23,middle,HARD,2,89.978,0.545,14,0.268,7,1.35,False,0.72
+2026-22-losail,ALB,Williams,24,middle,HARD,2,90.107,0.715,16,0.496,8,1.555,False,0.72
+2026-22-losail,ALB,Williams,25,middle,HARD,2,90.284,0.764,18,0.675,9,1.639,False,0.72
+2026-22-losail,ALB,Williams,26,middle,HARD,2,91.129,1.835,18,1.105,10,2.745,False,0.72
+2026-22-losail,ALB,Williams,27,middle,HARD,2,92.128,2.7,17,1.766,11,3.645,False,0.72
+2026-22-losail,ALB,Williams,28,middle,HARD,2,90.756,1.418,17,1.984,12,2.398,False,0.72
+2026-22-losail,ALB,Williams,29,middle,HARD,2,90.723,1.481,16,1.866,13,2.496,False,0.72
+2026-22-losail,ALB,Williams,30,middle,HARD,2,90.651,1.249,14,1.383,14,2.299,False,0.72
+2026-22-losail,ALB,Williams,31,middle,HARD,2,92.353,0.961,11,1.23,15,2.046,False,0.72
+2026-22-losail,ALB,Williams,32,middle,HARD,2,91.185,1.696,13,1.302,16,2.816,False,0.72
+2026-22-losail,ALB,Williams,33,middle,HARD,2,97.851,8.934,19,3.864,17,10.089,False,0.72
+2026-22-losail,ALB,Williams,34,middle,HARD,3,123.944,35.024,19,15.218,1,36.214,False,0.72
+2026-22-losail,ALB,Williams,35,middle,HARD,3,92.34,3.93,16,15.963,2,5.155,False,0.72
+2026-22-losail,ALB,Williams,36,middle,HARD,3,88.746,0.454,12,13.136,3,1.714,False,0.72
+2026-22-losail,ALB,Williams,37,middle,HARD,3,88.841,0.273,13,1.552,4,1.568,False,0.72
+2026-22-losail,ALB,Williams,38,middle,HARD,3,89.352,0.853,12,0.527,5,2.183,False,0.72
+2026-22-losail,ALB,Williams,39,middle,HARD,3,88.813,0.459,14,0.529,6,1.824,False,0.72
+2026-22-losail,ALB,Williams,40,middle,HARD,3,88.498,0.529,12,0.614,7,1.929,False,0.72
+2026-22-losail,ALB,Williams,41,middle,HARD,3,89.208,1.257,15,0.748,8,2.692,False,0.72
+2026-22-losail,ALB,Williams,42,middle,HARD,3,89.03,0.695,14,0.827,9,2.165,False,0.72
+2026-22-losail,ALB,Williams,43,middle,HARD,3,88.931,1.211,14,1.054,10,2.716,False,0.72
+2026-22-losail,ALB,Williams,44,closing,HARD,3,88.949,1.215,15,1.04,11,2.755,False,0.72
+2026-22-losail,ALB,Williams,45,closing,HARD,3,89.006,1.093,15,1.173,12,2.668,True,0.72
+2026-22-losail,ALB,Williams,46,closing,HARD,3,89.122,0.974,14,1.094,13,2.584,False,0.72
+2026-22-losail,ALB,Williams,47,closing,HARD,3,89.175,0.923,15,0.997,14,2.568,False,0.72
+2026-22-losail,ALB,Williams,48,closing,HARD,3,89.16,1.587,16,1.161,15,3.267,False,0.72
+2026-22-losail,ALB,Williams,49,closing,HARD,3,89.103,1.113,16,1.207,16,2.828,False,0.72
+2026-22-losail,ALB,Williams,50,closing,HARD,3,91.134,3.08,17,1.926,17,4.83,False,0.72
+2026-22-losail,ALB,Williams,51,closing,HARD,3,88.961,0.971,16,1.721,18,2.756,False,0.72
+2026-22-losail,ALB,Williams,52,closing,HARD,3,88.69,0.89,15,1.647,19,2.71,False,0.72
+2026-22-losail,ALB,Williams,53,closing,HARD,3,88.837,0.837,15,0.899,20,2.692,False,0.72
+2026-22-losail,ALB,Williams,54,closing,HARD,3,88.817,0.896,15,0.874,21,2.786,False,0.72
+2026-22-losail,ALB,Williams,55,closing,HARD,3,89.13,1.29,15,1.008,22,3.215,False,0.72
+2026-22-losail,ALO,Aston Martin,1,opening,MEDIUM,1,99.56,2.984,17,2.984,1,3.019,False,0.72
+2026-22-losail,ALO,Aston Martin,2,opening,MEDIUM,1,92.134,1.245,15,2.115,2,1.315,False,0.72
+2026-22-losail,ALO,Aston Martin,3,opening,MEDIUM,1,91.051,0.688,16,1.639,3,0.793,False,0.72
+2026-22-losail,ALO,Aston Martin,4,opening,MEDIUM,1,90.878,0.728,15,0.887,4,0.868,False,0.72
+2026-22-losail,ALO,Aston Martin,5,opening,MEDIUM,1,91.34,0.99,18,0.802,5,1.165,False,0.72
+2026-22-losail,ALO,Aston Martin,6,opening,MEDIUM,1,91.355,0.794,18,0.837,6,1.004,False,0.72
+2026-22-losail,ALO,Aston Martin,7,opening,MEDIUM,1,91.577,1.232,17,1.005,7,1.477,False,0.72
+2026-22-losail,ALO,Aston Martin,8,opening,MEDIUM,1,91.298,0.741,15,0.922,8,1.021,False,0.72
+2026-22-losail,ALO,Aston Martin,9,opening,MEDIUM,1,91.471,0.71,16,0.894,9,1.025,False,0.72
+2026-22-losail,ALO,Aston Martin,10,opening,MEDIUM,1,91.327,0.823,15,0.758,10,1.173,False,0.72
+2026-22-losail,ALO,Aston Martin,11,opening,MEDIUM,1,102.205,0.764,14,0.766,11,1.149,False,0.72
+2026-22-losail,ALO,Aston Martin,12,middle,MEDIUM,1,90.681,-0.204,8,0.461,12,0.216,False,0.72
+2026-22-losail,ALO,Aston Martin,13,middle,MEDIUM,1,90.673,0.77,15,0.443,13,1.225,False,0.72
+2026-22-losail,ALO,Aston Martin,14,middle,MEDIUM,1,90.72,0.895,14,0.487,14,1.385,False,0.72
+2026-22-losail,ALO,Aston Martin,15,middle,MEDIUM,1,90.821,1.059,14,0.908,15,1.584,False,0.72
+2026-22-losail,ALO,Aston Martin,16,middle,MEDIUM,1,91.044,0.159,14,0.704,16,0.719,False,0.72
+2026-22-losail,ALO,Aston Martin,17,middle,MEDIUM,1,91.66,1.91,15,1.043,17,2.505,False,0.72
+2026-22-losail,ALO,Aston Martin,18,middle,MEDIUM,1,95.74,6.398,20,2.823,18,7.028,False,0.72
+2026-22-losail,ALO,Aston Martin,19,middle,MEDIUM,2,112.467,22.968,20,10.426,1,23.633,False,0.72
+2026-22-losail,ALO,Aston Martin,20,middle,MEDIUM,2,89.309,-0.171,9,9.732,2,0.529,False,0.72
+2026-22-losail,ALO,Aston Martin,21,middle,MEDIUM,2,89.718,0.202,15,7.667,3,0.937,False,0.72
+2026-22-losail,ALO,Aston Martin,22,middle,MEDIUM,2,89.65,0.077,7,0.036,4,0.847,False,0.72
+2026-22-losail,ALO,Aston Martin,23,middle,MEDIUM,2,89.718,0.285,13,0.188,5,1.09,False,0.72
+2026-22-losail,ALO,Aston Martin,24,middle,MEDIUM,2,89.711,0.319,14,0.227,6,1.159,False,0.72
+2026-22-losail,ALO,Aston Martin,25,middle,MEDIUM,2,89.78,0.26,13,0.288,7,1.135,False,0.72
+2026-22-losail,ALO,Aston Martin,26,middle,MEDIUM,2,89.726,0.432,13,0.337,8,1.342,False,0.72
+2026-22-losail,ALO,Aston Martin,27,middle,MEDIUM,2,89.796,0.368,14,0.353,9,1.313,False,0.72
+2026-22-losail,ALO,Aston Martin,28,middle,MEDIUM,2,90.375,1.037,14,0.612,10,2.017,False,0.72
+2026-22-losail,ALO,Aston Martin,29,middle,MEDIUM,2,91.807,2.565,18,1.323,11,3.58,False,0.72
+2026-22-losail,ALO,Aston Martin,30,middle,MEDIUM,2,90.796,1.394,15,1.665,12,2.444,False,0.72
+2026-22-losail,ALO,Aston Martin,31,middle,MEDIUM,2,91.392,0.0,10,1.32,13,1.085,False,0.72
+2026-22-losail,ALO,Aston Martin,32,middle,MEDIUM,2,90.743,1.254,11,0.883,14,2.374,False,0.72
+2026-22-losail,ALO,Aston Martin,33,middle,MEDIUM,2,90.134,1.217,15,0.824,15,2.372,False,0.72
+2026-22-losail,ALO,Aston Martin,34,middle,MEDIUM,2,90.13,1.21,14,1.227,16,2.4,False,0.72
+2026-22-losail,ALO,Aston Martin,35,middle,,,,,,1.213,,,False,0.35
+2026-22-losail,ANT,Mercedes,1,opening,MEDIUM,1,89.676,-6.9,2,-6.9,1,-6.865,False,0.72
+2026-22-losail,ANT,Mercedes,2,opening,MEDIUM,1,87.899,-2.99,1,-4.945,2,-2.92,False,0.72
+2026-22-losail,ANT,Mercedes,3,opening,MEDIUM,1,87.662,-2.701,1,-4.197,3,-2.596,False,0.72
+2026-22-losail,ANT,Mercedes,4,opening,MEDIUM,1,89.359,-0.791,8,-2.161,4,-0.651,False,0.72
+2026-22-losail,ANT,Mercedes,5,opening,MEDIUM,1,88.154,-2.196,1,-1.896,5,-2.021,False,0.72
+2026-22-losail,ANT,Mercedes,6,opening,MEDIUM,1,88.183,-2.378,1,-1.788,6,-2.168,False,0.72
+2026-22-losail,ANT,Mercedes,7,opening,MEDIUM,1,88.204,-2.141,2,-2.238,7,-1.896,False,0.72
+2026-22-losail,ANT,Mercedes,8,opening,MEDIUM,1,87.982,-2.575,1,-2.365,8,-2.295,False,0.72
+2026-22-losail,ANT,Mercedes,9,opening,MEDIUM,1,88.1,-2.661,2,-2.459,9,-2.346,False,0.72
+2026-22-losail,ANT,Mercedes,10,opening,MEDIUM,1,88.12,-2.384,1,-2.54,10,-2.034,False,0.72
+2026-22-losail,ANT,Mercedes,11,opening,MEDIUM,1,99.331,-2.11,5,-2.385,11,-1.725,False,0.72
+2026-22-losail,ANT,Mercedes,12,middle,HARD,2,116.805,25.92,20,7.142,1,26.34,False,0.72
+2026-22-losail,ANT,Mercedes,13,middle,HARD,2,89.423,-0.48,9,7.777,2,-0.025,False,0.72
+2026-22-losail,ANT,Mercedes,14,middle,HARD,2,87.2,-2.625,2,7.605,3,-2.135,False,0.72
+2026-22-losail,ANT,Mercedes,15,middle,HARD,2,86.962,-2.8,1,-1.968,4,-2.275,False,0.72
+2026-22-losail,ANT,Mercedes,16,middle,HARD,2,87.317,-3.568,1,-2.998,5,-3.008,False,0.72
+2026-22-losail,ANT,Mercedes,17,middle,HARD,2,87.311,-2.439,1,-2.935,6,-1.844,False,0.72
+2026-22-losail,ANT,Mercedes,18,middle,HARD,2,87.324,-2.017,1,-2.675,7,-1.387,False,0.72
+2026-22-losail,ANT,Mercedes,19,middle,HARD,2,87.259,-2.24,1,-2.232,8,-1.575,False,0.72
+2026-22-losail,ANT,Mercedes,20,middle,HARD,2,87.776,-1.704,1,-1.987,9,-1.004,False,0.72
+2026-22-losail,ANT,Mercedes,21,middle,HARD,2,87.469,-2.047,1,-1.997,10,-1.312,False,0.72
+2026-22-losail,ANT,Mercedes,22,middle,HARD,2,88.107,-1.466,2,-1.739,11,-0.696,False,0.72
+2026-22-losail,ANT,Mercedes,23,middle,HARD,2,87.682,-1.751,1,-1.755,12,-0.946,False,0.72
+2026-22-losail,ANT,Mercedes,24,middle,HARD,2,87.813,-1.579,1,-1.599,13,-0.739,False,0.72
+2026-22-losail,ANT,Mercedes,25,middle,HARD,2,87.508,-2.012,1,-1.781,14,-1.137,False,0.72
+2026-22-losail,ANT,Mercedes,26,middle,HARD,2,87.422,-1.872,1,-1.821,15,-0.962,False,0.72
+2026-22-losail,ANT,Mercedes,27,middle,HARD,2,87.643,-1.785,1,-1.89,16,-0.84,False,0.72
+2026-22-losail,ANT,Mercedes,28,middle,HARD,2,87.828,-1.51,1,-1.722,17,-0.53,False,0.72
+2026-22-losail,ANT,Mercedes,29,middle,HARD,2,87.497,-1.745,1,-1.68,18,-0.73,False,0.72
+2026-22-losail,ANT,Mercedes,30,middle,HARD,2,88.123,-1.279,4,-1.511,19,-0.229,False,0.72
+2026-22-losail,ANT,Mercedes,31,middle,HARD,2,88.293,-3.099,4,-2.041,20,-2.014,False,0.72
+2026-22-losail,ANT,Mercedes,32,middle,HARD,2,87.585,-1.904,1,-2.094,21,-0.784,False,0.72
+2026-22-losail,ANT,Mercedes,33,middle,HARD,2,87.794,-1.123,7,-2.042,22,0.032,False,0.72
+2026-22-losail,ANT,Mercedes,34,middle,HARD,2,87.697,-1.223,5,-1.417,23,-0.033,False,0.72
+2026-22-losail,ANT,Mercedes,35,middle,HARD,2,91.056,2.646,13,0.1,24,3.871,False,0.72
+2026-22-losail,ANT,Mercedes,36,middle,HARD,3,108.851,20.559,18,7.327,1,21.819,False,0.72
+2026-22-losail,ANT,Mercedes,37,middle,HARD,3,85.407,-3.16,1,6.681,2,-1.865,False,0.72
+2026-22-losail,ANT,Mercedes,38,middle,HARD,3,86.508,-1.991,1,5.136,3,-0.661,False,0.72
+2026-22-losail,ANT,Mercedes,39,middle,HARD,3,85.871,-2.483,1,-2.545,4,-1.118,False,0.72
+2026-22-losail,ANT,Mercedes,40,middle,HARD,3,86.262,-1.707,1,-2.06,5,-0.307,False,0.72
+2026-22-losail,ANT,Mercedes,41,middle,HARD,3,86.015,-1.936,1,-2.042,6,-0.501,False,0.72
+2026-22-losail,ANT,Mercedes,42,middle,HARD,3,86.107,-2.228,1,-1.957,7,-0.758,False,0.72
+2026-22-losail,ANT,Mercedes,43,middle,HARD,3,86.264,-1.456,1,-1.873,8,0.049,False,0.72
+2026-22-losail,ANT,Mercedes,44,closing,HARD,3,87.025,-0.709,5,-1.464,9,0.831,False,0.72
+2026-22-losail,ANT,Mercedes,45,closing,HARD,3,86.049,-1.864,1,-1.343,10,-0.289,False,0.72
+2026-22-losail,ANT,Mercedes,46,closing,HARD,3,86.444,-1.704,1,-1.425,11,-0.094,False,0.72
+2026-22-losail,ANT,Mercedes,47,closing,HARD,3,86.109,-2.143,1,-1.904,12,-0.498,True,0.72
+2026-22-losail,ANT,Mercedes,48,closing,HARD,3,86.026,-1.547,1,-1.798,13,0.133,False,0.72
+2026-22-losail,ANT,Mercedes,49,closing,HARD,3,85.838,-2.152,1,-1.948,14,-0.437,False,0.72
+2026-22-losail,ANT,Mercedes,50,closing,HARD,3,85.998,-2.056,1,-1.919,15,-0.306,False,0.72
+2026-22-losail,ANT,Mercedes,51,closing,HARD,3,87.045,-0.945,4,-1.718,16,0.84,False,0.72
+2026-22-losail,ANT,Mercedes,52,closing,HARD,3,86.757,-1.043,3,-1.348,17,0.777,False,0.72
+2026-22-losail,ANT,Mercedes,53,closing,HARD,3,86.226,-1.774,1,-1.254,18,0.081,False,0.72
+2026-22-losail,ANT,Mercedes,54,closing,HARD,3,85.651,-2.27,1,-1.696,19,-0.38,False,0.72
+2026-22-losail,ANT,Mercedes,55,closing,HARD,3,87.0,-0.84,5,-1.628,20,1.085,False,0.72
+2026-22-losail,ANT,Mercedes,56,closing,HARD,3,85.79,-1.53,1,-1.547,21,0.43,False,0.72
+2026-22-losail,ANT,Mercedes,57,closing,HARD,3,85.799,-1.17,1,-1.18,22,0.825,False,0.72
+2026-22-losail,ANT,Mercedes,58,closing,,,,,,-1.35,,,False,0.35
+2026-22-losail,BEA,Haas F1 Team,1,opening,MEDIUM,1,96.219,-0.357,10,-0.357,1,-0.322,False,0.72
+2026-22-losail,BEA,Haas F1 Team,2,opening,MEDIUM,1,90.687,-0.202,10,-0.279,2,-0.132,False,0.72
+2026-22-losail,BEA,Haas F1 Team,3,opening,MEDIUM,1,90.208,-0.155,10,-0.238,3,-0.05,False,0.72
+2026-22-losail,BEA,Haas F1 Team,4,opening,MEDIUM,1,90.15,0.0,11,-0.119,4,0.14,False,0.72
+2026-22-losail,BEA,Haas F1 Team,5,opening,MEDIUM,1,90.062,-0.288,9,-0.148,5,-0.113,False,0.72
+2026-22-losail,BEA,Haas F1 Team,6,opening,MEDIUM,1,90.455,-0.106,10,-0.131,6,0.104,False,0.72
+2026-22-losail,BEA,Haas F1 Team,7,opening,MEDIUM,1,90.267,-0.078,10,-0.157,7,0.167,False,0.72
+2026-22-losail,BEA,Haas F1 Team,8,opening,MEDIUM,1,90.369,-0.188,10,-0.124,8,0.092,False,0.72
+2026-22-losail,BEA,Haas F1 Team,9,opening,MEDIUM,1,90.327,-0.434,9,-0.233,9,-0.119,False,0.72
+2026-22-losail,BEA,Haas F1 Team,10,opening,MEDIUM,1,90.323,-0.181,10,-0.268,10,0.169,False,0.72
+2026-22-losail,BEA,Haas F1 Team,11,opening,MEDIUM,1,101.355,-0.086,10,-0.234,11,0.299,False,0.72
+2026-22-losail,BEA,Haas F1 Team,12,middle,MEDIUM,1,90.885,0.0,11,-0.089,12,0.42,False,0.72
+2026-22-losail,BEA,Haas F1 Team,13,middle,MEDIUM,1,95.38,5.477,20,1.797,13,5.932,False,0.72
+2026-22-losail,BEA,Haas F1 Team,14,middle,MEDIUM,2,111.686,21.861,20,9.113,1,22.351,False,0.72
+2026-22-losail,BEA,Haas F1 Team,15,middle,MEDIUM,2,88.588,-1.174,6,8.721,2,-0.649,False,0.72
+2026-22-losail,BEA,Haas F1 Team,16,middle,MEDIUM,2,89.282,-1.603,7,6.361,3,-1.043,False,0.72
+2026-22-losail,BEA,Haas F1 Team,17,middle,MEDIUM,2,89.055,-0.695,8,-1.157,4,-0.1,False,0.72
+2026-22-losail,BEA,Haas F1 Team,18,middle,MEDIUM,2,89.38,0.038,11,-0.753,5,0.668,False,0.72
+2026-22-losail,BEA,Haas F1 Team,19,middle,MEDIUM,2,89.792,0.293,15,-0.121,6,0.958,False,0.72
+2026-22-losail,BEA,Haas F1 Team,20,middle,MEDIUM,2,89.907,0.427,16,0.253,7,1.127,False,0.72
+2026-22-losail,BEA,Haas F1 Team,21,middle,MEDIUM,2,89.737,0.221,16,0.314,8,0.956,False,0.72
+2026-22-losail,BEA,Haas F1 Team,23,middle,MEDIUM,2,90.105,0.672,16,0.44,10,1.477,False,0.72
+2026-22-losail,BEA,Haas F1 Team,24,middle,MEDIUM,2,90.718,1.326,18,0.74,11,2.166,False,0.72
+2026-22-losail,BEA,Haas F1 Team,25,middle,MEDIUM,2,89.81,0.29,15,0.763,12,1.165,False,0.72
+2026-22-losail,BEA,Haas F1 Team,26,middle,MEDIUM,2,89.576,0.282,11,0.633,13,1.192,False,0.72
+2026-22-losail,BEA,Haas F1 Team,27,middle,MEDIUM,2,89.423,-0.005,9,0.189,14,0.94,False,0.72
+2026-22-losail,BEA,Haas F1 Team,28,middle,MEDIUM,2,89.486,0.148,11,0.142,15,1.128,False,0.72
+2026-22-losail,BEA,Haas F1 Team,29,middle,MEDIUM,2,89.456,0.214,13,0.119,16,1.229,False,0.72
+2026-22-losail,BEA,Haas F1 Team,30,middle,MEDIUM,2,89.768,0.366,12,0.243,17,1.416,False,0.72
+2026-22-losail,BEA,Haas F1 Team,31,middle,MEDIUM,2,93.703,2.311,15,0.964,18,3.396,False,0.72
+2026-22-losail,BEA,Haas F1 Team,32,middle,HARD,3,111.235,21.746,17,8.141,1,22.866,False,0.72
+2026-22-losail,BEA,Haas F1 Team,33,middle,HARD,3,87.744,-1.173,5,7.628,2,-0.018,False,0.72
+2026-22-losail,BEA,Haas F1 Team,34,middle,HARD,3,88.135,-0.785,7,6.596,3,0.405,False,0.72
+2026-22-losail,BEA,Haas F1 Team,35,middle,HARD,3,87.957,-0.453,7,-0.804,4,0.772,False,0.72
+2026-22-losail,BEA,Haas F1 Team,36,middle,HARD,3,88.381,0.089,10,-0.383,5,1.349,False,0.72
+2026-22-losail,BEA,Haas F1 Team,37,middle,HARD,3,88.541,-0.026,9,-0.13,6,1.269,False,0.72
+2026-22-losail,BEA,Haas F1 Team,38,middle,HARD,3,88.802,0.303,11,0.122,7,1.633,False,0.72
+2026-22-losail,BEA,Haas F1 Team,39,middle,HARD,3,88.412,0.058,10,0.112,8,1.423,False,0.72
+2026-22-losail,BEA,Haas F1 Team,40,middle,HARD,3,88.282,0.313,10,0.225,9,1.713,False,0.72
+2026-22-losail,BEA,Haas F1 Team,41,middle,HARD,3,88.281,0.33,10,0.234,10,1.765,False,0.72
+2026-22-losail,BEA,Haas F1 Team,42,middle,HARD,3,88.364,0.029,10,0.224,11,1.499,False,0.72
+2026-22-losail,BEA,Haas F1 Team,43,middle,HARD,3,89.669,1.949,15,0.769,12,3.454,False,0.72
+2026-22-losail,BEA,Haas F1 Team,44,closing,HARD,3,88.788,1.054,13,1.011,13,2.594,False,0.72
+2026-22-losail,BEA,Haas F1 Team,45,closing,HARD,3,88.611,0.698,12,1.234,14,2.273,False,0.72
+2026-22-losail,BEA,Haas F1 Team,46,closing,HARD,3,88.546,0.398,10,0.717,15,2.008,True,0.72
+2026-22-losail,BEA,Haas F1 Team,47,closing,HARD,3,88.504,0.252,13,0.45,16,1.897,False,0.72
+2026-22-losail,BEA,Haas F1 Team,48,closing,HARD,3,88.308,0.735,13,0.462,17,2.415,False,0.72
+2026-22-losail,BEA,Haas F1 Team,49,closing,HARD,3,88.156,0.166,11,0.384,18,1.881,False,0.72
+2026-22-losail,BEA,Haas F1 Team,50,closing,HARD,3,88.412,0.358,12,0.42,19,2.108,False,0.72
+2026-22-losail,BEA,Haas F1 Team,51,closing,HARD,3,88.383,0.393,13,0.306,20,2.178,False,0.72
+2026-22-losail,BEA,Haas F1 Team,52,closing,HARD,3,88.367,0.567,13,0.439,21,2.387,False,0.72
+2026-22-losail,BEA,Haas F1 Team,53,closing,HARD,3,88.292,0.292,12,0.417,22,2.147,False,0.72
+2026-22-losail,BEA,Haas F1 Team,54,closing,HARD,3,88.185,0.264,13,0.375,23,2.154,False,0.72
+2026-22-losail,BEA,Haas F1 Team,55,closing,HARD,3,88.204,0.364,11,0.307,24,2.289,False,0.72
+2026-22-losail,BEA,Haas F1 Team,56,closing,HARD,3,87.991,0.671,11,0.433,25,2.631,False,0.72
+2026-22-losail,BOR,Audi,1,opening,MEDIUM,1,96.576,0.0,11,0,1,0.035,False,0.72
+2026-22-losail,BOR,Audi,2,opening,MEDIUM,1,90.889,0.0,11,0,2,0.07,False,0.72
+2026-22-losail,BOR,Audi,3,opening,MEDIUM,1,90.363,0.0,11,0,3,0.105,False,0.72
+2026-22-losail,BOR,Audi,4,opening,MEDIUM,1,90.024,-0.126,9,-0.042,4,0.014,False,0.72
+2026-22-losail,BOR,Audi,5,opening,MEDIUM,1,90.35,0.0,11,-0.042,5,0.175,False,0.72
+2026-22-losail,BOR,Audi,6,opening,MEDIUM,1,90.422,-0.139,9,-0.088,6,0.071,False,0.72
+2026-22-losail,BOR,Audi,7,opening,MEDIUM,1,90.345,0.0,11,-0.046,7,0.245,False,0.72
+2026-22-losail,BOR,Audi,8,opening,MEDIUM,1,90.557,0.0,11,-0.046,8,0.28,False,0.72
+2026-22-losail,BOR,Audi,9,opening,MEDIUM,1,94.786,4.025,19,1.342,9,4.34,False,0.72
+2026-22-losail,BOR,Audi,10,opening,HARD,2,110.721,20.217,20,8.081,1,20.567,False,0.72
+2026-22-losail,BOR,Audi,11,opening,HARD,2,99.746,-1.695,6,7.516,2,-1.31,False,0.72
+2026-22-losail,BOR,Audi,12,middle,HARD,2,89.876,-1.009,3,5.838,3,-0.589,False,0.72
+2026-22-losail,BOR,Audi,13,middle,HARD,2,90.041,0.138,11,-0.855,4,0.593,False,0.72
+2026-22-losail,BOR,Audi,14,middle,HARD,2,89.927,0.102,11,-0.256,5,0.592,False,0.72
+2026-22-losail,BOR,Audi,15,middle,HARD,2,89.744,-0.018,10,0.074,6,0.507,False,0.72
+2026-22-losail,BOR,Audi,16,middle,HARD,2,90.457,-0.428,9,-0.115,7,0.132,False,0.72
+2026-22-losail,BOR,Audi,17,middle,HARD,2,89.578,-0.172,10,-0.206,8,0.423,False,0.72
+2026-22-losail,BOR,Audi,18,middle,HARD,2,89.408,0.067,12,-0.178,9,0.697,False,0.72
+2026-22-losail,BOR,Audi,19,middle,HARD,2,89.72,0.221,14,0.039,10,0.886,False,0.72
+2026-22-losail,BOR,Audi,20,middle,HARD,2,89.486,0.007,12,0.098,11,0.707,False,0.72
+2026-22-losail,BOR,Audi,21,middle,HARD,2,89.562,0.046,12,0.091,12,0.781,False,0.72
+2026-22-losail,BOR,Audi,23,middle,HARD,2,89.441,0.008,11,0.02,14,0.813,False,0.72
+2026-22-losail,BOR,Audi,24,middle,HARD,2,89.622,0.23,13,0.095,15,1.07,False,0.72
+2026-22-losail,BOR,Audi,25,middle,HARD,2,89.599,0.079,11,0.106,16,0.954,False,0.72
+2026-22-losail,BOR,Audi,26,middle,HARD,2,89.294,0.0,10,0.103,17,0.91,False,0.72
+2026-22-losail,BOR,Audi,27,middle,HARD,2,89.428,0.0,10,0.026,18,0.945,False,0.72
+2026-22-losail,BOR,Audi,28,middle,HARD,2,89.338,0.0,10,0,19,0.98,False,0.72
+2026-22-losail,BOR,Audi,29,middle,HARD,2,89.337,0.095,12,0.032,20,1.11,False,0.72
+2026-22-losail,BOR,Audi,30,middle,HARD,2,93.71,4.308,18,1.468,21,5.358,False,0.72
+2026-22-losail,BOR,Audi,31,middle,MEDIUM,3,112.645,21.253,18,8.552,1,22.338,False,0.72
+2026-22-losail,BOR,Audi,32,middle,MEDIUM,3,89.019,-0.47,9,8.364,2,0.65,False,0.72
+2026-22-losail,BOR,Audi,33,middle,MEDIUM,3,88.957,0.04,11,6.941,3,1.195,False,0.72
+2026-22-losail,BOR,Audi,34,middle,MEDIUM,3,88.711,-0.209,9,-0.213,4,0.981,False,0.72
+2026-22-losail,BOR,Audi,35,middle,MEDIUM,3,88.193,-0.217,8,-0.129,5,1.008,False,0.72
+2026-22-losail,BOR,Audi,36,middle,MEDIUM,3,88.203,-0.089,9,-0.172,6,1.171,False,0.72
+2026-22-losail,BOR,Audi,37,middle,MEDIUM,3,88.349,-0.218,8,-0.175,7,1.077,False,0.72
+2026-22-losail,BOR,Audi,38,middle,MEDIUM,3,88.453,-0.046,8,-0.118,8,1.284,False,0.72
+2026-22-losail,BOR,Audi,39,middle,MEDIUM,3,88.683,0.329,12,0.022,9,1.694,False,0.72
+2026-22-losail,BOR,Audi,40,middle,MEDIUM,3,88.629,0.66,14,0.315,10,2.06,False,0.72
+2026-22-losail,BOR,Audi,41,middle,MEDIUM,3,88.494,0.543,12,0.511,11,1.978,False,0.72
+2026-22-losail,BOR,Audi,42,middle,MEDIUM,3,88.391,0.056,11,0.42,12,1.526,False,0.72
+2026-22-losail,BOR,Audi,43,middle,MEDIUM,3,89.941,2.221,16,0.94,13,3.726,False,0.72
+2026-22-losail,BOR,Audi,44,closing,MEDIUM,3,88.629,0.895,12,1.057,14,2.435,False,0.72
+2026-22-losail,BOR,Audi,45,closing,MEDIUM,3,88.253,0.34,10,1.152,15,1.915,False,0.72
+2026-22-losail,BOR,Audi,46,closing,MEDIUM,3,88.691,0.543,12,0.593,16,2.153,True,0.72
+2026-22-losail,BOR,Audi,47,closing,MEDIUM,3,88.383,0.131,11,0.338,17,1.776,False,0.72
+2026-22-losail,BOR,Audi,48,closing,MEDIUM,3,88.19,0.617,12,0.43,18,2.297,False,0.72
+2026-22-losail,BOR,Audi,49,closing,MEDIUM,3,87.928,-0.062,9,0.228,19,1.653,False,0.72
+2026-22-losail,BOR,Audi,50,closing,MEDIUM,3,88.159,0.105,10,0.22,20,1.855,False,0.72
+2026-22-losail,BOR,Audi,51,closing,MEDIUM,3,87.971,-0.019,9,0.008,21,1.766,False,0.72
+2026-22-losail,BOR,Audi,52,closing,MEDIUM,3,87.962,0.162,11,0.083,22,1.982,False,0.72
+2026-22-losail,BOR,Audi,53,closing,MEDIUM,3,88.061,0.061,10,0.068,23,1.916,False,0.72
+2026-22-losail,BOR,Audi,54,closing,MEDIUM,3,88.142,0.221,12,0.148,24,2.111,False,0.72
+2026-22-losail,BOR,Audi,55,closing,MEDIUM,3,88.156,0.316,10,0.2,25,2.241,False,0.72
+2026-22-losail,BOR,Audi,56,closing,MEDIUM,3,88.483,1.163,13,0.567,26,3.123,False,0.72
+2026-22-losail,BOT,Cadillac,1,opening,MEDIUM,1,100.352,3.776,18,3.776,1,3.811,False,0.72
+2026-22-losail,BOT,Cadillac,2,opening,MEDIUM,1,92.308,1.419,18,2.598,2,1.489,False,0.72
+2026-22-losail,BOT,Cadillac,3,opening,MEDIUM,1,92.176,1.813,18,2.336,3,1.918,False,0.72
+2026-22-losail,BOT,Cadillac,4,opening,MEDIUM,1,91.422,1.272,19,1.501,4,1.412,False,0.72
+2026-22-losail,BOT,Cadillac,5,opening,MEDIUM,1,91.8,1.45,19,1.512,5,1.625,False,0.72
+2026-22-losail,BOT,Cadillac,6,opening,MEDIUM,1,92.454,1.893,21,1.538,6,2.103,False,0.72
+2026-22-losail,BOT,Cadillac,7,opening,MEDIUM,1,91.771,1.426,19,1.59,7,1.671,False,0.72
+2026-22-losail,BOT,Cadillac,8,opening,MEDIUM,1,92.48,1.923,20,1.747,8,2.203,False,0.72
+2026-22-losail,BOT,Cadillac,9,opening,MEDIUM,1,96.81,6.049,20,3.133,9,6.364,False,0.72
+2026-22-losail,BOT,Cadillac,10,opening,HARD,2,116.278,25.774,21,11.249,1,26.124,False,0.72
+2026-22-losail,BOT,Cadillac,11,opening,HARD,2,102.806,1.365,16,11.063,2,1.75,False,0.72
+2026-22-losail,BOT,Cadillac,12,middle,HARD,2,90.563,-0.322,6,8.939,3,0.098,False,0.72
+2026-22-losail,BOT,Cadillac,13,middle,HARD,2,90.698,0.795,16,0.613,4,1.25,False,0.72
+2026-22-losail,BOT,Cadillac,14,middle,HARD,2,91.19,1.365,16,0.613,5,1.855,False,0.72
+2026-22-losail,BOT,Cadillac,15,middle,HARD,2,90.915,1.153,16,1.104,6,1.678,False,0.72
+2026-22-losail,BOT,Cadillac,16,middle,HARD,2,90.931,0.046,11,0.855,7,0.606,False,0.72
+2026-22-losail,BOT,Cadillac,17,middle,HARD,2,91.21,1.46,13,0.887,8,2.055,False,0.72
+2026-22-losail,BOT,Cadillac,18,middle,HARD,2,91.073,1.731,17,1.079,9,2.361,False,0.72
+2026-22-losail,BOT,Cadillac,19,middle,HARD,2,91.101,1.602,17,1.598,10,2.267,False,0.72
+2026-22-losail,BOT,Cadillac,20,middle,HARD,2,91.557,2.078,18,1.804,11,2.778,False,0.72
+2026-22-losail,BOT,Cadillac,21,middle,HARD,2,93.036,3.52,18,2.4,12,4.255,False,0.72
+2026-22-losail,BOT,Cadillac,22,middle,HARD,2,93.246,3.672,10,3.09,13,4.442,False,0.72
+2026-22-losail,BOT,Cadillac,23,middle,HARD,2,91.551,2.118,19,3.104,14,2.923,False,0.72
+2026-22-losail,BOT,Cadillac,24,middle,HARD,2,93.12,3.728,19,3.173,15,4.568,False,0.72
+2026-22-losail,BOT,Cadillac,25,middle,HARD,2,92.57,3.05,19,2.965,16,3.925,False,0.72
+2026-22-losail,BOT,Cadillac,26,middle,HARD,2,93.344,4.05,19,3.609,17,4.96,False,0.72
+2026-22-losail,BOT,Cadillac,27,middle,HARD,2,92.13,2.702,18,3.267,18,3.647,False,0.72
+2026-22-losail,BOT,Cadillac,28,middle,HARD,2,92.023,2.685,18,3.146,19,3.665,False,0.72
+2026-22-losail,BOT,Cadillac,29,middle,HARD,2,93.148,3.906,19,3.098,20,4.921,False,0.72
+2026-22-losail,BOT,Cadillac,30,middle,HARD,2,97.815,8.413,19,5.001,21,9.463,False,0.72
+2026-22-losail,BOT,Cadillac,31,middle,HARD,3,114.966,23.574,19,11.964,1,24.659,False,0.72
+2026-22-losail,BOT,Cadillac,32,middle,HARD,3,91.061,1.572,12,11.186,2,2.692,False,0.72
+2026-22-losail,BOT,Cadillac,33,middle,HARD,3,92.406,3.489,17,9.545,3,4.644,False,0.72
+2026-22-losail,BOT,Cadillac,34,middle,HARD,3,90.572,1.652,15,2.238,4,2.842,False,0.72
+2026-22-losail,BOT,Cadillac,35,middle,HARD,3,92.531,4.121,17,3.087,5,5.346,False,0.72
+2026-22-losail,BOT,Cadillac,36,middle,HARD,3,93.366,5.074,17,3.616,6,6.334,False,0.72
+2026-22-losail,BOT,Cadillac,37,middle,HARD,3,92.935,4.368,15,4.521,7,5.663,False,0.72
+2026-22-losail,BOT,Cadillac,38,middle,HARD,3,93.647,5.148,16,4.863,8,6.478,False,0.72
+2026-22-losail,BOT,Cadillac,39,middle,HARD,3,91.095,2.741,16,4.086,9,4.106,False,0.72
+2026-22-losail,BOT,Cadillac,40,middle,HARD,3,99.215,11.246,18,6.378,10,12.646,False,0.72
+2026-22-losail,BOT,Cadillac,41,middle,HARD,3,94.962,7.011,18,6.999,11,8.446,False,0.72
+2026-22-losail,BOT,Cadillac,42,middle,HARD,3,91.347,3.011,17,7.09,12,4.481,False,0.72
+2026-22-losail,BOT,Cadillac,43,middle,HARD,3,90.732,3.012,17,4.345,13,4.517,False,0.72
+2026-22-losail,BOT,Cadillac,44,closing,HARD,3,90.667,2.933,17,2.986,14,4.473,False,0.72
+2026-22-losail,BOT,Cadillac,45,closing,HARD,3,90.751,2.838,17,2.928,15,4.413,False,0.72
+2026-22-losail,BOT,Cadillac,46,closing,HARD,3,99.018,10.87,17,5.547,16,12.48,False,0.72
+2026-22-losail,BOT,Cadillac,47,closing,HARD,3,92.152,3.9,17,5.869,17,5.545,False,0.72
+2026-22-losail,BOT,Cadillac,48,closing,HARD,3,91.123,3.55,17,6.107,18,5.23,False,0.72
+2026-22-losail,BOT,Cadillac,49,closing,HARD,3,91.037,3.047,18,3.499,19,4.762,False,0.72
+2026-22-losail,BOT,Cadillac,50,closing,HARD,3,91.425,3.371,18,3.323,20,5.121,False,0.72
+2026-22-losail,BOT,Cadillac,51,closing,HARD,3,90.968,2.978,18,3.132,21,4.763,False,0.72
+2026-22-losail,BOT,Cadillac,52,closing,HARD,3,92.822,5.022,18,3.79,22,6.842,False,0.72
+2026-22-losail,BOT,Cadillac,53,closing,HARD,3,91.676,3.676,18,3.892,23,5.531,False,0.72
+2026-22-losail,BOT,Cadillac,54,closing,HARD,3,92.558,4.637,18,4.445,24,6.527,False,0.72
+2026-22-losail,COL,Alpine,1,opening,HARD,1,97.532,0.956,13,0.956,1,0.991,False,0.72
+2026-22-losail,COL,Alpine,2,opening,HARD,1,91.088,0.199,12,0.578,2,0.269,False,0.72
+2026-22-losail,COL,Alpine,3,opening,HARD,1,90.557,0.194,12,0.45,3,0.299,False,0.72
+2026-22-losail,COL,Alpine,4,opening,HARD,1,90.508,0.358,13,0.25,4,0.498,False,0.72
+2026-22-losail,COL,Alpine,5,opening,HARD,1,90.468,0.118,12,0.223,5,0.293,False,0.72
+2026-22-losail,COL,Alpine,6,opening,HARD,1,90.795,0.234,14,0.237,6,0.444,False,0.72
+2026-22-losail,COL,Alpine,7,opening,HARD,1,90.626,0.281,12,0.211,7,0.526,False,0.72
+2026-22-losail,COL,Alpine,8,opening,HARD,1,90.683,0.126,12,0.214,8,0.406,False,0.72
+2026-22-losail,COL,Alpine,9,opening,HARD,1,90.761,0.0,11,0.136,9,0.315,False,0.72
+2026-22-losail,COL,Alpine,10,opening,HARD,1,90.504,0.0,11,0.042,10,0.35,False,0.72
+2026-22-losail,COL,Alpine,11,opening,HARD,1,100.492,-0.949,7,-0.316,11,-0.564,False,0.72
+2026-22-losail,COL,Alpine,12,middle,HARD,1,90.726,-0.159,9,-0.369,12,0.261,False,0.72
+2026-22-losail,COL,Alpine,13,middle,HARD,1,90.377,0.474,13,-0.211,13,0.929,False,0.72
+2026-22-losail,COL,Alpine,14,middle,HARD,1,89.723,-0.102,10,0.071,14,0.388,False,0.72
+2026-22-losail,COL,Alpine,15,middle,HARD,1,89.78,0.018,11,0.13,15,0.543,False,0.72
+2026-22-losail,COL,Alpine,16,middle,HARD,1,91.003,0.118,13,0.011,16,0.678,False,0.72
+2026-22-losail,COL,Alpine,17,middle,HARD,1,90.197,0.447,12,0.195,17,1.042,False,0.72
+2026-22-losail,COL,Alpine,18,middle,HARD,1,89.775,0.434,14,0.333,18,1.064,False,0.72
+2026-22-losail,COL,Alpine,19,middle,HARD,1,89.62,0.121,11,0.334,19,0.786,False,0.72
+2026-22-losail,COL,Alpine,20,middle,HARD,1,89.482,0.002,11,0.186,20,0.702,False,0.72
+2026-22-losail,COL,Alpine,21,middle,HARD,1,89.486,-0.03,10,0.031,21,0.705,False,0.72
+2026-22-losail,COL,Alpine,23,middle,HARD,1,90.827,1.394,18,0.456,23,2.199,False,0.72
+2026-22-losail,COL,Alpine,24,middle,HARD,1,89.58,0.188,12,0.517,24,1.028,False,0.72
+2026-22-losail,COL,Alpine,25,middle,HARD,1,89.675,0.155,12,0.579,25,1.03,False,0.72
+2026-22-losail,COL,Alpine,26,middle,HARD,1,89.587,0.293,12,0.212,26,1.203,False,0.72
+2026-22-losail,COL,Alpine,27,middle,HARD,1,94.002,4.574,19,1.674,27,5.519,False,0.72
+2026-22-losail,COL,Alpine,28,middle,HARD,2,118.837,29.499,19,11.455,1,30.479,False,0.72
+2026-22-losail,COL,Alpine,29,middle,HARD,2,88.585,-0.657,8,11.139,2,0.358,False,0.72
+2026-22-losail,COL,Alpine,30,middle,HARD,2,88.715,-0.687,8,9.385,3,0.363,False,0.72
+2026-22-losail,COL,Alpine,31,middle,HARD,2,88.611,-2.781,6,-1.375,4,-1.696,False,0.72
+2026-22-losail,COL,Alpine,32,middle,HARD,2,88.602,-0.887,6,-1.452,5,0.233,False,0.72
+2026-22-losail,COL,Alpine,33,middle,HARD,2,88.917,0.0,10,-1.223,6,1.155,False,0.72
+2026-22-losail,COL,Alpine,34,middle,HARD,2,88.92,0.0,10,-0.296,7,1.19,False,0.72
+2026-22-losail,COL,Alpine,35,middle,HARD,2,89.31,0.9,11,0.3,8,2.125,False,0.72
+2026-22-losail,COL,Alpine,36,middle,HARD,2,88.823,0.531,13,0.477,9,1.791,False,0.72
+2026-22-losail,COL,Alpine,37,middle,HARD,2,88.659,0.092,11,0.508,10,1.387,False,0.72
+2026-22-losail,COL,Alpine,38,middle,HARD,2,88.475,-0.024,9,0.2,11,1.306,False,0.72
+2026-22-losail,COL,Alpine,39,middle,HARD,2,88.536,0.182,11,0.083,12,1.547,False,0.72
+2026-22-losail,COL,Alpine,40,middle,HARD,2,88.868,0.899,15,0.352,13,2.299,False,0.72
+2026-22-losail,COL,Alpine,41,middle,HARD,2,88.469,0.518,11,0.533,14,1.953,False,0.72
+2026-22-losail,COL,Alpine,42,middle,HARD,2,88.493,0.157,12,0.525,15,1.627,False,0.72
+2026-22-losail,COL,Alpine,43,middle,HARD,2,88.669,0.949,12,0.542,16,2.454,False,0.72
+2026-22-losail,COL,Alpine,44,closing,HARD,2,88.9,1.166,14,0.758,17,2.706,False,0.72
+2026-22-losail,COL,Alpine,45,closing,HARD,2,88.77,0.857,13,0.991,18,2.432,False,0.72
+2026-22-losail,COL,Alpine,46,closing,HARD,2,93.304,5.156,16,2.393,19,6.766,True,0.72
+2026-22-losail,COL,Alpine,47,closing,MEDIUM,3,111.77,23.518,18,9.844,1,25.163,False,0.72
+2026-22-losail,COL,Alpine,48,closing,MEDIUM,3,86.722,-0.852,2,9.274,2,0.828,False,0.72
+2026-22-losail,COL,Alpine,49,closing,MEDIUM,3,88.052,0.062,10,7.576,3,1.777,False,0.72
+2026-22-losail,COL,Alpine,50,closing,MEDIUM,3,87.949,-0.105,9,-0.298,4,1.645,False,0.72
+2026-22-losail,COL,Alpine,51,closing,MEDIUM,3,89.428,1.438,17,0.465,5,3.223,False,0.72
+2026-22-losail,COL,Alpine,52,closing,MEDIUM,3,88.624,0.824,14,0.719,6,2.644,False,0.72
+2026-22-losail,COL,Alpine,53,closing,MEDIUM,3,89.171,1.171,16,1.144,7,3.026,False,0.72
+2026-22-losail,COL,Alpine,54,closing,MEDIUM,3,88.019,0.098,10,0.698,8,1.988,False,0.72
+2026-22-losail,COL,Alpine,55,closing,MEDIUM,3,88.292,0.452,12,0.574,9,2.377,False,0.72
+2026-22-losail,COL,Alpine,56,closing,MEDIUM,3,88.045,0.725,12,0.425,10,2.685,False,0.72
+2026-22-losail,GAS,Alpine,1,opening,MEDIUM,1,97.282,0.706,12,0.706,1,0.741,False,0.72
+2026-22-losail,GAS,Alpine,2,opening,MEDIUM,1,92.268,1.379,17,1.043,2,1.449,False,0.72
+2026-22-losail,GAS,Alpine,3,opening,MEDIUM,1,90.639,0.276,13,0.787,3,0.381,False,0.72
+2026-22-losail,GAS,Alpine,4,opening,MEDIUM,1,90.457,0.307,12,0.654,4,0.447,False,0.72
+2026-22-losail,GAS,Alpine,5,opening,MEDIUM,1,90.643,0.293,13,0.292,5,0.468,False,0.72
+2026-22-losail,GAS,Alpine,6,opening,MEDIUM,1,91.087,0.526,15,0.375,6,0.736,False,0.72
+2026-22-losail,GAS,Alpine,7,opening,MEDIUM,1,90.937,0.592,14,0.47,7,0.837,False,0.72
+2026-22-losail,GAS,Alpine,8,opening,MEDIUM,1,91.004,0.447,13,0.522,8,0.727,False,0.72
+2026-22-losail,GAS,Alpine,9,opening,MEDIUM,1,90.782,0.021,12,0.353,9,0.336,False,0.72
+2026-22-losail,GAS,Alpine,10,opening,MEDIUM,1,90.819,0.315,12,0.261,10,0.665,False,0.72
+2026-22-losail,GAS,Alpine,11,opening,MEDIUM,1,101.111,-0.33,9,0.002,11,0.055,False,0.72
+2026-22-losail,GAS,Alpine,12,middle,MEDIUM,1,90.81,-0.075,10,-0.03,12,0.345,False,0.72
+2026-22-losail,GAS,Alpine,13,middle,MEDIUM,1,90.757,0.855,17,0.15,13,1.31,False,0.72
+2026-22-losail,GAS,Alpine,14,middle,MEDIUM,1,95.999,6.174,19,2.318,14,6.664,False,0.72
+2026-22-losail,GAS,Alpine,15,middle,HARD,2,113.399,23.637,20,10.222,1,24.162,False,0.72
+2026-22-losail,GAS,Alpine,16,middle,HARD,2,91.367,0.483,15,10.098,2,1.043,False,0.72
+2026-22-losail,GAS,Alpine,17,middle,HARD,2,89.921,0.171,11,8.097,3,0.766,False,0.72
+2026-22-losail,GAS,Alpine,18,middle,HARD,2,89.303,-0.038,10,0.205,4,0.592,False,0.72
+2026-22-losail,GAS,Alpine,19,middle,HARD,2,89.377,-0.122,10,0.004,5,0.543,False,0.72
+2026-22-losail,GAS,Alpine,20,middle,HARD,2,89.733,0.254,14,0.031,6,0.954,False,0.72
+2026-22-losail,GAS,Alpine,21,middle,HARD,2,89.606,0.09,13,0.074,7,0.825,False,0.72
+2026-22-losail,GAS,Alpine,22,middle,HARD,2,89.497,-0.076,6,0.089,8,0.694,False,0.72
+2026-22-losail,GAS,Alpine,23,middle,HARD,2,89.425,-0.008,10,0.002,9,0.797,False,0.72
+2026-22-losail,GAS,Alpine,24,middle,HARD,2,89.573,0.181,11,0.032,10,1.021,False,0.72
+2026-22-losail,GAS,Alpine,25,middle,HARD,2,89.807,0.287,14,0.153,11,1.162,False,0.72
+2026-22-losail,GAS,Alpine,26,middle,HARD,2,90.21,0.916,17,0.461,12,1.826,False,0.72
+2026-22-losail,GAS,Alpine,27,middle,HARD,2,89.689,0.261,13,0.488,13,1.206,False,0.72
+2026-22-losail,GAS,Alpine,28,middle,HARD,2,90.47,1.132,15,0.77,14,2.112,False,0.72
+2026-22-losail,GAS,Alpine,29,middle,HARD,2,90.483,1.241,15,0.878,15,2.256,False,0.72
+2026-22-losail,GAS,Alpine,30,middle,HARD,2,89.402,0.0,10,0.791,16,1.05,False,0.72
+2026-22-losail,GAS,Alpine,31,middle,HARD,2,89.281,-2.111,7,-0.29,17,-1.026,False,0.72
+2026-22-losail,GAS,Alpine,32,middle,HARD,2,89.489,0.0,10,-0.704,18,1.12,False,0.72
+2026-22-losail,GAS,Alpine,33,middle,HARD,2,89.266,0.349,13,-0.587,19,1.504,False,0.72
+2026-22-losail,GAS,Alpine,34,middle,HARD,2,89.25,0.33,11,0.226,20,1.52,False,0.72
+2026-22-losail,GAS,Alpine,35,middle,HARD,2,89.365,0.955,12,0.545,21,2.18,False,0.72
+2026-22-losail,GAS,Alpine,36,middle,HARD,2,89.397,1.105,14,0.797,22,2.365,False,0.72
+2026-22-losail,GAS,Alpine,37,middle,HARD,2,88.711,0.144,12,0.735,23,1.439,False,0.72
+2026-22-losail,GAS,Alpine,38,middle,HARD,2,88.522,0.023,10,0.424,24,1.353,False,0.72
+2026-22-losail,GAS,Alpine,39,middle,HARD,2,88.71,0.356,13,0.174,25,1.721,False,0.72
+2026-22-losail,GAS,Alpine,40,middle,HARD,2,88.514,0.545,13,0.308,26,1.945,False,0.72
+2026-22-losail,GAS,Alpine,41,middle,HARD,2,93.0,5.049,17,1.983,27,6.484,False,0.72
+2026-22-losail,GAS,Alpine,42,middle,HARD,3,113.108,24.773,18,10.122,1,26.243,False,0.72
+2026-22-losail,GAS,Alpine,43,middle,HARD,3,87.292,-0.428,6,9.798,2,1.077,False,0.72
+2026-22-losail,GAS,Alpine,44,closing,HARD,3,87.301,-0.433,8,7.971,3,1.107,False,0.72
+2026-22-losail,GAS,Alpine,45,closing,HARD,3,87.573,-0.34,9,-0.4,4,1.235,False,0.72
+2026-22-losail,GAS,Alpine,46,closing,HARD,3,87.749,-0.399,9,-0.391,5,1.211,False,0.72
+2026-22-losail,GAS,Alpine,47,closing,HARD,3,88.126,-0.126,9,-0.288,6,1.519,False,0.72
+2026-22-losail,GAS,Alpine,48,closing,HARD,3,87.546,-0.027,8,-0.184,7,1.653,False,0.72
+2026-22-losail,GAS,Alpine,49,closing,HARD,3,88.45,0.46,13,0.102,8,2.175,False,0.72
+2026-22-losail,GAS,Alpine,50,closing,HARD,3,90.14,2.086,16,0.84,9,3.836,False,0.72
+2026-22-losail,GAS,Alpine,51,closing,HARD,3,88.307,0.317,12,0.954,10,2.102,False,0.72
+2026-22-losail,GAS,Alpine,52,closing,HARD,3,87.835,0.035,10,0.813,11,1.855,False,0.72
+2026-22-losail,GAS,Alpine,53,closing,HARD,3,88.127,0.127,11,0.16,12,1.982,False,0.72
+2026-22-losail,GAS,Alpine,54,closing,HARD,3,87.823,-0.098,9,0.021,13,1.792,False,0.72
+2026-22-losail,GAS,Alpine,55,closing,HARD,3,88.391,0.551,13,0.193,14,2.476,False,0.72
+2026-22-losail,GAS,Alpine,56,closing,HARD,3,87.489,0.169,10,0.207,15,2.129,False,0.72
+2026-22-losail,HAD,Red Bull Racing,1,opening,MEDIUM,1,91.74,-4.836,4,-4.836,1,-4.801,False,0.72
+2026-22-losail,HAD,Red Bull Racing,2,opening,MEDIUM,1,89.165,-1.724,4,-3.28,2,-1.654,False,0.72
+2026-22-losail,HAD,Red Bull Racing,3,opening,MEDIUM,1,88.634,-1.729,4,-2.763,3,-1.624,False,0.72
+2026-22-losail,HAD,Red Bull Racing,4,opening,MEDIUM,1,88.982,-1.168,6,-1.54,4,-1.028,False,0.72
+2026-22-losail,HAD,Red Bull Racing,5,opening,MEDIUM,1,89.135,-1.215,6,-1.371,5,-1.04,False,0.72
+2026-22-losail,HAD,Red Bull Racing,6,opening,MEDIUM,1,90.651,0.09,13,-0.764,6,0.3,False,0.72
+2026-22-losail,HAD,Red Bull Racing,7,opening,MEDIUM,1,89.684,-0.661,7,-0.595,7,-0.416,False,0.72
+2026-22-losail,HAD,Red Bull Racing,8,opening,MEDIUM,1,89.595,-0.962,5,-0.511,8,-0.682,False,0.72
+2026-22-losail,HAD,Red Bull Racing,9,opening,MEDIUM,1,89.615,-1.146,5,-0.923,9,-0.831,False,0.72
+2026-22-losail,HAD,Red Bull Racing,10,opening,MEDIUM,1,89.748,-0.756,8,-0.955,10,-0.406,False,0.72
+2026-22-losail,HAD,Red Bull Racing,11,opening,MEDIUM,1,104.073,2.632,19,0.243,11,3.017,False,0.72
+2026-22-losail,HAD,Red Bull Racing,12,middle,HARD,2,123.886,33.001,21,11.626,1,33.421,False,0.72
+2026-22-losail,HAD,Red Bull Racing,13,middle,HARD,2,87.207,-2.696,1,10.979,2,-2.241,False,0.72
+2026-22-losail,HAD,Red Bull Racing,14,middle,HARD,2,88.92,-0.905,5,9.8,3,-0.415,False,0.72
+2026-22-losail,HAD,Red Bull Racing,15,middle,HARD,2,87.835,-1.927,4,-1.843,4,-1.402,False,0.72
+2026-22-losail,HAD,Red Bull Racing,16,middle,HARD,2,89.662,-1.222,8,-1.352,5,-0.662,False,0.72
+2026-22-losail,HAD,Red Bull Racing,17,middle,HARD,2,88.118,-1.632,6,-1.594,6,-1.037,False,0.72
+2026-22-losail,HAD,Red Bull Racing,18,middle,HARD,2,87.954,-1.388,6,-1.414,7,-0.758,False,0.72
+2026-22-losail,HAD,Red Bull Racing,19,middle,HARD,2,88.157,-1.342,7,-1.454,8,-0.677,False,0.72
+2026-22-losail,HAD,Red Bull Racing,20,middle,HARD,2,88.253,-1.227,7,-1.319,9,-0.527,False,0.72
+2026-22-losail,HAD,Red Bull Racing,21,middle,HARD,2,88.808,-0.708,7,-1.092,10,0.027,False,0.72
+2026-22-losail,HAD,Red Bull Racing,23,middle,HARD,2,88.787,-0.646,6,-0.86,12,0.159,False,0.72
+2026-22-losail,HAD,Red Bull Racing,24,middle,HARD,2,88.765,-0.627,7,-0.66,13,0.213,False,0.72
+2026-22-losail,HAD,Red Bull Racing,25,middle,HARD,2,88.918,-0.602,7,-0.625,14,0.273,False,0.72
+2026-22-losail,HAD,Red Bull Racing,26,middle,HARD,2,89.201,-0.093,9,-0.441,15,0.817,False,0.72
+2026-22-losail,HAD,Red Bull Racing,27,middle,HARD,2,89.44,0.012,11,-0.228,16,0.957,False,0.72
+2026-22-losail,HAD,Red Bull Racing,28,middle,HARD,2,88.328,-1.01,4,-0.364,17,-0.03,False,0.72
+2026-22-losail,HAD,Red Bull Racing,29,middle,HARD,2,88.084,-1.158,3,-0.719,18,-0.143,False,0.72
+2026-22-losail,HAD,Red Bull Racing,30,middle,HARD,2,88.037,-1.365,3,-1.178,19,-0.315,False,0.72
+2026-22-losail,HAD,Red Bull Racing,31,middle,HARD,2,93.347,1.955,14,-0.189,20,3.04,False,0.72
+2026-22-losail,HAD,Red Bull Racing,32,middle,HARD,3,112.717,23.228,19,7.939,1,24.348,False,0.72
+2026-22-losail,HAD,Red Bull Racing,33,middle,HARD,3,87.468,-1.449,3,7.911,2,-0.294,False,0.72
+2026-22-losail,HAD,Red Bull Racing,34,middle,HARD,3,86.623,-2.297,1,6.494,3,-1.107,False,0.72
+2026-22-losail,HAD,Red Bull Racing,35,middle,HARD,3,86.932,-1.478,2,-1.741,4,-0.253,False,0.72
+2026-22-losail,HAD,Red Bull Racing,36,middle,HARD,3,86.92,-1.372,2,-1.716,5,-0.112,False,0.72
+2026-22-losail,HAD,Red Bull Racing,37,middle,HARD,3,87.107,-1.46,4,-1.437,6,-0.165,False,0.72
+2026-22-losail,HAD,Red Bull Racing,38,middle,HARD,3,87.666,-0.833,6,-1.222,7,0.497,False,0.72
+2026-22-losail,HAD,Red Bull Racing,39,middle,HARD,3,86.887,-1.467,5,-1.253,8,-0.102,False,0.72
+2026-22-losail,HAD,Red Bull Racing,40,middle,HARD,3,86.989,-0.98,6,-1.093,9,0.42,False,0.72
+2026-22-losail,HAD,Red Bull Racing,41,middle,HARD,3,87.292,-0.659,8,-1.035,10,0.776,False,0.72
+2026-22-losail,HAD,Red Bull Racing,42,middle,HARD,3,86.969,-1.367,5,-1.002,11,0.103,False,0.72
+2026-22-losail,HAD,Red Bull Racing,43,middle,HARD,3,87.197,-0.523,5,-0.849,12,0.982,False,0.72
+2026-22-losail,HAD,Red Bull Racing,44,closing,HARD,3,87.239,-0.495,7,-0.795,13,1.045,False,0.72
+2026-22-losail,HAD,Red Bull Racing,45,closing,HARD,3,86.972,-0.941,3,-0.653,14,0.634,False,0.72
+2026-22-losail,HAD,Red Bull Racing,46,closing,HARD,3,87.099,-1.049,3,-0.828,15,0.561,True,0.72
+2026-22-losail,HAD,Red Bull Racing,47,closing,HARD,3,87.225,-1.027,3,-1.006,16,0.618,False,0.72
+2026-22-losail,HAD,Red Bull Racing,48,closing,HARD,3,87.396,-0.177,6,-0.751,17,1.503,False,0.72
+2026-22-losail,HAD,Red Bull Racing,49,closing,HARD,3,87.141,-0.849,4,-0.685,18,0.866,False,0.72
+2026-22-losail,HAD,Red Bull Racing,50,closing,HARD,3,86.803,-1.251,2,-0.759,19,0.499,False,0.72
+2026-22-losail,HAD,Red Bull Racing,51,closing,HARD,3,86.615,-1.375,2,-1.158,20,0.41,False,0.72
+2026-22-losail,HAD,Red Bull Racing,52,closing,HARD,3,86.673,-1.127,2,-1.251,21,0.693,False,0.72
+2026-22-losail,HAD,Red Bull Racing,53,closing,HARD,3,86.406,-1.594,2,-1.365,22,0.261,False,0.72
+2026-22-losail,HAD,Red Bull Racing,54,closing,HARD,3,86.734,-1.187,3,-1.302,23,0.703,False,0.72
+2026-22-losail,HAD,Red Bull Racing,55,closing,HARD,3,86.459,-1.381,1,-1.387,24,0.544,False,0.72
+2026-22-losail,HAD,Red Bull Racing,56,closing,HARD,3,86.686,-0.634,3,-1.067,25,1.326,False,0.72
+2026-22-losail,HAD,Red Bull Racing,57,closing,HARD,3,86.602,-0.367,3,-0.794,26,1.628,False,0.72
+2026-22-losail,HAM,Ferrari,1,opening,MEDIUM,1,93.576,-3.0,7,-3.0,1,-2.965,False,0.72
+2026-22-losail,HAM,Ferrari,2,opening,MEDIUM,1,89.589,-1.3,7,-2.15,2,-1.23,False,0.72
+2026-22-losail,HAM,Ferrari,3,opening,MEDIUM,1,89.222,-1.141,8,-1.814,3,-1.036,False,0.72
+2026-22-losail,HAM,Ferrari,4,opening,MEDIUM,1,88.926,-1.224,2,-1.222,4,-1.084,False,0.72
+2026-22-losail,HAM,Ferrari,5,opening,MEDIUM,1,89.0,-1.35,5,-1.238,5,-1.175,False,0.72
+2026-22-losail,HAM,Ferrari,6,opening,MEDIUM,1,89.156,-1.405,6,-1.326,6,-1.195,False,0.72
+2026-22-losail,HAM,Ferrari,7,opening,MEDIUM,1,89.671,-0.674,6,-1.143,7,-0.429,False,0.72
+2026-22-losail,HAM,Ferrari,8,opening,MEDIUM,1,89.606,-0.951,6,-1.01,8,-0.671,False,0.72
+2026-22-losail,HAM,Ferrari,9,opening,MEDIUM,1,89.887,-0.874,8,-0.833,9,-0.559,False,0.72
+2026-22-losail,HAM,Ferrari,10,opening,MEDIUM,1,89.604,-0.9,7,-0.908,10,-0.55,False,0.72
+2026-22-losail,HAM,Ferrari,11,opening,MEDIUM,1,103.757,2.316,18,0.181,11,2.701,False,0.72
+2026-22-losail,HAM,Ferrari,12,middle,MEDIUM,1,90.497,-0.388,5,0.343,12,0.032,False,0.72
+2026-22-losail,HAM,Ferrari,13,middle,MEDIUM,1,89.194,-0.709,8,0.406,13,-0.254,False,0.72
+2026-22-losail,HAM,Ferrari,14,middle,MEDIUM,1,88.998,-0.827,6,-0.641,14,-0.337,False,0.72
+2026-22-losail,HAM,Ferrari,15,middle,MEDIUM,1,88.855,-0.907,7,-0.814,15,-0.382,False,0.72
+2026-22-losail,HAM,Ferrari,16,middle,MEDIUM,1,93.326,2.441,17,0.236,16,3.001,False,0.72
+2026-22-losail,HAM,Ferrari,17,middle,HARD,2,110.525,20.775,18,7.437,1,21.37,False,0.72
+2026-22-losail,HAM,Ferrari,18,middle,HARD,2,87.76,-1.581,4,7.212,2,-0.951,False,0.72
+2026-22-losail,HAM,Ferrari,19,middle,HARD,2,87.787,-1.712,5,5.828,3,-1.047,False,0.72
+2026-22-losail,HAM,Ferrari,20,middle,HARD,2,87.806,-1.674,3,-1.655,4,-0.974,False,0.72
+2026-22-losail,HAM,Ferrari,21,middle,HARD,2,89.135,-0.381,8,-1.255,5,0.354,False,0.72
+2026-22-losail,HAM,Ferrari,23,middle,HARD,2,88.815,-0.618,7,-0.891,7,0.187,False,0.72
+2026-22-losail,HAM,Ferrari,24,middle,HARD,2,88.177,-1.215,2,-0.738,8,-0.375,False,0.72
+2026-22-losail,HAM,Ferrari,25,middle,HARD,2,87.968,-1.552,2,-1.128,9,-0.677,False,0.72
+2026-22-losail,HAM,Ferrari,26,middle,HARD,2,87.965,-1.329,2,-1.365,10,-0.419,False,0.72
+2026-22-losail,HAM,Ferrari,27,middle,HARD,2,88.121,-1.307,3,-1.396,11,-0.362,False,0.72
+2026-22-losail,HAM,Ferrari,28,middle,HARD,2,88.457,-0.881,5,-1.172,12,0.099,False,0.72
+2026-22-losail,HAM,Ferrari,29,middle,HARD,2,88.134,-1.108,4,-1.099,13,-0.093,False,0.72
+2026-22-losail,HAM,Ferrari,30,middle,HARD,2,87.614,-1.788,1,-1.259,14,-0.738,False,0.72
+2026-22-losail,HAM,Ferrari,31,middle,HARD,2,88.148,-3.244,3,-2.047,15,-2.159,False,0.72
+2026-22-losail,HAM,Ferrari,32,middle,HARD,2,87.705,-1.784,3,-2.272,16,-0.664,False,0.72
+2026-22-losail,HAM,Ferrari,33,middle,HARD,2,87.902,-1.015,8,-2.014,17,0.14,False,0.72
+2026-22-losail,HAM,Ferrari,34,middle,HARD,2,87.851,-1.069,6,-1.289,18,0.121,False,0.72
+2026-22-losail,HAM,Ferrari,35,middle,HARD,2,87.86,-0.55,6,-0.878,19,0.675,False,0.72
+2026-22-losail,HAM,Ferrari,36,middle,HARD,2,88.105,-0.187,7,-0.602,20,1.073,False,0.72
+2026-22-losail,HAM,Ferrari,37,middle,HARD,2,93.281,4.714,17,1.326,21,6.009,False,0.72
+2026-22-losail,HAM,Ferrari,38,middle,HARD,3,110.283,21.784,18,8.77,1,23.114,False,0.72
+2026-22-losail,HAM,Ferrari,39,middle,HARD,3,86.788,-1.566,2,8.311,2,-0.201,False,0.72
+2026-22-losail,HAM,Ferrari,40,middle,HARD,3,87.102,-0.867,7,6.45,3,0.533,False,0.72
+2026-22-losail,HAM,Ferrari,41,middle,HARD,3,86.822,-1.129,3,-1.187,4,0.306,False,0.72
+2026-22-losail,HAM,Ferrari,42,middle,HARD,3,86.693,-1.642,3,-1.213,5,-0.172,False,0.72
+2026-22-losail,HAM,Ferrari,43,middle,HARD,3,86.989,-0.731,3,-1.167,6,0.774,False,0.72
+2026-22-losail,HAM,Ferrari,44,closing,HARD,3,86.995,-0.739,3,-1.037,7,0.801,False,0.72
+2026-22-losail,HAM,Ferrari,45,closing,HARD,3,87.111,-0.802,4,-0.757,8,0.773,False,0.72
+2026-22-losail,HAM,Ferrari,46,closing,HARD,3,87.242,-0.906,4,-0.815,9,0.704,False,0.72
+2026-22-losail,HAM,Ferrari,47,closing,HARD,3,87.381,-0.871,5,-0.86,10,0.774,False,0.72
+2026-22-losail,HAM,Ferrari,48,closing,HARD,3,87.554,-0.019,9,-0.599,11,1.661,False,0.72
+2026-22-losail,HAM,Ferrari,49,closing,HARD,3,87.33,-0.66,5,-0.517,12,1.055,False,0.72
+2026-22-losail,HAM,Ferrari,50,closing,HARD,3,87.401,-0.653,7,-0.444,13,1.097,False,0.72
+2026-22-losail,HAM,Ferrari,51,closing,HARD,3,87.161,-0.829,5,-0.714,14,0.956,False,0.72
+2026-22-losail,HAM,Ferrari,52,closing,HARD,3,87.166,-0.634,7,-0.705,15,1.186,False,0.72
+2026-22-losail,HAM,Ferrari,53,closing,HARD,3,87.199,-0.801,6,-0.755,16,1.054,False,0.72
+2026-22-losail,HAM,Ferrari,54,closing,HARD,3,87.065,-0.856,7,-0.764,17,1.034,False,0.72
+2026-22-losail,HAM,Ferrari,55,closing,HARD,3,87.33,-0.51,7,-0.722,18,1.415,False,0.72
+2026-22-losail,HAM,Ferrari,56,closing,HARD,3,87.208,-0.112,6,-0.493,19,1.848,False,0.72
+2026-22-losail,HAM,Ferrari,57,closing,HARD,3,87.285,0.316,6,-0.102,20,2.311,False,0.72
+2026-22-losail,HUL,Audi,1,opening,MEDIUM,1,97.936,1.36,14,1.36,1,1.395,False,0.72
+2026-22-losail,HUL,Audi,2,opening,MEDIUM,1,91.983,1.094,13,1.227,2,1.164,False,0.72
+2026-22-losail,HUL,Audi,3,opening,MEDIUM,1,90.712,0.349,14,0.934,3,0.454,False,0.72
+2026-22-losail,HUL,Audi,4,opening,MEDIUM,1,90.539,0.389,14,0.611,4,0.529,False,0.72
+2026-22-losail,HUL,Audi,5,opening,MEDIUM,1,91.109,0.759,16,0.499,5,0.934,False,0.72
+2026-22-losail,HUL,Audi,6,opening,MEDIUM,1,90.622,0.061,12,0.403,6,0.271,False,0.72
+2026-22-losail,HUL,Audi,7,opening,MEDIUM,1,90.956,0.611,15,0.477,7,0.856,False,0.72
+2026-22-losail,HUL,Audi,8,opening,MEDIUM,1,91.102,0.545,14,0.406,8,0.825,False,0.72
+2026-22-losail,HUL,Audi,9,opening,MEDIUM,1,90.831,0.07,13,0.409,9,0.385,False,0.72
+2026-22-losail,HUL,Audi,10,opening,MEDIUM,1,95.593,5.089,19,1.901,10,5.439,False,0.72
+2026-22-losail,HUL,Audi,11,opening,HARD,2,122.316,20.875,21,8.678,1,21.26,False,0.72
+2026-22-losail,HUL,Audi,12,middle,HARD,2,88.902,-1.983,2,7.994,2,-1.563,False,0.72
+2026-22-losail,HUL,Audi,13,middle,HARD,2,88.875,-1.028,6,5.955,3,-0.573,False,0.72
+2026-22-losail,HUL,Audi,14,middle,HARD,2,90.393,0.568,12,-0.814,4,1.058,False,0.72
+2026-22-losail,HUL,Audi,15,middle,HARD,2,89.364,-0.398,9,-0.286,5,0.127,False,0.72
+2026-22-losail,HUL,Audi,16,middle,HARD,2,89.24,-1.645,6,-0.492,6,-1.085,False,0.72
+2026-22-losail,HUL,Audi,17,middle,HARD,2,89.502,-0.248,9,-0.763,7,0.347,False,0.72
+2026-22-losail,HUL,Audi,18,middle,HARD,2,89.452,0.111,13,-0.594,8,0.741,False,0.72
+2026-22-losail,HUL,Audi,19,middle,HARD,2,89.671,0.172,13,0.012,9,0.837,False,0.72
+2026-22-losail,HUL,Audi,20,middle,HARD,2,89.641,0.162,13,0.148,10,0.862,False,0.72
+2026-22-losail,HUL,Audi,21,middle,HARD,2,89.65,0.134,14,0.156,11,0.869,False,0.72
+2026-22-losail,HUL,Audi,23,middle,HARD,2,89.362,-0.071,9,0.075,13,0.734,False,0.72
+2026-22-losail,HUL,Audi,24,middle,HARD,2,89.211,-0.181,10,-0.039,14,0.659,False,0.72
+2026-22-losail,HUL,Audi,25,middle,HARD,2,89.213,-0.307,9,-0.186,15,0.568,False,0.72
+2026-22-losail,HUL,Audi,26,middle,HARD,2,89.805,0.511,14,0.008,16,1.421,False,0.72
+2026-22-losail,HUL,Audi,27,middle,HARD,2,89.615,0.187,12,0.13,17,1.132,False,0.72
+2026-22-losail,HUL,Audi,28,middle,HARD,2,89.567,0.229,12,0.309,18,1.209,False,0.72
+2026-22-losail,HUL,Audi,29,middle,HARD,2,89.242,0.0,10,0.139,19,1.015,False,0.72
+2026-22-losail,HUL,Audi,30,middle,HARD,2,89.434,0.032,11,0.087,20,1.082,False,0.72
+2026-22-losail,HUL,Audi,31,middle,HARD,2,89.547,-1.845,8,-0.604,21,-0.76,False,0.72
+2026-22-losail,HUL,Audi,32,middle,HARD,2,88.919,-0.57,8,-0.794,22,0.55,False,0.72
+2026-22-losail,HUL,Audi,33,middle,HARD,2,89.583,0.666,14,-0.583,23,1.821,False,0.72
+2026-22-losail,HUL,Audi,34,middle,HARD,2,89.302,0.382,12,0.159,24,1.572,False,0.72
+2026-22-losail,HUL,Audi,35,middle,HARD,2,88.584,0.174,10,0.407,25,1.399,False,0.72
+2026-22-losail,HUL,Audi,36,middle,HARD,2,88.48,0.188,11,0.248,26,1.448,False,0.72
+2026-22-losail,HUL,Audi,37,middle,HARD,2,93.206,4.639,16,1.667,27,5.934,False,0.72
+2026-22-losail,HUL,Audi,38,middle,MEDIUM,3,109.806,21.307,17,8.711,1,22.637,False,0.72
+2026-22-losail,HUL,Audi,39,middle,MEDIUM,3,87.533,-0.821,8,8.375,2,0.544,False,0.72
+2026-22-losail,HUL,Audi,40,middle,MEDIUM,3,87.656,-0.313,9,6.724,3,1.087,False,0.72
+2026-22-losail,HUL,Audi,41,middle,MEDIUM,3,87.621,-0.33,9,-0.488,4,1.105,False,0.72
+2026-22-losail,HUL,Audi,42,middle,MEDIUM,3,89.855,1.52,15,0.292,5,2.99,False,0.72
+2026-22-losail,HUL,Audi,43,middle,MEDIUM,3,88.004,0.284,10,0.491,6,1.789,False,0.72
+2026-22-losail,HUL,Audi,44,closing,MEDIUM,3,88.094,0.36,10,0.721,7,1.9,False,0.72
+2026-22-losail,HUL,Audi,45,closing,MEDIUM,3,88.402,0.489,11,0.378,8,2.064,False,0.72
+2026-22-losail,HUL,Audi,46,closing,MEDIUM,3,88.668,0.52,11,0.457,9,2.13,True,0.72
+2026-22-losail,HUL,Audi,47,closing,MEDIUM,3,88.378,0.126,10,0.378,10,1.771,False,0.72
+2026-22-losail,HUL,Audi,48,closing,MEDIUM,3,88.373,0.8,14,0.482,11,2.48,False,0.72
+2026-22-losail,HUL,Audi,49,closing,MEDIUM,3,88.472,0.482,14,0.469,12,2.197,False,0.72
+2026-22-losail,HUL,Audi,50,closing,MEDIUM,3,88.677,0.623,13,0.635,13,2.373,False,0.72
+2026-22-losail,HUL,Audi,51,closing,MEDIUM,3,88.252,0.262,11,0.456,14,2.047,False,0.72
+2026-22-losail,HUL,Audi,52,closing,MEDIUM,3,88.336,0.536,12,0.474,15,2.356,False,0.72
+2026-22-losail,HUL,Audi,53,closing,MEDIUM,3,88.404,0.404,13,0.401,16,2.259,False,0.72
+2026-22-losail,HUL,Audi,54,closing,MEDIUM,3,88.373,0.452,14,0.464,17,2.342,False,0.72
+2026-22-losail,HUL,Audi,55,closing,MEDIUM,3,91.679,3.839,17,1.565,18,5.764,False,0.72
+2026-22-losail,HUL,Audi,56,closing,MEDIUM,3,89.891,2.571,15,2.287,19,4.531,False,0.72
+2026-22-losail,LAW,Racing Bulls,1,opening,MEDIUM,1,95.486,-1.09,9,-1.09,1,-1.055,False,0.72
+2026-22-losail,LAW,Racing Bulls,2,opening,MEDIUM,1,90.395,-0.494,9,-0.792,2,-0.424,False,0.72
+2026-22-losail,LAW,Racing Bulls,3,opening,MEDIUM,1,89.961,-0.402,9,-0.662,3,-0.297,False,0.72
+2026-22-losail,LAW,Racing Bulls,4,opening,MEDIUM,1,90.145,-0.005,10,-0.3,4,0.135,False,0.72
+2026-22-losail,LAW,Racing Bulls,5,opening,MEDIUM,1,90.091,-0.259,10,-0.222,5,-0.084,False,0.72
+2026-22-losail,LAW,Racing Bulls,6,opening,MEDIUM,1,89.892,-0.669,8,-0.311,6,-0.459,False,0.72
+2026-22-losail,LAW,Racing Bulls,7,opening,MEDIUM,1,90.058,-0.287,9,-0.405,7,-0.042,False,0.72
+2026-22-losail,LAW,Racing Bulls,8,opening,MEDIUM,1,90.258,-0.299,9,-0.418,8,-0.019,False,0.72
+2026-22-losail,LAW,Racing Bulls,9,opening,MEDIUM,1,90.479,-0.282,10,-0.289,9,0.033,False,0.72
+2026-22-losail,LAW,Racing Bulls,10,opening,MEDIUM,1,90.213,-0.291,9,-0.291,10,0.059,False,0.72
+2026-22-losail,LAW,Racing Bulls,11,opening,MEDIUM,1,100.829,-0.612,8,-0.395,11,-0.227,False,0.72
+2026-22-losail,LAW,Racing Bulls,12,middle,MEDIUM,1,90.58,-0.305,7,-0.403,12,0.115,False,0.72
+2026-22-losail,LAW,Racing Bulls,13,middle,MEDIUM,1,90.314,0.411,12,-0.169,13,0.866,False,0.72
+2026-22-losail,LAW,Racing Bulls,14,middle,MEDIUM,1,91.669,1.844,17,0.65,14,2.334,False,0.72
+2026-22-losail,LAW,Racing Bulls,15,middle,MEDIUM,1,90.865,1.103,15,1.119,15,1.628,False,0.72
+2026-22-losail,LAW,Racing Bulls,16,middle,MEDIUM,1,94.859,3.974,18,2.307,16,4.534,False,0.72
+2026-22-losail,LAW,Racing Bulls,17,middle,HARD,2,112.115,22.365,19,9.148,1,22.96,False,0.72
+2026-22-losail,LAW,Racing Bulls,18,middle,HARD,2,88.77,-0.572,9,8.589,2,0.058,False,0.72
+2026-22-losail,LAW,Racing Bulls,19,middle,HARD,2,89.072,-0.427,9,7.122,3,0.238,False,0.72
+2026-22-losail,LAW,Racing Bulls,20,middle,HARD,2,89.477,-0.002,10,-0.334,4,0.698,False,0.72
+2026-22-losail,LAW,Racing Bulls,21,middle,HARD,2,89.471,-0.045,9,-0.158,5,0.69,False,0.72
+2026-22-losail,LAW,Racing Bulls,23,middle,HARD,2,89.51,0.077,12,0.01,7,0.882,False,0.72
+2026-22-losail,LAW,Racing Bulls,24,middle,HARD,2,88.787,-0.605,8,-0.191,8,0.235,False,0.72
+2026-22-losail,LAW,Racing Bulls,25,middle,HARD,2,89.441,-0.079,10,-0.202,9,0.796,False,0.72
+2026-22-losail,LAW,Racing Bulls,26,middle,HARD,2,89.127,-0.167,8,-0.284,10,0.743,False,0.72
+2026-22-losail,LAW,Racing Bulls,27,middle,HARD,2,89.307,-0.121,8,-0.122,11,0.824,False,0.72
+2026-22-losail,LAW,Racing Bulls,28,middle,HARD,2,89.074,-0.264,9,-0.184,12,0.716,False,0.72
+2026-22-losail,LAW,Racing Bulls,29,middle,HARD,2,89.319,0.077,11,-0.103,13,1.092,False,0.72
+2026-22-losail,LAW,Racing Bulls,30,middle,HARD,2,89.283,-0.119,9,-0.102,14,0.931,False,0.72
+2026-22-losail,LAW,Racing Bulls,31,middle,HARD,2,92.931,1.539,13,0.499,15,2.624,False,0.72
+2026-22-losail,LAW,Racing Bulls,32,middle,HARD,3,111.088,21.599,16,7.673,1,22.719,False,0.72
+2026-22-losail,LAW,Racing Bulls,33,middle,HARD,3,88.298,-0.619,9,7.506,2,0.536,False,0.72
+2026-22-losail,LAW,Racing Bulls,34,middle,HARD,3,88.38,-0.54,8,6.813,3,0.65,False,0.72
+2026-22-losail,LAW,Racing Bulls,35,middle,HARD,3,88.236,-0.174,9,-0.444,4,1.051,False,0.72
+2026-22-losail,LAW,Racing Bulls,36,middle,HARD,3,88.161,-0.131,8,-0.282,5,1.129,False,0.72
+2026-22-losail,LAW,Racing Bulls,37,middle,HARD,3,88.594,0.026,10,-0.093,6,1.321,False,0.72
+2026-22-losail,LAW,Racing Bulls,38,middle,HARD,3,88.051,-0.448,7,-0.184,7,0.882,False,0.72
+2026-22-losail,LAW,Racing Bulls,39,middle,HARD,3,88.296,-0.058,9,-0.16,8,1.307,False,0.72
+2026-22-losail,LAW,Racing Bulls,40,middle,HARD,3,88.424,0.455,11,-0.017,9,1.855,False,0.72
+2026-22-losail,LAW,Racing Bulls,41,middle,HARD,3,88.508,0.557,13,0.318,10,1.992,False,0.72
+2026-22-losail,LAW,Racing Bulls,42,middle,HARD,3,88.307,-0.028,9,0.328,11,1.442,False,0.72
+2026-22-losail,LAW,Racing Bulls,43,middle,HARD,3,88.457,0.737,11,0.422,12,2.242,False,0.72
+2026-22-losail,LAW,Racing Bulls,44,closing,HARD,3,88.352,0.618,11,0.442,13,2.158,False,0.72
+2026-22-losail,LAW,Racing Bulls,45,closing,HARD,3,89.786,1.873,16,1.076,14,3.448,False,0.72
+2026-22-losail,LAW,Racing Bulls,46,closing,HARD,3,88.934,0.786,13,1.093,15,2.396,True,0.72
+2026-22-losail,LAW,Racing Bulls,47,closing,HARD,3,88.384,0.132,12,0.93,16,1.777,False,0.72
+2026-22-losail,LAW,Racing Bulls,48,closing,HARD,3,88.172,0.599,11,0.506,17,2.279,False,0.72
+2026-22-losail,LAW,Racing Bulls,49,closing,HARD,3,88.303,0.313,12,0.348,18,2.028,False,0.72
+2026-22-losail,LAW,Racing Bulls,50,closing,HARD,3,88.328,0.274,11,0.395,19,2.024,False,0.72
+2026-22-losail,LAW,Racing Bulls,51,closing,HARD,3,88.009,0.019,10,0.202,20,1.804,False,0.72
+2026-22-losail,LAW,Racing Bulls,52,closing,HARD,3,87.765,-0.035,9,0.086,21,1.785,False,0.72
+2026-22-losail,LAW,Racing Bulls,53,closing,HARD,3,87.938,-0.062,9,-0.026,22,1.793,False,0.72
+2026-22-losail,LAW,Racing Bulls,54,closing,HARD,3,88.064,0.143,11,0.015,23,2.033,False,0.72
+2026-22-losail,LAW,Racing Bulls,55,closing,HARD,3,87.84,0.0,9,0.027,24,1.925,False,0.72
+2026-22-losail,LAW,Racing Bulls,56,closing,HARD,3,87.296,-0.024,7,0.04,25,1.936,False,0.72
+2026-22-losail,LEC,Ferrari,1,opening,MEDIUM,1,94.643,-1.933,8,-1.933,1,-1.898,False,0.72
+2026-22-losail,LEC,Ferrari,2,opening,MEDIUM,1,89.781,-1.108,8,-1.52,2,-1.038,False,0.72
+2026-22-losail,LEC,Ferrari,3,opening,MEDIUM,1,89.08,-1.283,7,-1.441,3,-1.178,False,0.72
+2026-22-losail,LEC,Ferrari,4,opening,MEDIUM,1,88.732,-1.418,1,-1.27,4,-1.278,False,0.72
+2026-22-losail,LEC,Ferrari,5,opening,MEDIUM,1,89.205,-1.145,8,-1.282,5,-0.97,False,0.72
+2026-22-losail,LEC,Ferrari,6,opening,MEDIUM,1,89.13,-1.431,5,-1.331,6,-1.221,False,0.72
+2026-22-losail,LEC,Ferrari,7,opening,MEDIUM,1,89.448,-0.897,5,-1.158,7,-0.652,False,0.72
+2026-22-losail,LEC,Ferrari,8,opening,MEDIUM,1,89.802,-0.755,8,-1.028,8,-0.475,False,0.72
+2026-22-losail,LEC,Ferrari,9,opening,MEDIUM,1,89.651,-1.11,6,-0.921,9,-0.795,False,0.72
+2026-22-losail,LEC,Ferrari,10,opening,MEDIUM,1,89.586,-0.918,6,-0.928,10,-0.568,False,0.72
+2026-22-losail,LEC,Ferrari,11,opening,MEDIUM,1,103.551,2.11,17,0.027,11,2.495,False,0.72
+2026-22-losail,LEC,Ferrari,12,middle,MEDIUM,1,88.503,-2.382,1,-0.397,12,-1.962,False,0.72
+2026-22-losail,LEC,Ferrari,13,middle,MEDIUM,1,88.878,-1.025,7,-0.432,13,-0.57,False,0.72
+2026-22-losail,LEC,Ferrari,14,middle,MEDIUM,1,89.693,-0.132,9,-1.18,14,0.358,False,0.72
+2026-22-losail,LEC,Ferrari,15,middle,MEDIUM,1,93.248,3.486,19,0.776,15,4.011,False,0.72
+2026-22-losail,LEC,Ferrari,16,middle,HARD,2,121.188,30.303,20,11.219,1,30.863,False,0.72
+2026-22-losail,LEC,Ferrari,17,middle,HARD,2,88.34,-1.41,7,10.793,2,-0.815,False,0.72
+2026-22-losail,LEC,Ferrari,18,middle,HARD,2,88.591,-0.751,8,9.381,3,-0.121,False,0.72
+2026-22-losail,LEC,Ferrari,19,middle,HARD,2,87.7,-1.799,3,-1.32,4,-1.134,False,0.72
+2026-22-losail,LEC,Ferrari,20,middle,HARD,2,87.805,-1.674,2,-1.408,5,-0.974,False,0.72
+2026-22-losail,LEC,Ferrari,21,middle,HARD,2,88.103,-1.413,3,-1.629,6,-0.678,False,0.72
+2026-22-losail,LEC,Ferrari,23,middle,HARD,2,88.191,-1.242,2,-1.443,8,-0.437,False,0.72
+2026-22-losail,LEC,Ferrari,24,middle,HARD,2,88.257,-1.135,3,-1.263,9,-0.295,False,0.72
+2026-22-losail,LEC,Ferrari,25,middle,HARD,2,88.177,-1.343,3,-1.24,10,-0.468,False,0.72
+2026-22-losail,LEC,Ferrari,26,middle,HARD,2,88.453,-0.841,4,-1.106,11,0.069,False,0.72
+2026-22-losail,LEC,Ferrari,27,middle,HARD,2,88.609,-0.819,7,-1.001,12,0.126,False,0.72
+2026-22-losail,LEC,Ferrari,28,middle,HARD,2,88.737,-0.601,8,-0.754,13,0.379,False,0.72
+2026-22-losail,LEC,Ferrari,29,middle,HARD,2,88.029,-1.213,2,-0.878,14,-0.198,False,0.72
+2026-22-losail,LEC,Ferrari,30,middle,HARD,2,92.739,3.337,17,0.508,15,4.387,False,0.72
+2026-22-losail,LEC,Ferrari,31,middle,HARD,3,109.551,18.159,17,6.761,1,19.244,False,0.72
+2026-22-losail,LEC,Ferrari,32,middle,HARD,3,88.631,-0.858,7,6.879,2,0.262,False,0.72
+2026-22-losail,LEC,Ferrari,33,middle,HARD,3,87.324,-1.593,2,5.236,3,-0.438,False,0.72
+2026-22-losail,LEC,Ferrari,34,middle,HARD,3,87.002,-1.918,3,-1.456,4,-0.728,False,0.72
+2026-22-losail,LEC,Ferrari,35,middle,HARD,3,87.075,-1.335,3,-1.615,5,-0.11,False,0.72
+2026-22-losail,LEC,Ferrari,36,middle,HARD,3,86.985,-1.307,3,-1.52,6,-0.047,False,0.72
+2026-22-losail,LEC,Ferrari,37,middle,HARD,3,87.228,-1.34,6,-1.327,7,-0.045,False,0.72
+2026-22-losail,LEC,Ferrari,38,middle,HARD,3,87.247,-1.252,4,-1.299,8,0.078,False,0.72
+2026-22-losail,LEC,Ferrari,39,middle,HARD,3,86.871,-1.483,3,-1.358,9,-0.118,False,0.72
+2026-22-losail,LEC,Ferrari,40,middle,HARD,3,86.864,-1.105,3,-1.28,10,0.295,False,0.72
+2026-22-losail,LEC,Ferrari,41,middle,HARD,3,86.969,-0.982,5,-1.19,11,0.453,False,0.72
+2026-22-losail,LEC,Ferrari,42,middle,HARD,3,86.871,-1.465,4,-1.184,12,0.005,False,0.72
+2026-22-losail,LEC,Ferrari,43,middle,HARD,3,87.335,-0.385,7,-0.944,13,1.12,False,0.72
+2026-22-losail,LEC,Ferrari,44,closing,HARD,3,87.002,-0.732,4,-0.86,14,0.808,False,0.72
+2026-22-losail,LEC,Ferrari,45,closing,HARD,3,86.772,-1.141,2,-0.753,15,0.434,False,0.72
+2026-22-losail,LEC,Ferrari,46,closing,HARD,3,87.077,-1.071,2,-0.981,16,0.539,False,0.72
+2026-22-losail,LEC,Ferrari,47,closing,HARD,3,87.203,-1.049,2,-1.087,17,0.596,False,0.72
+2026-22-losail,LEC,Ferrari,48,closing,HARD,3,87.061,-0.512,4,-0.877,18,1.168,False,0.72
+2026-22-losail,LEC,Ferrari,49,closing,HARD,3,86.916,-1.074,2,-0.879,19,0.641,False,0.72
+2026-22-losail,LEC,Ferrari,50,closing,HARD,3,86.893,-1.161,3,-0.916,20,0.589,False,0.72
+2026-22-losail,LEC,Ferrari,51,closing,HARD,3,86.676,-1.314,3,-1.183,21,0.471,False,0.72
+2026-22-losail,LEC,Ferrari,52,closing,HARD,3,86.471,-1.329,1,-1.268,22,0.491,False,0.72
+2026-22-losail,LEC,Ferrari,53,closing,HARD,3,86.513,-1.487,3,-1.377,23,0.368,False,0.72
+2026-22-losail,LEC,Ferrari,54,closing,HARD,3,86.815,-1.106,5,-1.307,24,0.784,False,0.72
+2026-22-losail,LEC,Ferrari,55,closing,HARD,3,87.029,-0.811,6,-1.135,25,1.114,False,0.72
+2026-22-losail,LEC,Ferrari,56,closing,HARD,3,87.32,0.0,8,-0.639,26,1.96,False,0.72
+2026-22-losail,LEC,Ferrari,57,closing,HARD,3,87.201,0.232,5,-0.193,27,2.227,False,0.72
+2026-22-losail,LIN,Racing Bulls,1,opening,MEDIUM,1,101.727,5.151,21,5.151,1,5.186,False,0.72
+2026-22-losail,LIN,Racing Bulls,2,opening,MEDIUM,1,92.379,1.49,21,3.321,2,1.56,False,0.72
+2026-22-losail,LIN,Racing Bulls,3,opening,MEDIUM,1,91.737,1.374,17,2.672,3,1.479,False,0.72
+2026-22-losail,LIN,Racing Bulls,4,opening,MEDIUM,1,91.244,1.094,18,1.319,4,1.234,False,0.72
+2026-22-losail,LIN,Racing Bulls,5,opening,MEDIUM,1,91.066,0.716,15,1.061,5,0.891,False,0.72
+2026-22-losail,LIN,Racing Bulls,6,opening,MEDIUM,1,90.561,0.0,11,0.603,6,0.21,False,0.72
+2026-22-losail,LIN,Racing Bulls,7,opening,MEDIUM,1,90.789,0.444,13,0.387,7,0.689,False,0.72
+2026-22-losail,LIN,Racing Bulls,8,opening,MEDIUM,1,91.3,0.743,16,0.396,8,1.023,False,0.72
+2026-22-losail,LIN,Racing Bulls,9,opening,MEDIUM,1,91.368,0.607,14,0.598,9,0.922,False,0.72
+2026-22-losail,LIN,Racing Bulls,10,opening,MEDIUM,1,91.284,0.78,13,0.71,10,1.13,False,0.72
+2026-22-losail,LIN,Racing Bulls,11,opening,MEDIUM,1,101.598,0.157,12,0.515,11,0.542,False,0.72
+2026-22-losail,LIN,Racing Bulls,12,middle,MEDIUM,1,103.07,12.185,14,4.374,12,12.605,False,0.72
+2026-22-losail,LIN,Racing Bulls,13,middle,,,,,,6.171,,,False,0.35
+2026-22-losail,NOR,McLaren,1,opening,MEDIUM,1,93.242,-3.334,6,-3.334,1,-3.299,False,0.72
+2026-22-losail,NOR,McLaren,2,opening,MEDIUM,1,89.212,-1.677,5,-2.505,2,-1.607,False,0.72
+2026-22-losail,NOR,McLaren,3,opening,MEDIUM,1,88.865,-1.498,6,-2.17,3,-1.393,False,0.72
+2026-22-losail,NOR,McLaren,4,opening,MEDIUM,1,88.931,-1.219,3,-1.465,4,-1.079,False,0.72
+2026-22-losail,NOR,McLaren,5,opening,MEDIUM,1,88.991,-1.359,4,-1.359,5,-1.184,False,0.72
+2026-22-losail,NOR,McLaren,6,opening,MEDIUM,1,89.594,-0.967,7,-1.182,6,-0.757,False,0.72
+2026-22-losail,NOR,McLaren,7,opening,MEDIUM,1,89.726,-0.619,8,-0.982,7,-0.374,False,0.72
+2026-22-losail,NOR,McLaren,8,opening,MEDIUM,1,89.632,-0.925,7,-0.837,8,-0.645,False,0.72
+2026-22-losail,NOR,McLaren,9,opening,MEDIUM,1,89.707,-1.054,7,-0.866,9,-0.739,False,0.72
+2026-22-losail,NOR,McLaren,10,opening,MEDIUM,1,89.579,-0.925,5,-0.968,10,-0.575,False,0.72
+2026-22-losail,NOR,McLaren,11,opening,MEDIUM,1,101.441,0.0,11,-0.66,11,0.385,False,0.72
+2026-22-losail,NOR,McLaren,12,middle,HARD,2,110.452,19.567,15,6.214,1,19.987,False,0.72
+2026-22-losail,NOR,McLaren,13,middle,HARD,2,88.788,-1.115,5,6.151,2,-0.66,False,0.72
+2026-22-losail,NOR,McLaren,14,middle,HARD,2,87.704,-2.121,3,5.444,3,-1.631,False,0.72
+2026-22-losail,NOR,McLaren,15,middle,HARD,2,89.148,-0.614,8,-1.283,4,-0.089,False,0.72
+2026-22-losail,NOR,McLaren,16,middle,HARD,2,87.877,-3.008,4,-1.914,5,-2.448,False,0.72
+2026-22-losail,NOR,McLaren,17,middle,HARD,2,87.483,-2.267,2,-1.963,6,-1.672,False,0.72
+2026-22-losail,NOR,McLaren,18,middle,HARD,2,87.608,-1.733,2,-2.336,7,-1.103,False,0.72
+2026-22-losail,NOR,McLaren,19,middle,HARD,2,87.753,-1.746,4,-1.915,8,-1.081,False,0.72
+2026-22-losail,NOR,McLaren,20,middle,HARD,2,87.806,-1.674,3,-1.718,9,-0.974,False,0.72
+2026-22-losail,NOR,McLaren,21,middle,HARD,2,87.808,-1.708,2,-1.709,10,-0.973,False,0.72
+2026-22-losail,NOR,McLaren,22,middle,HARD,2,88.077,-1.496,1,-1.626,11,-0.726,False,0.72
+2026-22-losail,NOR,McLaren,23,middle,HARD,2,88.229,-1.204,3,-1.469,12,-0.399,False,0.72
+2026-22-losail,NOR,McLaren,24,middle,HARD,2,88.552,-0.84,5,-1.18,13,0.0,False,0.72
+2026-22-losail,NOR,McLaren,25,middle,HARD,2,88.731,-0.789,5,-0.944,14,0.086,False,0.72
+2026-22-losail,NOR,McLaren,26,middle,HARD,2,88.854,-0.44,6,-0.69,15,0.47,False,0.72
+2026-22-losail,NOR,McLaren,27,middle,HARD,2,88.468,-0.96,4,-0.73,16,-0.015,False,0.72
+2026-22-losail,NOR,McLaren,28,middle,HARD,2,88.649,-0.689,7,-0.696,17,0.291,False,0.72
+2026-22-losail,NOR,McLaren,29,middle,HARD,2,88.423,-0.819,7,-0.823,18,0.196,False,0.72
+2026-22-losail,NOR,McLaren,30,middle,HARD,2,88.395,-1.007,5,-0.838,19,0.043,False,0.72
+2026-22-losail,NOR,McLaren,31,middle,HARD,2,88.311,-3.081,5,-1.636,20,-1.996,False,0.72
+2026-22-losail,NOR,McLaren,32,middle,HARD,2,87.671,-1.818,2,-1.969,21,-0.698,False,0.72
+2026-22-losail,NOR,McLaren,33,middle,HARD,2,87.617,-1.3,4,-2.066,22,-0.145,False,0.72
+2026-22-losail,NOR,McLaren,34,middle,HARD,2,87.552,-1.368,4,-1.495,23,-0.178,False,0.72
+2026-22-losail,NOR,McLaren,35,middle,HARD,2,87.476,-0.934,5,-1.201,24,0.291,False,0.72
+2026-22-losail,NOR,McLaren,36,middle,HARD,2,87.488,-0.804,6,-1.035,25,0.456,False,0.72
+2026-22-losail,NOR,McLaren,37,middle,HARD,2,87.728,-0.84,7,-0.859,26,0.455,False,0.72
+2026-22-losail,NOR,McLaren,38,middle,HARD,2,92.803,4.304,15,0.887,27,5.634,False,0.72
+2026-22-losail,NOR,McLaren,39,middle,MEDIUM,3,108.222,19.868,18,7.778,1,21.233,False,0.72
+2026-22-losail,NOR,McLaren,40,middle,MEDIUM,3,86.362,-1.607,2,7.522,2,-0.207,False,0.72
+2026-22-losail,NOR,McLaren,41,middle,MEDIUM,3,86.171,-1.78,2,5.494,3,-0.345,False,0.72
+2026-22-losail,NOR,McLaren,42,middle,MEDIUM,3,86.241,-2.094,2,-1.827,4,-0.624,False,0.72
+2026-22-losail,NOR,McLaren,43,middle,MEDIUM,3,86.565,-1.155,2,-1.676,5,0.35,False,0.72
+2026-22-losail,NOR,McLaren,44,closing,MEDIUM,3,86.598,-1.136,1,-1.462,6,0.404,False,0.72
+2026-22-losail,NOR,McLaren,45,closing,MEDIUM,3,87.533,-0.38,8,-0.89,7,1.195,False,0.72
+2026-22-losail,NOR,McLaren,46,closing,MEDIUM,3,87.624,-0.524,8,-0.68,8,1.086,False,0.72
+2026-22-losail,NOR,McLaren,47,closing,MEDIUM,3,87.593,-0.659,7,-0.521,9,0.986,False,0.72
+2026-22-losail,NOR,McLaren,48,closing,MEDIUM,3,87.183,-0.39,5,-0.524,10,1.29,False,0.72
+2026-22-losail,NOR,McLaren,49,closing,MEDIUM,3,87.348,-0.642,6,-0.564,11,1.073,False,0.72
+2026-22-losail,NOR,McLaren,50,closing,MEDIUM,3,86.986,-1.068,4,-0.7,12,0.682,False,0.72
+2026-22-losail,NOR,McLaren,51,closing,MEDIUM,3,87.453,-0.537,7,-0.749,13,1.248,False,0.72
+2026-22-losail,NOR,McLaren,52,closing,MEDIUM,3,87.129,-0.671,6,-0.759,14,1.149,False,0.72
+2026-22-losail,NOR,McLaren,53,closing,MEDIUM,3,87.261,-0.739,7,-0.649,15,1.116,False,0.72
+2026-22-losail,NOR,McLaren,54,closing,MEDIUM,3,86.805,-1.116,4,-0.842,16,0.774,False,0.72
+2026-22-losail,NOR,McLaren,55,closing,MEDIUM,3,86.882,-0.958,4,-0.938,17,0.967,False,0.72
+2026-22-losail,NOR,McLaren,56,closing,MEDIUM,3,86.774,-0.546,4,-0.873,18,1.414,False,0.72
+2026-22-losail,NOR,McLaren,57,closing,MEDIUM,3,86.737,-0.232,4,-0.579,19,1.763,False,0.72
+2026-22-losail,PER,Cadillac,1,opening,HARD,1,101.571,4.995,20,4.995,1,5.03,False,0.72
+2026-22-losail,PER,Cadillac,2,opening,HARD,1,92.332,1.443,19,3.219,2,1.513,False,0.72
+2026-22-losail,PER,Cadillac,3,opening,HARD,1,92.571,2.208,20,2.882,3,2.313,False,0.72
+2026-22-losail,PER,Cadillac,4,opening,HARD,1,92.025,1.875,21,1.842,4,2.015,False,0.72
+2026-22-losail,PER,Cadillac,5,opening,HARD,1,91.945,1.595,20,1.893,5,1.77,False,0.72
+2026-22-losail,PER,Cadillac,6,opening,HARD,1,92.229,1.668,20,1.713,6,1.878,False,0.72
+2026-22-losail,PER,Cadillac,7,opening,HARD,1,92.514,2.169,21,1.811,7,2.414,False,0.72
+2026-22-losail,PER,Cadillac,8,opening,HARD,1,92.24,1.683,19,1.84,8,1.963,False,0.72
+2026-22-losail,PER,Cadillac,9,opening,HARD,1,92.232,1.471,17,1.774,9,1.786,False,0.72
+2026-22-losail,PER,Cadillac,10,opening,HARD,1,92.47,1.966,17,1.707,10,2.316,False,0.72
+2026-22-losail,PER,Cadillac,11,opening,HARD,1,101.863,0.422,13,1.286,11,0.807,False,0.72
+2026-22-losail,PER,Cadillac,12,middle,HARD,1,93.161,2.276,13,1.555,12,2.696,False,0.72
+2026-22-losail,PER,Cadillac,13,middle,HARD,1,92.662,2.76,19,1.819,13,3.215,False,0.72
+2026-22-losail,PER,Cadillac,14,middle,HARD,1,93.993,4.168,18,3.068,14,4.658,False,0.72
+2026-22-losail,PER,Cadillac,15,middle,HARD,1,92.929,3.167,18,3.365,15,3.692,False,0.72
+2026-22-losail,PER,Cadillac,16,middle,HARD,1,92.374,1.489,16,2.941,16,2.049,False,0.72
+2026-22-losail,PER,Cadillac,17,middle,HARD,1,92.767,3.017,17,2.558,17,3.612,False,0.72
+2026-22-losail,PER,Cadillac,18,middle,HARD,1,93.972,4.63,19,3.046,18,5.26,False,0.72
+2026-22-losail,PER,Cadillac,19,middle,HARD,1,92.228,2.729,18,3.459,19,3.394,False,0.72
+2026-22-losail,PER,Cadillac,20,middle,HARD,1,92.71,3.23,20,3.53,20,3.93,False,0.72
+2026-22-losail,PER,Cadillac,21,middle,HARD,1,97.751,8.235,20,4.732,21,8.97,False,0.72
+2026-22-losail,PER,Cadillac,22,middle,HARD,2,113.336,23.763,12,11.743,1,24.533,False,0.72
+2026-22-losail,PER,Cadillac,23,middle,HARD,2,90.064,0.631,15,10.876,2,1.436,False,0.72
+2026-22-losail,PER,Cadillac,24,middle,HARD,2,90.195,0.803,17,8.399,3,1.643,False,0.72
+2026-22-losail,PER,Cadillac,25,middle,HARD,2,90.102,0.582,17,0.672,4,1.457,False,0.72
+2026-22-losail,PER,Cadillac,26,middle,HARD,2,90.084,0.79,16,0.725,5,1.7,False,0.72
+2026-22-losail,PER,Cadillac,27,middle,HARD,2,91.547,2.119,16,1.164,6,3.064,False,0.72
+2026-22-losail,PER,Cadillac,28,middle,HARD,2,90.744,1.406,16,1.438,7,2.386,False,0.72
+2026-22-losail,PER,Cadillac,29,middle,HARD,2,90.834,1.592,17,1.706,8,2.607,False,0.72
+2026-22-losail,PER,Cadillac,30,middle,HARD,2,92.717,3.315,16,2.104,9,4.365,False,0.72
+2026-22-losail,PER,Cadillac,31,middle,HARD,2,90.111,-1.281,9,1.209,10,-0.196,False,0.72
+2026-22-losail,PER,Cadillac,32,middle,HARD,2,91.934,2.445,14,1.493,11,3.565,False,0.72
+2026-22-losail,PER,Cadillac,33,middle,HARD,2,90.807,1.89,16,1.018,12,3.045,False,0.72
+2026-22-losail,PER,Cadillac,34,middle,HARD,2,91.043,2.123,16,2.153,13,3.313,False,0.72
+2026-22-losail,PER,Cadillac,35,middle,HARD,2,91.709,3.299,15,2.437,14,4.524,False,0.72
+2026-22-losail,PER,Cadillac,36,middle,HARD,2,91.183,2.891,16,2.771,15,4.151,False,0.72
+2026-22-losail,PER,Cadillac,37,middle,HARD,2,93.875,5.308,18,3.833,16,6.603,False,0.72
+2026-22-losail,PER,Cadillac,38,middle,HARD,2,91.735,3.236,14,3.812,17,4.566,False,0.72
+2026-22-losail,PER,Cadillac,39,middle,HARD,2,92.398,4.044,17,4.196,18,5.409,False,0.72
+2026-22-losail,PER,Cadillac,40,middle,HARD,2,91.35,3.381,17,3.554,19,4.781,False,0.72
+2026-22-losail,PER,Cadillac,41,middle,HARD,2,90.723,2.772,16,3.399,20,4.207,False,0.72
+2026-22-losail,PER,Cadillac,42,middle,HARD,2,90.496,2.16,16,2.771,21,3.63,False,0.72
+2026-22-losail,PER,Cadillac,43,middle,HARD,2,92.84,5.12,18,3.351,22,6.625,False,0.72
+2026-22-losail,PER,Cadillac,44,closing,HARD,2,90.781,3.047,18,3.443,23,4.587,False,0.72
+2026-22-losail,PER,Cadillac,45,closing,HARD,2,99.185,11.272,18,6.48,24,12.847,True,0.72
+2026-22-losail,PER,Cadillac,46,closing,MEDIUM,3,113.733,25.585,18,13.302,1,27.195,False,0.72
+2026-22-losail,PER,Cadillac,47,closing,MEDIUM,3,88.557,0.305,14,12.387,2,1.95,False,0.72
+2026-22-losail,PER,Cadillac,48,closing,MEDIUM,3,88.727,1.154,15,9.015,3,2.834,False,0.72
+2026-22-losail,PER,Cadillac,49,closing,MEDIUM,3,88.748,0.758,15,0.739,4,2.473,False,0.72
+2026-22-losail,PER,Cadillac,50,closing,MEDIUM,3,88.764,0.71,14,0.874,5,2.46,False,0.72
+2026-22-losail,PER,Cadillac,51,closing,MEDIUM,3,88.868,0.878,15,0.782,6,2.663,False,0.72
+2026-22-losail,PER,Cadillac,52,closing,MEDIUM,3,92.204,4.404,17,1.997,7,6.224,False,0.72
+2026-22-losail,PER,Cadillac,53,closing,MEDIUM,3,90.399,2.399,17,2.56,8,4.254,False,0.72
+2026-22-losail,PER,Cadillac,54,closing,MEDIUM,3,90.222,2.301,17,3.035,9,4.191,False,0.72
+2026-22-losail,PER,Cadillac,55,closing,MEDIUM,3,89.947,2.107,16,2.269,10,4.032,False,0.72
+2026-22-losail,PIA,McLaren,1,opening,MEDIUM,1,90.771,-5.805,3,-5.805,1,-5.77,False,0.72
+2026-22-losail,PIA,McLaren,2,opening,MEDIUM,1,88.938,-1.951,3,-3.878,2,-1.881,False,0.72
+2026-22-losail,PIA,McLaren,3,opening,MEDIUM,1,88.645,-1.718,5,-3.158,3,-1.613,False,0.72
+2026-22-losail,PIA,McLaren,4,opening,MEDIUM,1,88.98,-1.17,5,-1.613,4,-1.03,False,0.72
+2026-22-losail,PIA,McLaren,5,opening,MEDIUM,1,88.743,-1.607,3,-1.498,5,-1.432,False,0.72
+2026-22-losail,PIA,McLaren,6,opening,MEDIUM,1,88.741,-1.82,3,-1.532,6,-1.61,False,0.72
+2026-22-losail,PIA,McLaren,7,opening,MEDIUM,1,88.673,-1.672,3,-1.7,7,-1.427,False,0.72
+2026-22-losail,PIA,McLaren,8,opening,MEDIUM,1,88.769,-1.788,3,-1.76,8,-1.508,False,0.72
+2026-22-losail,PIA,McLaren,9,opening,MEDIUM,1,88.933,-1.828,4,-1.763,9,-1.513,False,0.72
+2026-22-losail,PIA,McLaren,10,opening,MEDIUM,1,88.835,-1.669,4,-1.762,10,-1.319,False,0.72
+2026-22-losail,PIA,McLaren,11,opening,MEDIUM,1,98.868,-2.573,3,-2.023,11,-2.188,False,0.72
+2026-22-losail,PIA,McLaren,12,middle,HARD,2,112.303,21.418,19,5.725,1,21.838,False,0.72
+2026-22-losail,PIA,McLaren,13,middle,HARD,2,88.502,-1.401,4,5.815,2,-0.946,False,0.72
+2026-22-losail,PIA,McLaren,14,middle,HARD,2,89.384,-0.441,7,6.525,3,0.049,False,0.72
+2026-22-losail,PIA,McLaren,15,middle,HARD,2,88.234,-1.528,5,-1.123,4,-1.003,False,0.72
+2026-22-losail,PIA,McLaren,16,middle,HARD,2,87.671,-3.213,3,-1.728,5,-2.653,False,0.72
+2026-22-losail,PIA,McLaren,17,middle,HARD,2,87.734,-2.016,4,-2.252,6,-1.421,False,0.72
+2026-22-losail,PIA,McLaren,18,middle,HARD,2,87.769,-1.572,5,-2.267,7,-0.942,False,0.72
+2026-22-losail,PIA,McLaren,19,middle,HARD,2,87.95,-1.549,6,-1.712,8,-0.884,False,0.72
+2026-22-losail,PIA,McLaren,20,middle,HARD,2,88.124,-1.356,6,-1.492,9,-0.656,False,0.72
+2026-22-losail,PIA,McLaren,21,middle,HARD,2,88.13,-1.386,4,-1.43,10,-0.651,False,0.72
+2026-22-losail,PIA,McLaren,22,middle,HARD,2,88.2,-1.373,3,-1.372,11,-0.603,False,0.72
+2026-22-losail,PIA,McLaren,23,middle,HARD,2,88.582,-0.851,5,-1.204,12,-0.046,False,0.72
+2026-22-losail,PIA,McLaren,24,middle,HARD,2,88.398,-0.994,4,-1.073,13,-0.154,False,0.72
+2026-22-losail,PIA,McLaren,25,middle,HARD,2,88.954,-0.566,8,-0.804,14,0.309,False,0.72
+2026-22-losail,PIA,McLaren,26,middle,HARD,2,88.462,-0.832,5,-0.797,15,0.078,False,0.72
+2026-22-losail,PIA,McLaren,27,middle,HARD,2,87.893,-1.535,2,-0.978,16,-0.59,False,0.72
+2026-22-losail,PIA,McLaren,28,middle,HARD,2,88.023,-1.315,2,-1.227,17,-0.335,False,0.72
+2026-22-losail,PIA,McLaren,29,middle,HARD,2,88.246,-0.996,5,-1.282,18,0.019,False,0.72
+2026-22-losail,PIA,McLaren,30,middle,HARD,2,87.69,-1.712,2,-1.341,19,-0.662,False,0.72
+2026-22-losail,PIA,McLaren,31,middle,HARD,2,87.981,-3.411,2,-2.04,20,-2.326,False,0.72
+2026-22-losail,PIA,McLaren,32,middle,HARD,2,87.813,-1.676,4,-2.266,21,-0.556,False,0.72
+2026-22-losail,PIA,McLaren,33,middle,HARD,2,92.414,3.497,18,-0.53,22,4.652,False,0.72
+2026-22-losail,PIA,McLaren,34,middle,MEDIUM,3,109.797,20.877,18,7.566,1,22.067,False,0.72
+2026-22-losail,PIA,McLaren,35,middle,MEDIUM,3,86.533,-1.877,1,7.499,2,-0.652,False,0.72
+2026-22-losail,PIA,McLaren,36,middle,MEDIUM,3,86.552,-1.74,1,5.753,3,-0.48,False,0.72
+2026-22-losail,PIA,McLaren,37,middle,MEDIUM,3,86.965,-1.602,3,-1.74,4,-0.307,False,0.72
+2026-22-losail,PIA,McLaren,38,middle,MEDIUM,3,86.984,-1.515,3,-1.619,5,-0.185,False,0.72
+2026-22-losail,PIA,McLaren,39,middle,MEDIUM,3,86.88,-1.474,4,-1.53,6,-0.109,False,0.72
+2026-22-losail,PIA,McLaren,40,middle,MEDIUM,3,86.895,-1.074,4,-1.354,7,0.326,False,0.72
+2026-22-losail,PIA,McLaren,41,middle,MEDIUM,3,87.061,-0.89,6,-1.146,8,0.545,False,0.72
+2026-22-losail,PIA,McLaren,42,middle,MEDIUM,3,87.662,-0.673,8,-0.879,9,0.797,False,0.72
+2026-22-losail,PIA,McLaren,43,middle,MEDIUM,3,87.435,-0.285,9,-0.616,10,1.22,False,0.72
+2026-22-losail,PIA,McLaren,44,closing,MEDIUM,3,87.374,-0.36,9,-0.439,11,1.18,False,0.72
+2026-22-losail,PIA,McLaren,45,closing,MEDIUM,3,87.289,-0.624,7,-0.423,12,0.951,False,0.72
+2026-22-losail,PIA,McLaren,46,closing,MEDIUM,3,87.476,-0.672,7,-0.552,13,0.938,False,0.72
+2026-22-losail,PIA,McLaren,47,closing,MEDIUM,3,87.56,-0.692,6,-0.663,14,0.953,True,0.72
+2026-22-losail,PIA,McLaren,48,closing,MEDIUM,3,87.593,0.02,10,-0.448,15,1.7,False,0.72
+2026-22-losail,PIA,McLaren,49,closing,MEDIUM,3,87.415,-0.575,7,-0.416,16,1.14,False,0.72
+2026-22-losail,PIA,McLaren,50,closing,MEDIUM,3,87.337,-0.717,6,-0.424,17,1.033,False,0.72
+2026-22-losail,PIA,McLaren,51,closing,MEDIUM,3,87.186,-0.804,6,-0.699,18,0.981,False,0.72
+2026-22-losail,PIA,McLaren,52,closing,MEDIUM,3,86.944,-0.856,5,-0.792,19,0.964,False,0.72
+2026-22-losail,PIA,McLaren,53,closing,MEDIUM,3,86.978,-1.022,5,-0.894,20,0.833,False,0.72
+2026-22-losail,PIA,McLaren,54,closing,MEDIUM,3,86.865,-1.056,6,-0.978,21,0.834,False,0.72
+2026-22-losail,PIA,McLaren,55,closing,MEDIUM,3,86.783,-1.057,3,-1.045,22,0.868,False,0.72
+2026-22-losail,PIA,McLaren,56,closing,MEDIUM,3,87.204,-0.116,5,-0.743,23,1.844,False,0.72
+2026-22-losail,PIA,McLaren,57,closing,MEDIUM,3,87.482,0.513,7,-0.22,24,2.508,False,0.72
+2026-22-losail,RUS,Mercedes,1,opening,MEDIUM,1,88.77,-7.806,1,-7.806,1,-7.771,False,0.72
+2026-22-losail,RUS,Mercedes,2,opening,MEDIUM,1,88.021,-2.868,2,-5.337,2,-2.798,False,0.72
+2026-22-losail,RUS,Mercedes,3,opening,MEDIUM,1,87.854,-2.509,2,-4.394,3,-2.404,False,0.72
+2026-22-losail,RUS,Mercedes,4,opening,MEDIUM,1,89.024,-1.126,7,-2.168,4,-0.986,False,0.72
+2026-22-losail,RUS,Mercedes,5,opening,MEDIUM,1,88.308,-2.042,2,-1.892,5,-1.867,False,0.72
+2026-22-losail,RUS,Mercedes,6,opening,MEDIUM,1,88.216,-2.345,2,-1.838,6,-2.135,False,0.72
+2026-22-losail,RUS,Mercedes,7,opening,MEDIUM,1,88.055,-2.29,1,-2.226,7,-2.045,False,0.72
+2026-22-losail,RUS,Mercedes,8,opening,MEDIUM,1,88.042,-2.515,2,-2.383,8,-2.235,False,0.72
+2026-22-losail,RUS,Mercedes,9,opening,MEDIUM,1,88.01,-2.751,1,-2.519,9,-2.436,False,0.72
+2026-22-losail,RUS,Mercedes,10,opening,MEDIUM,1,88.209,-2.295,2,-2.52,10,-1.945,False,0.72
+2026-22-losail,RUS,Mercedes,11,opening,MEDIUM,1,98.291,-3.15,2,-2.732,11,-2.765,False,0.72
+2026-22-losail,RUS,Mercedes,12,middle,HARD,2,111.748,20.863,16,5.139,1,21.283,False,0.72
+2026-22-losail,RUS,Mercedes,13,middle,HARD,2,87.7,-2.203,2,5.17,2,-1.748,False,0.72
+2026-22-losail,RUS,Mercedes,14,middle,HARD,2,86.852,-2.973,1,5.229,3,-2.483,False,0.72
+2026-22-losail,RUS,Mercedes,15,middle,HARD,2,87.167,-2.595,2,-2.59,4,-2.07,False,0.72
+2026-22-losail,RUS,Mercedes,16,middle,HARD,2,87.331,-3.553,2,-3.04,5,-2.993,False,0.72
+2026-22-losail,RUS,Mercedes,17,middle,HARD,2,87.515,-2.235,3,-2.794,6,-1.64,False,0.72
+2026-22-losail,RUS,Mercedes,18,middle,HARD,2,87.648,-1.694,3,-2.494,7,-1.064,False,0.72
+2026-22-losail,RUS,Mercedes,19,middle,HARD,2,87.676,-1.823,2,-1.917,8,-1.158,False,0.72
+2026-22-losail,RUS,Mercedes,20,middle,HARD,2,88.041,-1.439,5,-1.652,9,-0.739,False,0.72
+2026-22-losail,RUS,Mercedes,21,middle,HARD,2,88.394,-1.122,5,-1.461,10,-0.387,False,0.72
+2026-22-losail,RUS,Mercedes,22,middle,HARD,2,88.456,-1.117,4,-1.226,11,-0.347,False,0.72
+2026-22-losail,RUS,Mercedes,23,middle,HARD,2,88.271,-1.162,4,-1.134,12,-0.357,False,0.72
+2026-22-losail,RUS,Mercedes,24,middle,HARD,2,88.599,-0.793,6,-1.024,13,0.047,False,0.72
+2026-22-losail,RUS,Mercedes,25,middle,HARD,2,88.268,-1.252,4,-1.069,14,-0.377,False,0.72
+2026-22-losail,RUS,Mercedes,26,middle,HARD,2,88.175,-1.119,3,-1.055,15,-0.209,False,0.72
+2026-22-losail,RUS,Mercedes,27,middle,HARD,2,88.593,-0.835,6,-1.069,16,0.11,False,0.72
+2026-22-losail,RUS,Mercedes,28,middle,HARD,2,88.297,-1.041,3,-0.998,17,-0.061,False,0.72
+2026-22-losail,RUS,Mercedes,29,middle,HARD,2,88.595,-0.647,9,-0.841,18,0.368,False,0.72
+2026-22-losail,RUS,Mercedes,30,middle,HARD,2,88.502,-0.9,7,-0.863,19,0.15,False,0.72
+2026-22-losail,RUS,Mercedes,31,middle,HARD,2,87.915,-3.477,1,-1.675,20,-2.392,False,0.72
+2026-22-losail,RUS,Mercedes,32,middle,HARD,2,87.863,-1.626,5,-2.001,21,-0.506,False,0.72
+2026-22-losail,RUS,Mercedes,33,middle,HARD,2,87.768,-1.149,6,-2.084,22,0.006,False,0.72
+2026-22-losail,RUS,Mercedes,34,middle,HARD,2,91.992,3.072,17,0.099,23,4.262,False,0.72
+2026-22-losail,RUS,Mercedes,35,middle,HARD,3,117.53,29.12,18,10.348,1,30.345,False,0.72
+2026-22-losail,RUS,Mercedes,36,middle,HARD,3,87.173,-1.119,4,10.358,2,0.141,False,0.72
+2026-22-losail,RUS,Mercedes,37,middle,HARD,3,86.444,-2.123,2,8.626,3,-0.828,False,0.72
+2026-22-losail,RUS,Mercedes,38,middle,HARD,3,86.583,-1.916,2,-1.719,4,-0.586,False,0.72
+2026-22-losail,RUS,Mercedes,39,middle,HARD,3,86.98,-1.374,6,-1.804,5,-0.009,False,0.72
+2026-22-losail,RUS,Mercedes,40,middle,HARD,3,86.946,-1.023,5,-1.438,6,0.377,False,0.72
+2026-22-losail,RUS,Mercedes,41,middle,HARD,3,87.114,-0.837,7,-1.078,7,0.598,False,0.72
+2026-22-losail,RUS,Mercedes,42,middle,HARD,3,87.391,-0.944,7,-0.935,8,0.526,False,0.72
+2026-22-losail,RUS,Mercedes,43,middle,HARD,3,87.179,-0.541,4,-0.774,9,0.964,False,0.72
+2026-22-losail,RUS,Mercedes,44,closing,HARD,3,87.172,-0.562,6,-0.682,10,0.978,False,0.72
+2026-22-losail,RUS,Mercedes,45,closing,HARD,3,87.127,-0.786,5,-0.63,11,0.789,False,0.72
+2026-22-losail,RUS,Mercedes,46,closing,HARD,3,87.268,-0.88,5,-0.743,12,0.73,False,0.72
+2026-22-losail,RUS,Mercedes,47,closing,HARD,3,87.654,-0.598,8,-0.755,13,1.047,True,0.72
+2026-22-losail,RUS,Mercedes,48,closing,HARD,3,87.466,-0.108,7,-0.528,14,1.572,False,0.72
+2026-22-losail,RUS,Mercedes,49,closing,HARD,3,87.616,-0.374,8,-0.36,15,1.341,False,0.72
+2026-22-losail,RUS,Mercedes,50,closing,HARD,3,87.748,-0.306,8,-0.263,16,1.444,False,0.72
+2026-22-losail,RUS,Mercedes,51,closing,HARD,3,87.637,-0.353,8,-0.344,17,1.432,False,0.72
+2026-22-losail,RUS,Mercedes,52,closing,HARD,3,87.195,-0.605,8,-0.421,18,1.215,False,0.72
+2026-22-losail,RUS,Mercedes,53,closing,HARD,3,87.51,-0.49,8,-0.483,19,1.365,False,0.72
+2026-22-losail,RUS,Mercedes,54,closing,HARD,3,87.34,-0.581,8,-0.558,20,1.309,False,0.72
+2026-22-losail,RUS,Mercedes,55,closing,HARD,3,87.636,-0.204,8,-0.425,21,1.721,False,0.72
+2026-22-losail,RUS,Mercedes,56,closing,HARD,3,87.409,0.089,9,-0.232,22,2.049,False,0.72
+2026-22-losail,RUS,Mercedes,57,closing,HARD,3,87.741,0.772,8,0.219,23,2.767,False,0.72
+2026-22-losail,SAI,Williams,1,opening,MEDIUM,1,98.487,1.911,15,1.911,1,1.946,False,0.72
+2026-22-losail,SAI,Williams,2,opening,MEDIUM,1,92.118,1.229,14,1.57,2,1.299,False,0.72
+2026-22-losail,SAI,Williams,3,opening,MEDIUM,1,91.046,0.683,15,1.274,3,0.788,False,0.72
+2026-22-losail,SAI,Williams,4,opening,MEDIUM,1,90.887,0.737,16,0.883,4,0.877,False,0.72
+2026-22-losail,SAI,Williams,5,opening,MEDIUM,1,91.21,0.86,17,0.76,5,1.035,False,0.72
+2026-22-losail,SAI,Williams,6,opening,MEDIUM,1,91.21,0.649,17,0.749,6,0.859,False,0.72
+2026-22-losail,SAI,Williams,7,opening,MEDIUM,1,91.292,0.947,16,0.819,7,1.192,False,0.72
+2026-22-losail,SAI,Williams,8,opening,MEDIUM,1,91.358,0.801,17,0.799,8,1.081,False,0.72
+2026-22-losail,SAI,Williams,9,opening,MEDIUM,1,91.381,0.62,15,0.789,9,0.935,False,0.72
+2026-22-losail,SAI,Williams,10,opening,MEDIUM,1,91.299,0.795,14,0.739,10,1.145,False,0.72
+2026-22-losail,SAI,Williams,11,opening,MEDIUM,1,106.639,5.198,20,2.204,11,5.583,False,0.72
+2026-22-losail,SAI,Williams,12,middle,HARD,2,112.264,21.379,18,9.124,1,21.799,False,0.72
+2026-22-losail,SAI,Williams,13,middle,HARD,2,89.764,-0.139,10,8.813,2,0.316,False,0.72
+2026-22-losail,SAI,Williams,14,middle,HARD,2,89.547,-0.278,8,6.987,3,0.212,False,0.72
+2026-22-losail,SAI,Williams,15,middle,HARD,2,90.357,0.595,12,0.059,4,1.12,False,0.72
+2026-22-losail,SAI,Williams,16,middle,HARD,2,90.998,0.114,12,0.143,5,0.674,False,0.72
+2026-22-losail,SAI,Williams,17,middle,HARD,2,92.267,2.517,16,1.075,6,3.112,False,0.72
+2026-22-losail,SAI,Williams,18,middle,HARD,2,89.915,0.574,16,1.068,7,1.204,False,0.72
+2026-22-losail,SAI,Williams,19,middle,HARD,2,89.654,0.155,12,1.082,8,0.82,False,0.72
+2026-22-losail,SAI,Williams,20,middle,HARD,2,89.806,0.326,15,0.352,9,1.026,False,0.72
+2026-22-losail,SAI,Williams,21,middle,HARD,2,90.239,0.723,17,0.402,10,1.458,False,0.72
+2026-22-losail,SAI,Williams,22,middle,HARD,2,90.134,0.561,9,0.537,11,1.331,False,0.72
+2026-22-losail,SAI,Williams,23,middle,HARD,2,90.298,0.865,17,0.716,12,1.67,False,0.72
+2026-22-losail,SAI,Williams,24,middle,HARD,2,89.929,0.537,15,0.654,13,1.377,False,0.72
+2026-22-losail,SAI,Williams,25,middle,HARD,2,89.918,0.398,16,0.6,14,1.273,False,0.72
+2026-22-losail,SAI,Williams,26,middle,HARD,2,89.983,0.689,15,0.541,15,1.599,False,0.72
+2026-22-losail,SAI,Williams,27,middle,HARD,2,89.947,0.519,15,0.535,16,1.464,False,0.72
+2026-22-losail,SAI,Williams,28,middle,HARD,2,89.871,0.533,13,0.58,17,1.513,False,0.72
+2026-22-losail,SAI,Williams,29,middle,HARD,2,89.924,0.682,14,0.578,18,1.697,False,0.72
+2026-22-losail,SAI,Williams,30,middle,HARD,2,89.994,0.592,13,0.602,19,1.642,False,0.72
+2026-22-losail,SAI,Williams,31,middle,HARD,2,94.541,3.149,16,1.474,20,4.234,False,0.72
+2026-22-losail,SAI,Williams,32,middle,HARD,3,112.14,22.651,18,8.797,1,23.771,False,0.72
+2026-22-losail,SAI,Williams,33,middle,HARD,3,89.256,0.339,12,8.713,2,1.494,False,0.72
+2026-22-losail,SAI,Williams,34,middle,HARD,3,89.735,0.815,13,7.935,3,2.005,False,0.72
+2026-22-losail,SAI,Williams,35,middle,HARD,3,91.6,3.19,14,1.448,4,4.415,False,0.72
+2026-22-losail,SAI,Williams,36,middle,HARD,3,90.546,2.254,15,2.086,5,3.514,False,0.72
+2026-22-losail,SAI,Williams,37,middle,HARD,3,89.712,1.145,14,2.196,6,2.44,False,0.72
+2026-22-losail,SAI,Williams,38,middle,HARD,3,90.893,2.394,13,1.931,7,3.724,False,0.72
+2026-22-losail,SAI,Williams,39,middle,HARD,3,90.31,1.956,15,1.832,8,3.321,False,0.72
+2026-22-losail,SAI,Williams,40,middle,HARD,3,89.041,1.072,16,1.807,9,2.472,False,0.72
+2026-22-losail,SAI,Williams,41,middle,HARD,3,88.584,0.633,14,1.22,10,2.068,False,0.72
+2026-22-losail,SAI,Williams,42,middle,HARD,3,88.834,0.499,13,0.735,11,1.969,False,0.72
+2026-22-losail,SAI,Williams,43,middle,HARD,3,88.745,1.025,13,0.719,12,2.53,False,0.72
+2026-22-losail,SAI,Williams,44,closing,HARD,3,89.103,1.369,16,0.964,13,2.909,False,0.72
+2026-22-losail,SAI,Williams,45,closing,HARD,3,88.902,0.989,14,1.128,14,2.564,False,0.72
+2026-22-losail,SAI,Williams,46,closing,HARD,3,90.488,2.34,15,1.566,15,3.95,False,0.72
+2026-22-losail,SAI,Williams,47,closing,HARD,3,89.603,1.351,16,1.56,16,2.996,False,0.72
+2026-22-losail,SAI,Williams,48,closing,HARD,3,92.276,4.703,18,2.798,17,6.383,False,0.72
+2026-22-losail,SAI,Williams,49,closing,HARD,3,89.215,1.225,17,2.426,18,2.94,False,0.72
+2026-22-losail,SAI,Williams,50,closing,HARD,3,88.977,0.923,15,2.283,19,2.673,False,0.72
+2026-22-losail,SAI,Williams,51,closing,HARD,3,88.864,0.874,14,1.007,20,2.659,False,0.72
+2026-22-losail,SAI,Williams,52,closing,HARD,3,88.865,1.065,16,0.954,21,2.885,False,0.72
+2026-22-losail,SAI,Williams,53,closing,HARD,3,88.745,0.745,14,0.895,22,2.6,False,0.72
+2026-22-losail,SAI,Williams,54,closing,HARD,3,88.86,0.939,16,0.916,23,2.829,False,0.72
+2026-22-losail,SAI,Williams,55,closing,HARD,3,88.79,0.95,14,0.878,24,2.875,False,0.72
+2026-22-losail,SAI,Williams,56,closing,HARD,3,88.539,1.219,14,1.036,25,3.179,False,0.72
+2026-22-losail,STR,Aston Martin,1,opening,MEDIUM,1,100.853,4.277,19,4.277,1,4.312,False,0.72
+2026-22-losail,STR,Aston Martin,2,opening,MEDIUM,1,92.228,1.339,16,2.808,2,1.409,False,0.72
+2026-22-losail,STR,Aston Martin,3,opening,MEDIUM,1,92.194,1.831,19,2.482,3,1.936,False,0.72
+2026-22-losail,STR,Aston Martin,4,opening,MEDIUM,1,91.67,1.52,20,1.563,4,1.66,False,0.72
+2026-22-losail,STR,Aston Martin,5,opening,MEDIUM,1,92.222,1.872,21,1.741,5,2.047,False,0.72
+2026-22-losail,STR,Aston Martin,6,opening,MEDIUM,1,91.933,1.372,19,1.588,6,1.582,False,0.72
+2026-22-losail,STR,Aston Martin,7,opening,MEDIUM,1,92.25,1.905,20,1.716,7,2.15,False,0.72
+2026-22-losail,STR,Aston Martin,8,opening,MEDIUM,1,96.881,6.324,21,3.2,8,6.604,False,0.72
+2026-22-losail,STR,Aston Martin,9,opening,MEDIUM,2,122.719,31.958,21,13.396,1,32.273,False,0.72
+2026-22-losail,STR,Aston Martin,10,opening,MEDIUM,2,93.81,3.306,18,13.863,2,3.656,False,0.72
+2026-22-losail,STR,Aston Martin,11,opening,MEDIUM,2,97.962,-3.479,1,10.595,3,-3.094,False,0.72
+2026-22-losail,STR,Aston Martin,12,middle,MEDIUM,2,90.214,-0.671,4,-0.281,4,-0.251,False,0.72
+2026-22-losail,STR,Aston Martin,13,middle,MEDIUM,2,90.614,0.712,14,-1.146,5,1.167,False,0.72
+2026-22-losail,STR,Aston Martin,14,middle,MEDIUM,2,90.556,0.731,13,0.257,6,1.221,False,0.72
+2026-22-losail,STR,Aston Martin,15,middle,MEDIUM,2,90.731,0.969,13,0.804,7,1.494,False,0.72
+2026-22-losail,STR,Aston Martin,16,middle,MEDIUM,2,90.838,-0.047,10,0.551,8,0.513,False,0.72
+2026-22-losail,STR,Aston Martin,17,middle,MEDIUM,2,91.38,1.63,14,0.851,9,2.225,False,0.72
+2026-22-losail,STR,Aston Martin,18,middle,MEDIUM,2,91.552,2.211,18,1.265,10,2.841,False,0.72
+2026-22-losail,STR,Aston Martin,19,middle,MEDIUM,2,92.893,3.394,19,2.412,11,4.059,False,0.72
+2026-22-losail,STR,Aston Martin,20,middle,MEDIUM,2,91.889,2.409,19,2.671,12,3.109,False,0.72
+2026-22-losail,STR,Aston Martin,21,middle,MEDIUM,2,94.043,4.527,19,3.444,13,5.262,False,0.72
+2026-22-losail,STR,Aston Martin,22,middle,MEDIUM,2,95.541,5.968,11,4.301,14,6.738,False,0.72
+2026-22-losail,STR,Aston Martin,23,middle,MEDIUM,2,95.233,5.8,20,5.432,15,6.605,False,0.72
+2026-22-losail,STR,Aston Martin,24,middle,MEDIUM,2,99.4,10.008,20,7.259,16,10.848,False,0.72
+2026-22-losail,STR,Aston Martin,25,middle,HARD,3,177.316,87.796,20,34.535,1,88.671,False,0.72
+2026-22-losail,STR,Aston Martin,26,middle,,,,,,48.902,,,False,0.35
+2026-22-losail,VER,Red Bull Racing,1,opening,MEDIUM,1,92.309,-4.267,5,-4.267,1,-4.232,False,0.72
+2026-22-losail,VER,Red Bull Racing,2,opening,MEDIUM,1,89.371,-1.518,6,-2.892,2,-1.448,False,0.72
+2026-22-losail,VER,Red Bull Racing,3,opening,MEDIUM,1,88.553,-1.81,3,-2.532,3,-1.705,False,0.72
+2026-22-losail,VER,Red Bull Racing,4,opening,MEDIUM,1,88.974,-1.176,4,-1.501,4,-1.036,False,0.72
+2026-22-losail,VER,Red Bull Racing,5,opening,MEDIUM,1,89.14,-1.21,7,-1.399,5,-1.035,False,0.72
+2026-22-losail,VER,Red Bull Racing,6,opening,MEDIUM,1,89.099,-1.462,4,-1.283,6,-1.252,False,0.72
+2026-22-losail,VER,Red Bull Racing,7,opening,MEDIUM,1,88.766,-1.579,4,-1.417,7,-1.334,False,0.72
+2026-22-losail,VER,Red Bull Racing,8,opening,MEDIUM,1,88.898,-1.659,4,-1.567,8,-1.379,False,0.72
+2026-22-losail,VER,Red Bull Racing,9,opening,MEDIUM,1,88.928,-1.833,3,-1.69,9,-1.518,False,0.72
+2026-22-losail,VER,Red Bull Racing,10,opening,MEDIUM,1,88.825,-1.679,3,-1.724,10,-1.329,False,0.72
+2026-22-losail,VER,Red Bull Racing,11,opening,MEDIUM,1,99.31,-2.131,4,-1.881,11,-1.746,False,0.72
+2026-22-losail,VER,Red Bull Racing,12,middle,HARD,2,112.105,21.22,17,5.803,1,21.64,False,0.72
+2026-22-losail,VER,Red Bull Racing,13,middle,HARD,2,87.997,-1.906,3,5.728,2,-1.451,False,0.72
+2026-22-losail,VER,Red Bull Racing,14,middle,HARD,2,88.337,-1.488,4,5.942,3,-0.998,False,0.72
+2026-22-losail,VER,Red Bull Racing,15,middle,HARD,2,87.666,-2.096,3,-1.83,4,-1.571,False,0.72
+2026-22-losail,VER,Red Bull Racing,16,middle,HARD,2,87.988,-2.897,5,-2.16,5,-2.337,False,0.72
+2026-22-losail,VER,Red Bull Racing,17,middle,HARD,2,87.967,-1.783,5,-2.258,6,-1.188,False,0.72
+2026-22-losail,VER,Red Bull Racing,18,middle,HARD,2,88.157,-1.184,7,-1.955,7,-0.554,False,0.72
+2026-22-losail,VER,Red Bull Racing,19,middle,HARD,2,88.363,-1.136,8,-1.368,8,-0.471,False,0.72
+2026-22-losail,VER,Red Bull Racing,20,middle,HARD,2,88.677,-0.802,8,-1.041,9,-0.102,False,0.72
+2026-22-losail,VER,Red Bull Racing,21,middle,HARD,2,88.61,-0.906,6,-0.948,10,-0.171,False,0.72
+2026-22-losail,VER,Red Bull Racing,22,middle,HARD,2,88.851,-0.722,5,-0.81,11,0.048,False,0.72
+2026-22-losail,VER,Red Bull Racing,23,middle,HARD,2,88.995,-0.438,8,-0.689,12,0.367,False,0.72
+2026-22-losail,VER,Red Bull Racing,24,middle,HARD,2,88.985,-0.407,9,-0.522,13,0.433,False,0.72
+2026-22-losail,VER,Red Bull Racing,25,middle,HARD,2,88.909,-0.611,6,-0.485,14,0.264,False,0.72
+2026-22-losail,VER,Red Bull Racing,26,middle,HARD,2,88.995,-0.299,7,-0.439,15,0.611,False,0.72
+2026-22-losail,VER,Red Bull Racing,27,middle,HARD,2,88.571,-0.857,5,-0.589,16,0.088,False,0.72
+2026-22-losail,VER,Red Bull Racing,28,middle,HARD,2,88.505,-0.833,6,-0.663,17,0.147,False,0.72
+2026-22-losail,VER,Red Bull Racing,29,middle,HARD,2,88.373,-0.869,6,-0.853,18,0.146,False,0.72
+2026-22-losail,VER,Red Bull Racing,30,middle,HARD,2,88.423,-0.979,6,-0.894,19,0.071,False,0.72
+2026-22-losail,VER,Red Bull Racing,31,middle,HARD,2,92.877,1.485,12,-0.121,20,2.57,False,0.72
+2026-22-losail,VER,Red Bull Racing,32,middle,HARD,3,109.302,19.813,15,6.773,1,20.933,False,0.72
+2026-22-losail,VER,Red Bull Racing,33,middle,HARD,3,86.503,-2.414,1,6.295,2,-1.259,False,0.72
+2026-22-losail,VER,Red Bull Racing,34,middle,HARD,3,86.845,-2.075,2,5.108,3,-0.885,False,0.72
+2026-22-losail,VER,Red Bull Racing,35,middle,HARD,3,87.158,-1.252,4,-1.914,4,-0.027,False,0.72
+2026-22-losail,VER,Red Bull Racing,36,middle,HARD,3,87.213,-1.079,5,-1.469,5,0.181,False,0.72
+2026-22-losail,VER,Red Bull Racing,37,middle,HARD,3,87.214,-1.353,5,-1.228,6,-0.058,False,0.72
+2026-22-losail,VER,Red Bull Racing,38,middle,HARD,3,87.369,-1.13,5,-1.187,7,0.2,False,0.72
+2026-22-losail,VER,Red Bull Racing,39,middle,HARD,3,87.418,-0.936,7,-1.14,8,0.429,False,0.72
+2026-22-losail,VER,Red Bull Racing,40,middle,HARD,3,87.138,-0.831,8,-0.966,9,0.569,False,0.72
+2026-22-losail,VER,Red Bull Racing,41,middle,HARD,3,86.87,-1.081,4,-0.949,10,0.354,False,0.72
+2026-22-losail,VER,Red Bull Racing,42,middle,HARD,3,87.09,-1.245,6,-1.052,11,0.225,False,0.72
+2026-22-losail,VER,Red Bull Racing,43,middle,HARD,3,87.362,-0.358,8,-0.895,12,1.147,False,0.72
+2026-22-losail,VER,Red Bull Racing,44,closing,HARD,3,86.992,-0.742,2,-0.782,13,0.798,False,0.72
+2026-22-losail,VER,Red Bull Racing,45,closing,HARD,3,87.233,-0.68,6,-0.593,14,0.895,False,0.72
+2026-22-losail,VER,Red Bull Racing,46,closing,HARD,3,87.304,-0.844,6,-0.755,15,0.766,False,0.72
+2026-22-losail,VER,Red Bull Racing,47,closing,HARD,3,87.23,-1.022,4,-0.849,16,0.623,False,0.72
+2026-22-losail,VER,Red Bull Racing,48,closing,HARD,3,86.963,-0.611,3,-0.825,17,1.069,False,0.72
+2026-22-losail,VER,Red Bull Racing,49,closing,HARD,3,87.109,-0.881,3,-0.838,18,0.834,False,0.72
+2026-22-losail,VER,Red Bull Racing,50,closing,HARD,3,87.082,-0.972,5,-0.821,19,0.778,False,0.72
+2026-22-losail,VER,Red Bull Racing,51,closing,HARD,3,86.588,-1.402,1,-1.085,20,0.383,False,0.72
+2026-22-losail,VER,Red Bull Racing,52,closing,HARD,3,86.852,-0.948,4,-1.107,21,0.872,False,0.72
+2026-22-losail,VER,Red Bull Racing,53,closing,HARD,3,86.738,-1.262,4,-1.204,22,0.593,False,0.72
+2026-22-losail,VER,Red Bull Racing,54,closing,HARD,3,86.522,-1.399,2,-1.203,23,0.491,False,0.72
+2026-22-losail,VER,Red Bull Racing,55,closing,HARD,3,86.54,-1.3,2,-1.32,24,0.625,False,0.72
+2026-22-losail,VER,Red Bull Racing,56,closing,HARD,3,86.604,-0.716,2,-1.138,25,1.244,False,0.72
+2026-22-losail,VER,Red Bull Racing,57,closing,HARD,3,86.142,-0.827,2,-0.948,26,1.168,False,0.72

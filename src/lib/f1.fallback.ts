@@ -4,6 +4,8 @@ import {
   nextRace,
   qualiProjection,
   raceReports as staticRaceReports,
+  raceClassifications,
+  raceQualifying,
   seasonState,
 } from "@/data/season";
 import { fallbackQualifyingPredictions } from "@/data/race-week-qualifying";
@@ -117,8 +119,8 @@ export function fallbackRaceWeek() {
     qualifyingResults: [],
     raceResults: [],
     frozenRaceRanks: sortedProjection.map((d) => ({ driverId: codeToDriverId(d.code), rank: d.pos, rationale: null })),
-    historicalMovement: fallbackCircuitId === "vegas" ? historicalVegas2025 : [],
-    historicalRaceLabel: fallbackCircuitId === "vegas" ? "2025 Las Vegas Grand Prix" : null,
+    historicalMovement: String(fallbackCircuitId) === "vegas" ? historicalVegas2025 : [],
+    historicalRaceLabel: String(fallbackCircuitId) === "vegas" ? "2025 Las Vegas Grand Prix" : null,
     archetype: sortedProjection.length ? "track-position-dominant" : null,
     strategyDifficulty: sortedProjection.length ? "medium" : null,
     weather: null,
@@ -298,7 +300,7 @@ export function fallbackWeekendIndex(season = seasonState.season) {
 }
 
 export function fallbackRaceReport(slug: string) {
-  const row = staticRaceReports.find((r) => r.slug === slug) ?? staticRaceReports[0];
+  const row = staticRaceReports.find((r) => r.slug === slug);
   if (!row) return { report: null, stints: [], positions: [] };
   const report = fallbackRaceReports().reports.find((r) => r.slug === row.slug)!;
   return {
@@ -360,9 +362,15 @@ export function fallbackWeekend(slug: string) {
       strategyFactor: report.strategyFactor,
       positionFactor: report.positionFactor,
     },
-    qualifying: [],
+    qualifying: (raceQualifying[slug] ?? []).map((row) => ({
+      ...row,
+      position: row.position ?? 0,
+      bestMs: row.q3Ms ?? row.q2Ms ?? row.q1Ms,
+      gapMs: null,
+      segment: row.q3Ms != null ? "Q3" : row.q2Ms != null ? "Q2" : "Q1",
+    })),
     sprint: [],
-    classification: report.podium.map((code, index) => ({
+    classification: raceClassifications[slug] ?? report.podium.map((code, index) => ({
       code,
       name: driverName(code),
       team: report.winnerTeam,

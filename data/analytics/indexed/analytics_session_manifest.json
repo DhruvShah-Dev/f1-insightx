@@ -53,6 +53,23 @@
         "lap_pace": 1000
       }
     },
+    "2026_02_FP1_Chinese Grand Prix": {
+      "file": "2026-02-fp1-chinese-grand-prix-6335c75d2c00.json.gz",
+      "season": 2026,
+      "round": 2,
+      "event": "Chinese Grand Prix",
+      "session": "FP1",
+      "counts": {
+        "overview": 210,
+        "segments": 489,
+        "corner_segments": 489,
+        "braking": 489,
+        "throttle": 489,
+        "straights": 59,
+        "energy_proxy": 59,
+        "lap_pace": 0
+      }
+    },
     "2026_02_Q_Chinese Grand Prix": {
       "file": "2026-02-q-chinese-grand-prix-9efe5764d4f7.json.gz",
       "season": 2026,
@@ -121,6 +138,57 @@
         "lap_pace": 0
       }
     },
+    "2026_03_FP1_Japanese Grand Prix": {
+      "file": "2026-03-fp1-japanese-grand-prix-f75ed5003f11.json.gz",
+      "season": 2026,
+      "round": 3,
+      "event": "Japanese Grand Prix",
+      "session": "FP1",
+      "counts": {
+        "overview": 231,
+        "segments": 1661,
+        "corner_segments": 1661,
+        "braking": 1661,
+        "throttle": 1661,
+        "straights": 1390,
+        "energy_proxy": 1390,
+        "lap_pace": 0
+      }
+    },
+    "2026_03_FP2_Japanese Grand Prix": {
+      "file": "2026-03-fp2-japanese-grand-prix-76e08bcd9021.json.gz",
+      "season": 2026,
+      "round": 3,
+      "event": "Japanese Grand Prix",
+      "session": "FP2",
+      "counts": {
+        "overview": 210,
+        "segments": 1680,
+        "corner_segments": 1680,
+        "braking": 1680,
+        "throttle": 1680,
+        "straights": 1470,
+        "energy_proxy": 1470,
+        "lap_pace": 0
+      }
+    },
+    "2026_03_FP3_Japanese Grand Prix": {
+      "file": "2026-03-fp3-japanese-grand-prix-1852f9fbd7df.json.gz",
+      "season": 2026,
+      "round": 3,
+      "event": "Japanese Grand Prix",
+      "session": "FP3",
+      "counts": {
+        "overview": 231,
+        "segments": 1848,
+        "corner_segments": 1848,
+        "braking": 1848,
+        "throttle": 1848,
+        "straights": 1617,
+        "energy_proxy": 1617,
+        "lap_pace": 0
+      }
+    },
     "2026_03_Q_Japanese Grand Prix": {
       "file": "2026-03-q-japanese-grand-prix-359a94a6fd62.json.gz",
       "season": 2026,
@@ -153,6 +221,23 @@
         "straights": 1539,
         "energy_proxy": 1539,
         "lap_pace": 1086
+      }
+    },
+    "2026_04_FP1_Miami Grand Prix": {
+      "file": "2026-04-fp1-miami-grand-prix-4701e31cde58.json.gz",
+      "season": 2026,
+      "round": 4,
+      "event": "Miami Grand Prix",
+      "session": "FP1",
+      "counts": {
+        "overview": 231,
+        "segments": 1848,
+        "corner_segments": 1848,
+        "braking": 1848,
+        "throttle": 1848,
+        "straights": 1617,
+        "energy_proxy": 1617,
+        "lap_pace": 0
       }
     },
     "2026_04_Q_Miami Grand Prix": {
@@ -220,6 +305,23 @@
         "throttle": 1520,
         "straights": 1330,
         "energy_proxy": 1330,
+        "lap_pace": 0
+      }
+    },
+    "2026_05_FP1_Canadian Grand Prix": {
+      "file": "2026-05-fp1-canadian-grand-prix-06b82166b0b0.json.gz",
+      "season": 2026,
+      "round": 5,
+      "event": "Canadian Grand Prix",
+      "session": "FP1",
+      "counts": {
+        "overview": 210,
+        "segments": 1680,
+        "corner_segments": 1680,
+        "braking": 1680,
+        "throttle": 1680,
+        "straights": 1470,
+        "energy_proxy": 1470,
         "lap_pace": 0
       }
     },
@@ -291,6 +393,57 @@
         "lap_pace": 0
       }
     },
+    "2026_06_FP1_Monaco Grand Prix": {
+      "file": "2026-06-fp1-monaco-grand-prix-3f9da81e34c2.json.gz",
+      "season": 2026,
+      "round": 6,
+      "event": "Monaco Grand Prix",
+      "session": "FP1",
+      "counts": {
+        "overview": 231,
+        "segments": 1848,
+        "corner_segments": 1848,
+        "braking": 1848,
+        "throttle": 1848,
+        "straights": 1617,
+        "energy_proxy": 1617,
+        "lap_pace": 0
+      }
+    },
+    "2026_06_FP2_Monaco Grand Prix": {
+      "file": "2026-06-fp2-monaco-grand-prix-1d6a8f763dfa.json.gz",
+      "season": 2026,
+      "round": 6,
+      "event": "Monaco Grand Prix",
+      "session": "FP2",
+      "counts": {
+        "overview": 231,
+        "segments": 1848,
+        "corner_segments": 1848,
+        "braking": 1848,
+        "throttle": 1848,
+        "straights": 1617,
+        "energy_proxy": 1617,
+        "lap_pace": 0
+      }
+    },
+    "2026_06_FP3_Monaco Grand Prix": {
+      "file": "2026-06-fp3-monaco-grand-prix-27892cf423e0.json.gz",
+      "season": 2026,
+      "round": 6,
+      "event": "Monaco Grand Prix",
+      "session": "FP3",
+      "counts": {
+        "overview": 231,
+        "segments": 1848,
+        "corner_segments": 1848,
+        "braking": 1848,
+        "throttle": 1848,
+        "straights": 1617,
+        "energy_proxy": 1617,
+        "lap_pace": 0
+      }
+    },
     "2026_06_Q_Monaco Grand Prix": {
       "file": "2026-06-q-monaco-grand-prix-1daf25327e50.json.gz",
       "season": 2026,
@@ -323,6 +476,57 @@
         "straights": 1470,
         "energy_proxy": 1470,
         "lap_pace": 1415
+      }
+    },
+    "2026_07_FP1_Barcelona Grand Prix": {
+      "file": "2026-07-fp1-barcelona-grand-prix-aaaa4bf97233.json.gz",
+      "season": 2026,
+      "round": 7,
+      "event": "Barcelona Grand Prix",
+      "session": "FP1",
+      "counts": {
+        "overview": 210,
+        "segments": 1680,
+        "corner_segments": 1680,
+        "braking": 1680,
+        "throttle": 1680,
+        "straights": 1470,
+        "energy_proxy": 1470,
+        "lap_pace": 0
+      }
+    },
+    "2026_07_FP2_Barcelona Grand Prix": {
+      "file": "2026-07-fp2-barcelona-grand-prix-7bec75e90ce3.json.gz",
+      "season": 2026,
+      "round": 7,
+      "event": "Barcelona Grand Prix",
+      "session": "FP2",
+      "counts": {
+        "overview": 231,
+        "segments": 1701,
+        "corner_segments": 1701,
+        "braking": 1701,
+        "throttle": 1701,
+        "straights": 1470,
+        "energy_proxy": 1470,
+        "lap_pace": 0
+      }
+    },
+    "2026_07_FP3_Barcelona Grand Prix": {
+      "file": "2026-07-fp3-barcelona-grand-prix-c78aa224a75e.json.gz",
+      "season": 2026,
+      "round": 7,
+      "event": "Barcelona Grand Prix",
+      "session": "FP3",
+      "counts": {
+        "overview": 231,
+        "segments": 1848,
+        "corner_segments": 1848,
+        "braking": 1848,
+        "throttle": 1848,
+        "straights": 1617,
+        "energy_proxy": 1617,
+        "lap_pace": 0
       }
     },
     "2026_07_Q_Barcelona Grand Prix": {
@@ -359,6 +563,57 @@
         "lap_pace": 1233
       }
     },
+    "2026_08_FP1_Austrian Grand Prix": {
+      "file": "2026-08-fp1-austrian-grand-prix-61362f0ae0df.json.gz",
+      "season": 2026,
+      "round": 8,
+      "event": "Austrian Grand Prix",
+      "session": "FP1",
+      "counts": {
+        "overview": 231,
+        "segments": 1848,
+        "corner_segments": 1848,
+        "braking": 1848,
+        "throttle": 1848,
+        "straights": 1617,
+        "energy_proxy": 1617,
+        "lap_pace": 0
+      }
+    },
+    "2026_08_FP2_Austrian Grand Prix": {
+      "file": "2026-08-fp2-austrian-grand-prix-b5954c40c250.json.gz",
+      "season": 2026,
+      "round": 8,
+      "event": "Austrian Grand Prix",
+      "session": "FP2",
+      "counts": {
+        "overview": 210,
+        "segments": 1680,
+        "corner_segments": 1680,
+        "braking": 1680,
+        "throttle": 1680,
+        "straights": 1470,
+        "energy_proxy": 1470,
+        "lap_pace": 0
+      }
+    },
+    "2026_08_FP3_Austrian Grand Prix": {
+      "file": "2026-08-fp3-austrian-grand-prix-3a382b85d52f.json.gz",
+      "season": 2026,
+      "round": 8,
+      "event": "Austrian Grand Prix",
+      "session": "FP3",
+      "counts": {
+        "overview": 231,
+        "segments": 1848,
+        "corner_segments": 1848,
+        "braking": 1848,
+        "throttle": 1848,
+        "straights": 1617,
+        "energy_proxy": 1617,
+        "lap_pace": 0
+      }
+    },
     "2026_08_Q_Austrian Grand Prix": {
       "file": "2026-08-q-austrian-grand-prix-3b0f6adeaebc.json.gz",
       "season": 2026,
@@ -391,6 +646,23 @@
         "straights": 1470,
         "energy_proxy": 1470,
         "lap_pace": 1338
+      }
+    },
+    "2026_09_FP1_British Grand Prix": {
+      "file": "2026-09-fp1-british-grand-prix-a7968af0e125.json.gz",
+      "season": 2026,
+      "round": 9,
+      "event": "British Grand Prix",
+      "session": "FP1",
+      "counts": {
+        "overview": 231,
+        "segments": 1848,
+        "corner_segments": 1848,
+        "braking": 1848,
+        "throttle": 1848,
+        "straights": 1617,
+        "energy_proxy": 1617,
+        "lap_pace": 0
       }
     },
     "2026_09_Q_British Grand Prix": {
@@ -1149,10 +1421,10 @@
       "session": "FP1",
       "counts": {
         "overview": 210,
-        "segments": 1660,
-        "corner_segments": 1660,
-        "braking": 1660,
-        "throttle": 1660,
+        "segments": 1680,
+        "corner_segments": 1680,
+        "braking": 1680,
+        "throttle": 1680,
         "straights": 1470,
         "energy_proxy": 1470,
         "lap_pace": 0
@@ -1370,10 +1642,10 @@
       "session": "Q",
       "counts": {
         "overview": 231,
-        "segments": 2079,
-        "corner_segments": 2079,
-        "braking": 2079,
-        "throttle": 2079,
+        "segments": 1848,
+        "corner_segments": 1848,
+        "braking": 1848,
+        "throttle": 1848,
         "straights": 1617,
         "energy_proxy": 1617,
         "lap_pace": 0
@@ -1391,6 +1663,142 @@
         "corner_segments": 1890,
         "braking": 1890,
         "throttle": 1890,
+        "straights": 1470,
+        "energy_proxy": 1470,
+        "lap_pace": 1435
+      }
+    },
+    "2026_21_FP2_Las Vegas Grand Prix": {
+      "file": "2026-21-fp2-las-vegas-grand-prix-a8a2a82b0a1c.json.gz",
+      "season": 2026,
+      "round": 21,
+      "event": "Las Vegas Grand Prix",
+      "session": "FP2",
+      "counts": {
+        "overview": 210,
+        "segments": 1680,
+        "corner_segments": 1680,
+        "braking": 1680,
+        "throttle": 1680,
+        "straights": 1470,
+        "energy_proxy": 1470,
+        "lap_pace": 0
+      }
+    },
+    "2026_21_FP3_Las Vegas Grand Prix": {
+      "file": "2026-21-fp3-las-vegas-grand-prix-d58b8650b4ad.json.gz",
+      "season": 2026,
+      "round": 21,
+      "event": "Las Vegas Grand Prix",
+      "session": "FP3",
+      "counts": {
+        "overview": 210,
+        "segments": 1680,
+        "corner_segments": 1680,
+        "braking": 1680,
+        "throttle": 1680,
+        "straights": 1470,
+        "energy_proxy": 1470,
+        "lap_pace": 0
+      }
+    },
+    "2026_21_Q_Las Vegas Grand Prix": {
+      "file": "2026-21-q-las-vegas-grand-prix-33b0243a4dab.json.gz",
+      "season": 2026,
+      "round": 21,
+      "event": "Las Vegas Grand Prix",
+      "session": "Q",
+      "counts": {
+        "overview": 210,
+        "segments": 1680,
+        "corner_segments": 1680,
+        "braking": 1680,
+        "throttle": 1680,
+        "straights": 1470,
+        "energy_proxy": 1470,
+        "lap_pace": 0
+      }
+    },
+    "2026_21_R_Las Vegas Grand Prix": {
+      "file": "2026-21-r-las-vegas-grand-prix-3a997f174a9b.json.gz",
+      "season": 2026,
+      "round": 21,
+      "event": "Las Vegas Grand Prix",
+      "session": "R",
+      "counts": {
+        "overview": 190,
+        "segments": 1520,
+        "corner_segments": 1520,
+        "braking": 1520,
+        "throttle": 1520,
+        "straights": 1330,
+        "energy_proxy": 1330,
+        "lap_pace": 0
+      }
+    },
+    "2026_22_FP2_Qatar Grand Prix": {
+      "file": "2026-22-fp2-qatar-grand-prix-ec75f822b9c7.json.gz",
+      "season": 2026,
+      "round": 22,
+      "event": "Qatar Grand Prix",
+      "session": "FP2",
+      "counts": {
+        "overview": 210,
+        "segments": 1680,
+        "corner_segments": 1680,
+        "braking": 1680,
+        "throttle": 1680,
+        "straights": 1470,
+        "energy_proxy": 1470,
+        "lap_pace": 0
+      }
+    },
+    "2026_22_FP3_Qatar Grand Prix": {
+      "file": "2026-22-fp3-qatar-grand-prix-f5386547c5c4.json.gz",
+      "season": 2026,
+      "round": 22,
+      "event": "Qatar Grand Prix",
+      "session": "FP3",
+      "counts": {
+        "overview": 210,
+        "segments": 1680,
+        "corner_segments": 1680,
+        "braking": 1680,
+        "throttle": 1680,
+        "straights": 1470,
+        "energy_proxy": 1470,
+        "lap_pace": 0
+      }
+    },
+    "2026_22_Q_Qatar Grand Prix": {
+      "file": "2026-22-q-qatar-grand-prix-81794753e94b.json.gz",
+      "season": 2026,
+      "round": 22,
+      "event": "Qatar Grand Prix",
+      "session": "Q",
+      "counts": {
+        "overview": 210,
+        "segments": 1680,
+        "corner_segments": 1680,
+        "braking": 1680,
+        "throttle": 1680,
+        "straights": 1470,
+        "energy_proxy": 1470,
+        "lap_pace": 0
+      }
+    },
+    "2026_22_R_Qatar Grand Prix": {
+      "file": "2026-22-r-qatar-grand-prix-79022a625622.json.gz",
+      "season": 2026,
+      "round": 22,
+      "event": "Qatar Grand Prix",
+      "session": "R",
+      "counts": {
+        "overview": 210,
+        "segments": 1680,
+        "corner_segments": 1680,
+        "braking": 1680,
+        "throttle": 1680,
         "straights": 1470,
         "energy_proxy": 1470,
         "lap_pace": 0
