@@ -1733,7 +1733,7 @@
         "throttle": 1520,
         "straights": 1330,
         "energy_proxy": 1330,
-        "lap_pace": 0
+        "lap_pace": 934
       }
     },
     "2026_22_FP2_Qatar Grand Prix": {
@@ -1801,6 +1801,74 @@
         "throttle": 1680,
         "straights": 1470,
         "energy_proxy": 1470,
+        "lap_pace": 1075
+      }
+    },
+    "2026_23_FP2_Abu Dhabi Grand Prix": {
+      "file": "2026-23-fp2-abu-dhabi-grand-prix-2cf61ce66422.json.gz",
+      "season": 2026,
+      "round": 23,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "FP2",
+      "counts": {
+        "overview": 210,
+        "segments": 1680,
+        "corner_segments": 1680,
+        "braking": 1680,
+        "throttle": 1680,
+        "straights": 1470,
+        "energy_proxy": 1470,
+        "lap_pace": 0
+      }
+    },
+    "2026_23_FP3_Abu Dhabi Grand Prix": {
+      "file": "2026-23-fp3-abu-dhabi-grand-prix-fe34c7e688cd.json.gz",
+      "season": 2026,
+      "round": 23,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "FP3",
+      "counts": {
+        "overview": 210,
+        "segments": 1680,
+        "corner_segments": 1680,
+        "braking": 1680,
+        "throttle": 1680,
+        "straights": 1470,
+        "energy_proxy": 1470,
+        "lap_pace": 0
+      }
+    },
+    "2026_23_Q_Abu Dhabi Grand Prix": {
+      "file": "2026-23-q-abu-dhabi-grand-prix-4147aec0eaf2.json.gz",
+      "season": 2026,
+      "round": 23,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "Q",
+      "counts": {
+        "overview": 210,
+        "segments": 1680,
+        "corner_segments": 1680,
+        "braking": 1680,
+        "throttle": 1680,
+        "straights": 1470,
+        "energy_proxy": 1470,
+        "lap_pace": 0
+      }
+    },
+    "2026_23_R_Abu Dhabi Grand Prix": {
+      "file": "2026-23-r-abu-dhabi-grand-prix-b764db947a42.json.gz",
+      "season": 2026,
+      "round": 23,
+      "event": "Abu Dhabi Grand Prix",
+      "session": "R",
+      "counts": {
+        "overview": 190,
+        "segments": 1520,
+        "corner_segments": 1520,
+        "braking": 1520,
+        "throttle": 1520,
+        "straights": 1520,
+        "energy_proxy": 1520,
         "lap_pace": 0
       }
     }

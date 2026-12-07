@@ -439,7 +439,7 @@ export async function fetchRaceWeek() {
     raceName: String(race["race_name"] ?? ""),
     officialName: str(race["official_name"]),
     scheduledAt: String(race["scheduled_at"] ?? ""),
-    seasonComplete: upcoming.length === 0 && !recentlyStarted,
+    seasonComplete: upcoming.length === 0 && ((raceResults.data ?? []).length > 0 || !recentlyStarted),
     sprintWeekend: Boolean(race["sprint_weekend"]),
     circuit: {
       id: circuitId,

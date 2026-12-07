@@ -2146,12 +2146,112 @@
           "reference_rows": 32495
         }
       }
+    },
+    "11429": {
+      "meeting_key": 1302,
+      "code": "FP1",
+      "endpoints": {
+        "car_data": {
+          "windows_downloaded": 4,
+          "status": "complete_time_windows",
+          "rows": 382954,
+          "reference_driver": 1,
+          "reference_rows": 17407
+        },
+        "location": {
+          "windows_downloaded": 4,
+          "status": "complete_time_windows",
+          "rows": 394504,
+          "reference_driver": 1,
+          "reference_rows": 17932
+        }
+      }
+    },
+    "11430": {
+      "meeting_key": 1302,
+      "code": "FP2",
+      "endpoints": {
+        "car_data": {
+          "windows_downloaded": 4,
+          "status": "complete_time_windows",
+          "rows": 411752,
+          "reference_driver": 1,
+          "reference_rows": 18716
+        },
+        "location": {
+          "windows_downloaded": 4,
+          "status": "complete_time_windows",
+          "rows": 423654,
+          "reference_driver": 1,
+          "reference_rows": 19257
+        }
+      }
+    },
+    "11431": {
+      "meeting_key": 1302,
+      "code": "FP3",
+      "endpoints": {
+        "car_data": {
+          "windows_downloaded": 5,
+          "status": "complete_time_windows",
+          "rows": 400400,
+          "reference_driver": 1,
+          "reference_rows": 18200
+        },
+        "location": {
+          "windows_downloaded": 5,
+          "status": "complete_time_windows",
+          "rows": 407154,
+          "reference_driver": 1,
+          "reference_rows": 18507
+        }
+      }
+    },
+    "11432": {
+      "meeting_key": 1302,
+      "code": "Q",
+      "endpoints": {
+        "car_data": {
+          "windows_downloaded": 4,
+          "status": "complete_time_windows",
+          "rows": 397848,
+          "reference_driver": 1,
+          "reference_rows": 18084
+        },
+        "location": {
+          "windows_downloaded": 4,
+          "status": "complete_time_windows",
+          "rows": 410520,
+          "reference_driver": 1,
+          "reference_rows": 18660
+        }
+      }
+    },
+    "11436": {
+      "meeting_key": 1302,
+      "code": "R",
+      "endpoints": {
+        "car_data": {
+          "windows_downloaded": 6,
+          "status": "complete_time_windows",
+          "rows": 735328,
+          "reference_driver": 1,
+          "reference_rows": 33424
+        },
+        "location": {
+          "windows_downloaded": 6,
+          "status": "complete_time_windows",
+          "rows": 754094,
+          "reference_driver": 1,
+          "reference_rows": 34277
+        }
+      }
     }
   },
-  "updated_at": "2026-12-04T02:16:30.379041+00:00",
+  "updated_at": "2026-12-07T18:23:48.896480+00:00",
   "counts": {
     "complete": 9,
-    "complete_time_windows": 181,
+    "complete_time_windows": 191,
     "existing_aggregate": 30
   }
 }

@@ -255,7 +255,7 @@ export function fallbackRaceReports() {
 export function fallbackWeekendIndex(season = seasonState.season) {
   return {
     season,
-    weekends: [{
+    weekends: [...(nextRace.seasonComplete ? [] : [{
       raceId: fallbackRaceId,
       round: nextRace.round,
       name: nextRace.name,
@@ -275,7 +275,7 @@ export function fallbackWeekendIndex(season = seasonState.season) {
       hasQuali: false,
       hasSprint: false,
       hasRace: false,
-    }, ...staticRaceReports.map((r) => ({
+    }]), ...staticRaceReports.map((r) => ({
       raceId: r.slug,
       round: r.round,
       name: r.name,
@@ -566,6 +566,12 @@ export function fallbackHeadToHead(slug: string, a: string, b: string) {
 }
 
 export function fallbackPicksBoard(season = seasonState.season) {
+  const finalRace = raceClassifications[fallbackRaceId] ?? [];
+  const finalQualifying = raceQualifying[fallbackRaceId] ?? [];
+  const finishingDriver = (position: number) => {
+    const code = finalRace.find((row) => row.finish === position)?.code;
+    return code ? codeToDriverId(code) : null;
+  };
   return {
     season,
     entrants: driverStandings.map((d) => ({
@@ -591,9 +597,25 @@ export function fallbackPicksBoard(season = seasonState.season) {
         lockAtISO: nextRace.sessions.find((s) => s.code === "Q")?.startISO ?? null,
         scheduledAtISO: nextRace.raceStartISO,
         randomPositions: [7, 12],
-        results: null,
+        results: nextRace.seasonComplete && finalRace.length ? {
+          raceId: fallbackRaceId,
+          qualifying: [1, 2, 3].map((position) => {
+            const code = finalQualifying.find((row) => row.position === position)?.code;
+            return code ? codeToDriverId(code) : null;
+          }),
+          sprintQualifyingP1: null,
+          sprintRaceP1: null,
+          race: [1, 2, 3].map(finishingDriver),
+          randomPositions: [7, 12].map((position) => ({ position, driverId: finishingDriver(position) })),
+          fastestLapDriverId: (() => {
+            const code = finalRace.find((row) => row.fastestLapRank === 1)?.code;
+            return code ? codeToDriverId(code) : null;
+          })(),
+          fastestPitDriverId: null,
+          fastestPitS: null,
+        } : null,
       },
     ],
-    activeRaceId: nextRace.seasonComplete ? null : fallbackRaceId,
+    activeRaceId: fallbackRaceId,
   };
 }

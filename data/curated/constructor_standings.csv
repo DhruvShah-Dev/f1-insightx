@@ -481,3 +481,14 @@ id,season,round,race_id,constructor_id,standing_position,points,wins,source_labe
 2026-22-losail|williams,2026,22,2026-22-losail,williams,9,16.0,0,derived_results_rollup
 2026-22-losail|aston_martin,2026,22,2026-22-losail,aston_martin,10,7.0,0,derived_results_rollup
 2026-22-losail|cadillac,2026,22,2026-22-losail,cadillac,11,0.0,0,derived_results_rollup
+2026-23-yas_marina|mercedes,2026,23,2026-23-yas_marina,mercedes,1,736.0,13,derived_results_rollup
+2026-23-yas_marina|ferrari,2026,23,2026-23-yas_marina,ferrari,2,545.0,2,derived_results_rollup
+2026-23-yas_marina|red_bull,2026,23,2026-23-yas_marina,red_bull,3,485.0,5,derived_results_rollup
+2026-23-yas_marina|mclaren,2026,23,2026-23-yas_marina,mclaren,4,484.0,3,derived_results_rollup
+2026-23-yas_marina|rb,2026,23,2026-23-yas_marina,rb,5,116.0,0,derived_results_rollup
+2026-23-yas_marina|alpine,2026,23,2026-23-yas_marina,alpine,6,89.0,0,derived_results_rollup
+2026-23-yas_marina|haas,2026,23,2026-23-yas_marina,haas,7,32.0,0,derived_results_rollup
+2026-23-yas_marina|audi,2026,23,2026-23-yas_marina,audi,8,29.0,0,derived_results_rollup
+2026-23-yas_marina|williams,2026,23,2026-23-yas_marina,williams,9,16.0,0,derived_results_rollup
+2026-23-yas_marina|aston_martin,2026,23,2026-23-yas_marina,aston_martin,10,7.0,0,derived_results_rollup
+2026-23-yas_marina|cadillac,2026,23,2026-23-yas_marina,cadillac,11,0.0,0,derived_results_rollup

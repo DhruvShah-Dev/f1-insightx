@@ -16,6 +16,9 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
 RAW_FASTF1_DIR = DATA_DIR / "raw" / "fastf1"
+STAGED_SESSIONS_DIR = DATA_DIR / "staged" / "sessions"
+SOURCE_POLICY = json.loads((DATA_DIR / "source_policy.json").read_text(encoding="utf-8"))
+CUTOVER = (int(SOURCE_POLICY["cutover"]["season"]), int(SOURCE_POLICY["cutover"]["round"]))
 ANALYTICS_DIR = DATA_DIR / "analytics"
 TRACE_DIR = ANALYTICS_DIR / "indexed" / "traces"
 REPORT_PATH = DATA_DIR / "reports" / "analytics_telemetry_trace_report.json"
@@ -36,7 +39,16 @@ def slugify(value: str) -> str:
 
 
 def session_dir(row: pd.Series) -> Path:
-    return RAW_FASTF1_DIR / str(int(row["season"])) / f"{int(row['round']):02d}_{slugify(str(row['event']))}" / str(row["session"])
+    relative = Path(str(int(row["season"]))) / f"{int(row['round']):02d}_{slugify(str(row['event']))}" / str(row["session"])
+    legacy = RAW_FASTF1_DIR / relative
+    staged = STAGED_SESSIONS_DIR / relative
+    if (int(row["season"]), int(row["round"])) < CUTOVER and (legacy / "telemetry.parquet").exists():
+        return legacy
+    if (staged / "session_manifest.json").exists():
+        manifest = json.loads((staged / "session_manifest.json").read_text(encoding="utf-8"))
+        if manifest.get("status") == "complete" and (staged / "telemetry.parquet").exists():
+            return staged
+    return legacy
 
 
 def safe_float(value: Any) -> float | None:

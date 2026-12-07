@@ -143,12 +143,12 @@ function Home() {
               <img
                 className="hx-driver-photo"
                 src={portrait(leader.driverCode, true)}
-                alt={`${leader.driverName}, championship leader`}
+                alt={`${leader.driverName}, ${race?.seasonComplete ? "2026 champion" : "championship leader"}`}
                 fetchPriority="high"
               />
               <div className="hx-driver-caption">
                 <div className="hx-driver-caption-main">
-                  <span className="hx-eyebrow">Championship leader</span>
+                  <span className="hx-eyebrow">{race?.seasonComplete ? "2026 champion" : "Championship leader"}</span>
                   <strong>{leader.driverName}</strong>
                 </div>
                 <div className="hx-driver-team">

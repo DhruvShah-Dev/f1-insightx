@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-04T01:59:30.312134+00:00",
+  "checked_at": "2026-12-07T18:13:00.282571+00:00",
   "season": 2026,
   "counts": {
-    "unavailable": 97,
-    "downloaded": 65
+    "unavailable": 98,
+    "downloaded": 33
   },
   "records": [
     {
@@ -767,525 +767,12 @@
       "error": "Client error '404 Not Found' for url 'https://api.openf1.org/v1/session_result?session_key=11413'"
     },
     {
-      "session_key": 11413,
-      "meeting_key": 1300,
-      "session": "FP1",
-      "endpoint": "weather",
-      "status": "downloaded",
-      "rows": 84,
-      "raw_path": "2026/1300/11413_FP1/weather.json"
-    },
-    {
-      "session_key": 11413,
-      "meeting_key": 1300,
-      "session": "FP1",
-      "endpoint": "laps",
-      "status": "downloaded",
-      "rows": 20,
-      "raw_path": "2026/1300/11413_FP1/laps.json"
-    },
-    {
-      "session_key": 11413,
-      "meeting_key": 1300,
-      "session": "FP1",
-      "endpoint": "stints",
-      "status": "downloaded",
-      "rows": 18,
-      "raw_path": "2026/1300/11413_FP1/stints.json"
-    },
-    {
-      "session_key": 11413,
-      "meeting_key": 1300,
-      "session": "FP1",
-      "endpoint": "race_control",
-      "status": "downloaded",
-      "rows": 26,
-      "raw_path": "2026/1300/11413_FP1/race_control.json"
-    },
-    {
-      "session_key": 11413,
-      "meeting_key": 1300,
-      "session": "FP1",
-      "endpoint": "position",
-      "status": "downloaded",
-      "rows": 160,
-      "raw_path": "2026/1300/11413_FP1/position.json"
-    },
-    {
-      "session_key": 11414,
-      "meeting_key": 1300,
-      "session": "FP2",
-      "endpoint": "session_result",
-      "status": "downloaded",
-      "rows": 22,
-      "raw_path": "2026/1300/11414_FP2/session_result.json"
-    },
-    {
-      "session_key": 11414,
-      "meeting_key": 1300,
-      "session": "FP2",
-      "endpoint": "weather",
-      "status": "downloaded",
-      "rows": 84,
-      "raw_path": "2026/1300/11414_FP2/weather.json"
-    },
-    {
-      "session_key": 11414,
-      "meeting_key": 1300,
-      "session": "FP2",
-      "endpoint": "laps",
-      "status": "downloaded",
-      "rows": 413,
-      "raw_path": "2026/1300/11414_FP2/laps.json"
-    },
-    {
-      "session_key": 11414,
-      "meeting_key": 1300,
-      "session": "FP2",
-      "endpoint": "stints",
-      "status": "downloaded",
-      "rows": 72,
-      "raw_path": "2026/1300/11414_FP2/stints.json"
-    },
-    {
-      "session_key": 11414,
-      "meeting_key": 1300,
-      "session": "FP2",
-      "endpoint": "race_control",
-      "status": "downloaded",
-      "rows": 118,
-      "raw_path": "2026/1300/11414_FP2/race_control.json"
-    },
-    {
-      "session_key": 11414,
-      "meeting_key": 1300,
-      "session": "FP2",
-      "endpoint": "position",
-      "status": "downloaded",
-      "rows": 785,
-      "raw_path": "2026/1300/11414_FP2/position.json"
-    },
-    {
-      "session_key": 11415,
-      "meeting_key": 1300,
-      "session": "FP3",
-      "endpoint": "session_result",
-      "status": "downloaded",
-      "rows": 22,
-      "raw_path": "2026/1300/11415_FP3/session_result.json"
-    },
-    {
-      "session_key": 11415,
-      "meeting_key": 1300,
-      "session": "FP3",
-      "endpoint": "weather",
-      "status": "downloaded",
-      "rows": 82,
-      "raw_path": "2026/1300/11415_FP3/weather.json"
-    },
-    {
-      "session_key": 11415,
-      "meeting_key": 1300,
-      "session": "FP3",
-      "endpoint": "laps",
-      "status": "downloaded",
-      "rows": 633,
-      "raw_path": "2026/1300/11415_FP3/laps.json"
-    },
-    {
-      "session_key": 11415,
-      "meeting_key": 1300,
-      "session": "FP3",
-      "endpoint": "stints",
-      "status": "downloaded",
-      "rows": 72,
-      "raw_path": "2026/1300/11415_FP3/stints.json"
-    },
-    {
-      "session_key": 11415,
-      "meeting_key": 1300,
-      "session": "FP3",
-      "endpoint": "race_control",
-      "status": "downloaded",
-      "rows": 145,
-      "raw_path": "2026/1300/11415_FP3/race_control.json"
-    },
-    {
-      "session_key": 11415,
-      "meeting_key": 1300,
-      "session": "FP3",
-      "endpoint": "position",
-      "status": "downloaded",
-      "rows": 1028,
-      "raw_path": "2026/1300/11415_FP3/position.json"
-    },
-    {
-      "session_key": 11416,
-      "meeting_key": 1300,
-      "session": "Q",
-      "endpoint": "session_result",
-      "status": "downloaded",
-      "rows": 22,
-      "raw_path": "2026/1300/11416_Q/session_result.json"
-    },
-    {
-      "session_key": 11416,
-      "meeting_key": 1300,
-      "session": "Q",
-      "endpoint": "weather",
-      "status": "downloaded",
-      "rows": 78,
-      "raw_path": "2026/1300/11416_Q/weather.json"
-    },
-    {
-      "session_key": 11416,
-      "meeting_key": 1300,
-      "session": "Q",
-      "endpoint": "laps",
-      "status": "downloaded",
-      "rows": 395,
-      "raw_path": "2026/1300/11416_Q/laps.json"
-    },
-    {
-      "session_key": 11416,
-      "meeting_key": 1300,
-      "session": "Q",
-      "endpoint": "stints",
-      "status": "downloaded",
-      "rows": 75,
-      "raw_path": "2026/1300/11416_Q/stints.json"
-    },
-    {
-      "session_key": 11416,
-      "meeting_key": 1300,
-      "session": "Q",
-      "endpoint": "race_control",
-      "status": "downloaded",
-      "rows": 81,
-      "raw_path": "2026/1300/11416_Q/race_control.json"
-    },
-    {
-      "session_key": 11416,
-      "meeting_key": 1300,
-      "session": "Q",
-      "endpoint": "position",
-      "status": "downloaded",
-      "rows": 1459,
-      "raw_path": "2026/1300/11416_Q/position.json"
-    },
-    {
-      "session_key": 11420,
-      "meeting_key": 1300,
-      "session": "R",
-      "endpoint": "session_result",
-      "status": "downloaded",
-      "rows": 22,
-      "raw_path": "2026/1300/11420_R/session_result.json"
-    },
-    {
       "session_key": 11420,
       "meeting_key": 1300,
       "session": "R",
       "endpoint": "starting_grid",
       "status": "unavailable",
       "error": "Client error '404 Not Found' for url 'https://api.openf1.org/v1/starting_grid?session_key=11420'"
-    },
-    {
-      "session_key": 11420,
-      "meeting_key": 1300,
-      "session": "R",
-      "endpoint": "weather",
-      "status": "downloaded",
-      "rows": 148,
-      "raw_path": "2026/1300/11420_R/weather.json"
-    },
-    {
-      "session_key": 11420,
-      "meeting_key": 1300,
-      "session": "R",
-      "endpoint": "laps",
-      "status": "downloaded",
-      "rows": 989,
-      "raw_path": "2026/1300/11420_R/laps.json"
-    },
-    {
-      "session_key": 11420,
-      "meeting_key": 1300,
-      "session": "R",
-      "endpoint": "stints",
-      "status": "downloaded",
-      "rows": 45,
-      "raw_path": "2026/1300/11420_R/stints.json"
-    },
-    {
-      "session_key": 11420,
-      "meeting_key": 1300,
-      "session": "R",
-      "endpoint": "pit",
-      "status": "downloaded",
-      "rows": 23,
-      "raw_path": "2026/1300/11420_R/pit.json"
-    },
-    {
-      "session_key": 11420,
-      "meeting_key": 1300,
-      "session": "R",
-      "endpoint": "race_control",
-      "status": "downloaded",
-      "rows": 110,
-      "raw_path": "2026/1300/11420_R/race_control.json"
-    },
-    {
-      "session_key": 11420,
-      "meeting_key": 1300,
-      "session": "R",
-      "endpoint": "position",
-      "status": "downloaded",
-      "rows": 708,
-      "raw_path": "2026/1300/11420_R/position.json"
-    },
-    {
-      "session_key": 11420,
-      "meeting_key": 1300,
-      "session": "R",
-      "endpoint": "intervals",
-      "status": "downloaded",
-      "rows": 21166,
-      "raw_path": "2026/1300/11420_R/intervals.json"
-    },
-    {
-      "session_key": 11420,
-      "meeting_key": 1300,
-      "session": "R",
-      "endpoint": "overtakes",
-      "status": "downloaded",
-      "rows": 361,
-      "raw_path": "2026/1300/11420_R/overtakes.json"
-    },
-    {
-      "session_key": 11421,
-      "meeting_key": 1301,
-      "session": "FP1",
-      "endpoint": "session_result",
-      "status": "downloaded",
-      "rows": 22,
-      "raw_path": "2026/1301/11421_FP1/session_result.json"
-    },
-    {
-      "session_key": 11421,
-      "meeting_key": 1301,
-      "session": "FP1",
-      "endpoint": "weather",
-      "status": "downloaded",
-      "rows": 82,
-      "raw_path": "2026/1301/11421_FP1/weather.json"
-    },
-    {
-      "session_key": 11421,
-      "meeting_key": 1301,
-      "session": "FP1",
-      "endpoint": "laps",
-      "status": "downloaded",
-      "rows": 591,
-      "raw_path": "2026/1301/11421_FP1/laps.json"
-    },
-    {
-      "session_key": 11421,
-      "meeting_key": 1301,
-      "session": "FP1",
-      "endpoint": "stints",
-      "status": "downloaded",
-      "rows": 114,
-      "raw_path": "2026/1301/11421_FP1/stints.json"
-    },
-    {
-      "session_key": 11421,
-      "meeting_key": 1301,
-      "session": "FP1",
-      "endpoint": "race_control",
-      "status": "downloaded",
-      "rows": 49,
-      "raw_path": "2026/1301/11421_FP1/race_control.json"
-    },
-    {
-      "session_key": 11421,
-      "meeting_key": 1301,
-      "session": "FP1",
-      "endpoint": "position",
-      "status": "downloaded",
-      "rows": 656,
-      "raw_path": "2026/1301/11421_FP1/position.json"
-    },
-    {
-      "session_key": 11422,
-      "meeting_key": 1301,
-      "session": "FP2",
-      "endpoint": "session_result",
-      "status": "downloaded",
-      "rows": 22,
-      "raw_path": "2026/1301/11422_FP2/session_result.json"
-    },
-    {
-      "session_key": 11422,
-      "meeting_key": 1301,
-      "session": "FP2",
-      "endpoint": "weather",
-      "status": "downloaded",
-      "rows": 97,
-      "raw_path": "2026/1301/11422_FP2/weather.json"
-    },
-    {
-      "session_key": 11422,
-      "meeting_key": 1301,
-      "session": "FP2",
-      "endpoint": "laps",
-      "status": "downloaded",
-      "rows": 632,
-      "raw_path": "2026/1301/11422_FP2/laps.json"
-    },
-    {
-      "session_key": 11422,
-      "meeting_key": 1301,
-      "session": "FP2",
-      "endpoint": "stints",
-      "status": "downloaded",
-      "rows": 120,
-      "raw_path": "2026/1301/11422_FP2/stints.json"
-    },
-    {
-      "session_key": 11422,
-      "meeting_key": 1301,
-      "session": "FP2",
-      "endpoint": "race_control",
-      "status": "downloaded",
-      "rows": 89,
-      "raw_path": "2026/1301/11422_FP2/race_control.json"
-    },
-    {
-      "session_key": 11422,
-      "meeting_key": 1301,
-      "session": "FP2",
-      "endpoint": "position",
-      "status": "downloaded",
-      "rows": 463,
-      "raw_path": "2026/1301/11422_FP2/position.json"
-    },
-    {
-      "session_key": 11423,
-      "meeting_key": 1301,
-      "session": "FP3",
-      "endpoint": "session_result",
-      "status": "downloaded",
-      "rows": 22,
-      "raw_path": "2026/1301/11423_FP3/session_result.json"
-    },
-    {
-      "session_key": 11423,
-      "meeting_key": 1301,
-      "session": "FP3",
-      "endpoint": "weather",
-      "status": "downloaded",
-      "rows": 82,
-      "raw_path": "2026/1301/11423_FP3/weather.json"
-    },
-    {
-      "session_key": 11423,
-      "meeting_key": 1301,
-      "session": "FP3",
-      "endpoint": "laps",
-      "status": "downloaded",
-      "rows": 395,
-      "raw_path": "2026/1301/11423_FP3/laps.json"
-    },
-    {
-      "session_key": 11423,
-      "meeting_key": 1301,
-      "session": "FP3",
-      "endpoint": "stints",
-      "status": "downloaded",
-      "rows": 98,
-      "raw_path": "2026/1301/11423_FP3/stints.json"
-    },
-    {
-      "session_key": 11423,
-      "meeting_key": 1301,
-      "session": "FP3",
-      "endpoint": "race_control",
-      "status": "downloaded",
-      "rows": 26,
-      "raw_path": "2026/1301/11423_FP3/race_control.json"
-    },
-    {
-      "session_key": 11423,
-      "meeting_key": 1301,
-      "session": "FP3",
-      "endpoint": "position",
-      "status": "downloaded",
-      "rows": 452,
-      "raw_path": "2026/1301/11423_FP3/position.json"
-    },
-    {
-      "session_key": 11424,
-      "meeting_key": 1301,
-      "session": "Q",
-      "endpoint": "session_result",
-      "status": "downloaded",
-      "rows": 22,
-      "raw_path": "2026/1301/11424_Q/session_result.json"
-    },
-    {
-      "session_key": 11424,
-      "meeting_key": 1301,
-      "session": "Q",
-      "endpoint": "weather",
-      "status": "downloaded",
-      "rows": 76,
-      "raw_path": "2026/1301/11424_Q/weather.json"
-    },
-    {
-      "session_key": 11424,
-      "meeting_key": 1301,
-      "session": "Q",
-      "endpoint": "laps",
-      "status": "downloaded",
-      "rows": 276,
-      "raw_path": "2026/1301/11424_Q/laps.json"
-    },
-    {
-      "session_key": 11424,
-      "meeting_key": 1301,
-      "session": "Q",
-      "endpoint": "stints",
-      "status": "downloaded",
-      "rows": 92,
-      "raw_path": "2026/1301/11424_Q/stints.json"
-    },
-    {
-      "session_key": 11424,
-      "meeting_key": 1301,
-      "session": "Q",
-      "endpoint": "race_control",
-      "status": "downloaded",
-      "rows": 23,
-      "raw_path": "2026/1301/11424_Q/race_control.json"
-    },
-    {
-      "session_key": 11424,
-      "meeting_key": 1301,
-      "session": "Q",
-      "endpoint": "position",
-      "status": "downloaded",
-      "rows": 869,
-      "raw_path": "2026/1301/11424_Q/position.json"
-    },
-    {
-      "session_key": 11428,
-      "meeting_key": 1301,
-      "session": "R",
-      "endpoint": "session_result",
-      "status": "downloaded",
-      "rows": 22,
-      "raw_path": "2026/1301/11428_R/session_result.json"
     },
     {
       "session_key": 11428,
@@ -1296,76 +783,309 @@
       "error": "Client error '404 Not Found' for url 'https://api.openf1.org/v1/starting_grid?session_key=11428'"
     },
     {
-      "session_key": 11428,
-      "meeting_key": 1301,
+      "session_key": 11429,
+      "meeting_key": 1302,
+      "session": "FP1",
+      "endpoint": "session_result",
+      "status": "downloaded",
+      "rows": 22,
+      "raw_path": "2026/1302/11429_FP1/session_result.json"
+    },
+    {
+      "session_key": 11429,
+      "meeting_key": 1302,
+      "session": "FP1",
+      "endpoint": "weather",
+      "status": "downloaded",
+      "rows": 79,
+      "raw_path": "2026/1302/11429_FP1/weather.json"
+    },
+    {
+      "session_key": 11429,
+      "meeting_key": 1302,
+      "session": "FP1",
+      "endpoint": "laps",
+      "status": "downloaded",
+      "rows": 533,
+      "raw_path": "2026/1302/11429_FP1/laps.json"
+    },
+    {
+      "session_key": 11429,
+      "meeting_key": 1302,
+      "session": "FP1",
+      "endpoint": "stints",
+      "status": "downloaded",
+      "rows": 103,
+      "raw_path": "2026/1302/11429_FP1/stints.json"
+    },
+    {
+      "session_key": 11429,
+      "meeting_key": 1302,
+      "session": "FP1",
+      "endpoint": "race_control",
+      "status": "downloaded",
+      "rows": 52,
+      "raw_path": "2026/1302/11429_FP1/race_control.json"
+    },
+    {
+      "session_key": 11429,
+      "meeting_key": 1302,
+      "session": "FP1",
+      "endpoint": "position",
+      "status": "downloaded",
+      "rows": 811,
+      "raw_path": "2026/1302/11429_FP1/position.json"
+    },
+    {
+      "session_key": 11430,
+      "meeting_key": 1302,
+      "session": "FP2",
+      "endpoint": "session_result",
+      "status": "downloaded",
+      "rows": 22,
+      "raw_path": "2026/1302/11430_FP2/session_result.json"
+    },
+    {
+      "session_key": 11430,
+      "meeting_key": 1302,
+      "session": "FP2",
+      "endpoint": "weather",
+      "status": "downloaded",
+      "rows": 84,
+      "raw_path": "2026/1302/11430_FP2/weather.json"
+    },
+    {
+      "session_key": 11430,
+      "meeting_key": 1302,
+      "session": "FP2",
+      "endpoint": "laps",
+      "status": "downloaded",
+      "rows": 635,
+      "raw_path": "2026/1302/11430_FP2/laps.json"
+    },
+    {
+      "session_key": 11430,
+      "meeting_key": 1302,
+      "session": "FP2",
+      "endpoint": "stints",
+      "status": "downloaded",
+      "rows": 95,
+      "raw_path": "2026/1302/11430_FP2/stints.json"
+    },
+    {
+      "session_key": 11430,
+      "meeting_key": 1302,
+      "session": "FP2",
+      "endpoint": "race_control",
+      "status": "downloaded",
+      "rows": 119,
+      "raw_path": "2026/1302/11430_FP2/race_control.json"
+    },
+    {
+      "session_key": 11430,
+      "meeting_key": 1302,
+      "session": "FP2",
+      "endpoint": "position",
+      "status": "downloaded",
+      "rows": 687,
+      "raw_path": "2026/1302/11430_FP2/position.json"
+    },
+    {
+      "session_key": 11431,
+      "meeting_key": 1302,
+      "session": "FP3",
+      "endpoint": "session_result",
+      "status": "downloaded",
+      "rows": 22,
+      "raw_path": "2026/1302/11431_FP3/session_result.json"
+    },
+    {
+      "session_key": 11431,
+      "meeting_key": 1302,
+      "session": "FP3",
+      "endpoint": "weather",
+      "status": "downloaded",
+      "rows": 82,
+      "raw_path": "2026/1302/11431_FP3/weather.json"
+    },
+    {
+      "session_key": 11431,
+      "meeting_key": 1302,
+      "session": "FP3",
+      "endpoint": "laps",
+      "status": "downloaded",
+      "rows": 396,
+      "raw_path": "2026/1302/11431_FP3/laps.json"
+    },
+    {
+      "session_key": 11431,
+      "meeting_key": 1302,
+      "session": "FP3",
+      "endpoint": "stints",
+      "status": "downloaded",
+      "rows": 91,
+      "raw_path": "2026/1302/11431_FP3/stints.json"
+    },
+    {
+      "session_key": 11431,
+      "meeting_key": 1302,
+      "session": "FP3",
+      "endpoint": "race_control",
+      "status": "downloaded",
+      "rows": 65,
+      "raw_path": "2026/1302/11431_FP3/race_control.json"
+    },
+    {
+      "session_key": 11431,
+      "meeting_key": 1302,
+      "session": "FP3",
+      "endpoint": "position",
+      "status": "downloaded",
+      "rows": 667,
+      "raw_path": "2026/1302/11431_FP3/position.json"
+    },
+    {
+      "session_key": 11432,
+      "meeting_key": 1302,
+      "session": "Q",
+      "endpoint": "session_result",
+      "status": "downloaded",
+      "rows": 22,
+      "raw_path": "2026/1302/11432_Q/session_result.json"
+    },
+    {
+      "session_key": 11432,
+      "meeting_key": 1302,
+      "session": "Q",
+      "endpoint": "weather",
+      "status": "downloaded",
+      "rows": 82,
+      "raw_path": "2026/1302/11432_Q/weather.json"
+    },
+    {
+      "session_key": 11432,
+      "meeting_key": 1302,
+      "session": "Q",
+      "endpoint": "laps",
+      "status": "downloaded",
+      "rows": 305,
+      "raw_path": "2026/1302/11432_Q/laps.json"
+    },
+    {
+      "session_key": 11432,
+      "meeting_key": 1302,
+      "session": "Q",
+      "endpoint": "stints",
+      "status": "downloaded",
+      "rows": 104,
+      "raw_path": "2026/1302/11432_Q/stints.json"
+    },
+    {
+      "session_key": 11432,
+      "meeting_key": 1302,
+      "session": "Q",
+      "endpoint": "race_control",
+      "status": "downloaded",
+      "rows": 50,
+      "raw_path": "2026/1302/11432_Q/race_control.json"
+    },
+    {
+      "session_key": 11432,
+      "meeting_key": 1302,
+      "session": "Q",
+      "endpoint": "position",
+      "status": "downloaded",
+      "rows": 922,
+      "raw_path": "2026/1302/11432_Q/position.json"
+    },
+    {
+      "session_key": 11436,
+      "meeting_key": 1302,
+      "session": "R",
+      "endpoint": "session_result",
+      "status": "downloaded",
+      "rows": 22,
+      "raw_path": "2026/1302/11436_R/session_result.json"
+    },
+    {
+      "session_key": 11436,
+      "meeting_key": 1302,
+      "session": "R",
+      "endpoint": "starting_grid",
+      "status": "unavailable",
+      "error": "Client error '404 Not Found' for url 'https://api.openf1.org/v1/starting_grid?session_key=11436'"
+    },
+    {
+      "session_key": 11436,
+      "meeting_key": 1302,
       "session": "R",
       "endpoint": "weather",
       "status": "downloaded",
-      "rows": 144,
-      "raw_path": "2026/1301/11428_R/weather.json"
+      "rows": 151,
+      "raw_path": "2026/1302/11436_R/weather.json"
     },
     {
-      "session_key": 11428,
-      "meeting_key": 1301,
+      "session_key": 11436,
+      "meeting_key": 1302,
       "session": "R",
       "endpoint": "laps",
       "status": "downloaded",
-      "rows": 1135,
-      "raw_path": "2026/1301/11428_R/laps.json"
+      "rows": 1157,
+      "raw_path": "2026/1302/11436_R/laps.json"
     },
     {
-      "session_key": 11428,
-      "meeting_key": 1301,
+      "session_key": 11436,
+      "meeting_key": 1302,
       "session": "R",
       "endpoint": "stints",
       "status": "downloaded",
-      "rows": 63,
-      "raw_path": "2026/1301/11428_R/stints.json"
+      "rows": 58,
+      "raw_path": "2026/1302/11436_R/stints.json"
     },
     {
-      "session_key": 11428,
-      "meeting_key": 1301,
+      "session_key": 11436,
+      "meeting_key": 1302,
       "session": "R",
       "endpoint": "pit",
       "status": "downloaded",
-      "rows": 41,
-      "raw_path": "2026/1301/11428_R/pit.json"
+      "rows": 36,
+      "raw_path": "2026/1302/11436_R/pit.json"
     },
     {
-      "session_key": 11428,
-      "meeting_key": 1301,
+      "session_key": 11436,
+      "meeting_key": 1302,
       "session": "R",
       "endpoint": "race_control",
       "status": "downloaded",
-      "rows": 131,
-      "raw_path": "2026/1301/11428_R/race_control.json"
+      "rows": 163,
+      "raw_path": "2026/1302/11436_R/race_control.json"
     },
     {
-      "session_key": 11428,
-      "meeting_key": 1301,
+      "session_key": 11436,
+      "meeting_key": 1302,
       "session": "R",
       "endpoint": "position",
       "status": "downloaded",
-      "rows": 686,
-      "raw_path": "2026/1301/11428_R/position.json"
+      "rows": 605,
+      "raw_path": "2026/1302/11436_R/position.json"
     },
     {
-      "session_key": 11428,
-      "meeting_key": 1301,
+      "session_key": 11436,
+      "meeting_key": 1302,
       "session": "R",
       "endpoint": "intervals",
       "status": "downloaded",
-      "rows": 27816,
-      "raw_path": "2026/1301/11428_R/intervals.json"
+      "rows": 26151,
+      "raw_path": "2026/1302/11436_R/intervals.json"
     },
     {
-      "session_key": 11428,
-      "meeting_key": 1301,
+      "session_key": 11436,
+      "meeting_key": 1302,
       "session": "R",
       "endpoint": "overtakes",
       "status": "downloaded",
-      "rows": 391,
-      "raw_path": "2026/1301/11428_R/overtakes.json"
+      "rows": 309,
+      "raw_path": "2026/1302/11436_R/overtakes.json"
     }
   ]
 }

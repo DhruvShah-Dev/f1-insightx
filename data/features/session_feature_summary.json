@@ -1,7 +1,7 @@
 {
-  "driver_form_rows": 522,
-  "constructor_form_rows": 242,
-  "stint_model_input_rows": 6172,
-  "prediction_model_input_rows": 522,
+  "driver_form_rows": 542,
+  "constructor_form_rows": 253,
+  "stint_model_input_rows": 6400,
+  "prediction_model_input_rows": 542,
   "feature_version": "session_feature_stack_v2"
 }

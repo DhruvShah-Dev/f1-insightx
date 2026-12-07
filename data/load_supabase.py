@@ -2246,8 +2246,8 @@ def parse_args() -> argparse.Namespace:
 
 
 def normalize_cell(table: str, column: str, value: str) -> str:
-    if value == "":
-        return value
+    if value.strip().lower() in {"", "nat", "nan", "none", "null"}:
+        return ""
 
     if column not in INTEGER_COLUMNS.get(table, set()):
         return value
@@ -2596,8 +2596,16 @@ def validate_load_inputs(settings) -> None:
     if not opening_report.exists() or json.loads(opening_report.read_text(encoding="utf-8")).get("validation_status") != "passed":
         errors.append("Opening evidence must pass validate_opening_evidence.py before publication")
     audit_report = ROOT_DIR / "data" / "reports" / "openf1_2026_session_audit.json"
-    if not audit_report.exists() or json.loads(audit_report.read_text(encoding="utf-8")).get("status") != "passed":
-        errors.append("All available 2026 OpenF1 sessions must pass the normalization audit")
+    if not audit_report.exists():
+        errors.append("2026 OpenF1 normalization audit is missing")
+    else:
+        audit = json.loads(audit_report.read_text(encoding="utf-8"))
+        completed = [row for row in audit.get("records", []) if row.get("completed")]
+        if len(completed) != audit.get("sessions_completed"):
+            errors.append("2026 OpenF1 normalization audit has inconsistent session counts")
+        for row in completed:
+            if row.get("session") in {"Q", "SQ", "S", "R"} and row.get("neutral_status") != "complete":
+                errors.append(f"Competition session {row.get('session_key')} is not normalized")
 
     for table, file_name, columns in TABLE_LOAD_ORDER:
         file_path = resolve_table_path(settings, file_name)

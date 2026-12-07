@@ -1,10 +1,11 @@
 {
-  "build_version": "product_manifest_20261204T030715Z",
-  "generated_at": "2026-12-04T03:07:15Z",
+  "build_version": "product_manifest_20261207T192717Z",
+  "generated_at": "2026-12-07T19:27:17Z",
   "overall_status": "passed",
   "schema_version": 1,
   "surfaces": {
     "analytics": {
+      "applicability": "active",
       "artifact_paths": [
         "data/analytics/analytics_session_index.csv",
         "data/analytics/analytics_driver_comparison.csv",
@@ -15,21 +16,21 @@
         "data/analytics/analytics_energy_proxy_comparison.csv",
         "data/analytics/analytics_track_summary.csv"
       ],
-      "build_version": "analytics_views_20261204T025808Z",
+      "build_version": "analytics_views_20261207T185829Z",
       "errors": [],
-      "generated_at": "2026-12-04T02:58:08Z",
+      "generated_at": "2026-12-07T18:58:29Z",
       "last_validation_command": "python validate_analytics_views.py",
       "last_validation_result": "passed",
       "quality_report": "data/reports/analytics_quality_report.json",
       "row_counts": {
-        "analytics_braking_comparison": 185471,
-        "analytics_driver_comparison": 23329,
-        "analytics_energy_proxy_comparison": 160184,
-        "analytics_segment_comparison": 185471,
-        "analytics_session_index": 106,
-        "analytics_straight_comparison": 160184,
-        "analytics_throttle_comparison": 185471,
-        "analytics_track_summary": 106
+        "analytics_braking_comparison": 192031,
+        "analytics_driver_comparison": 24149,
+        "analytics_energy_proxy_comparison": 166114,
+        "analytics_segment_comparison": 192031,
+        "analytics_session_index": 110,
+        "analytics_straight_comparison": 166114,
+        "analytics_throttle_comparison": 192031,
+        "analytics_track_summary": 110
       },
       "source_files": [
         "data/telemetry_features",
@@ -41,19 +42,20 @@
       "warnings": []
     },
     "analytics_index": {
+      "applicability": "active",
       "artifact_paths": [
         "data/analytics/indexed/analytics_session_manifest.json",
         "data/analytics/indexed/sessions"
       ],
-      "build_version": "analytics_index_20261204T025929Z",
+      "build_version": "analytics_index_20261207T185951Z",
       "errors": [],
-      "generated_at": "2026-12-04T02:59:29Z",
+      "generated_at": "2026-12-07T18:59:51Z",
       "last_validation_command": "python data/build_analytics_indexes.py && python validate_analytics_views.py",
       "last_validation_result": "passed",
       "quality_report": "data/reports/analytics_index_report.json",
       "row_counts": {
         "analytics_session_manifest": 1,
-        "sessions": 106
+        "sessions": 110
       },
       "source_files": [
         "data/analytics/*.csv"
@@ -64,6 +66,7 @@
       "warnings": []
     },
     "canonical_sessions": {
+      "applicability": "active",
       "artifact_paths": [
         "data/canonical_sessions/laps_canonical.csv",
         "data/canonical_sessions/results_canonical.csv",
@@ -71,18 +74,18 @@
         "data/canonical_sessions/session_summary_canonical.csv",
         "data/canonical_sessions/drivers_canonical.csv"
       ],
-      "build_version": "canonical_sessions_20261204T025512Z",
+      "build_version": "canonical_sessions_20261207T185457Z",
       "errors": [],
-      "generated_at": "2026-12-04T02:55:12Z",
+      "generated_at": "2026-12-07T18:54:57Z",
       "last_validation_command": "python validate_canonical_sessions.py",
       "last_validation_result": "passed",
       "quality_report": "data/reports/canonical_sessions_quality.json",
       "row_counts": {
         "drivers_canonical": 36,
-        "laps_canonical": 64106,
-        "results_canonical": 2365,
-        "session_summary_canonical": 2328,
-        "stints_canonical": 8395
+        "laps_canonical": 66486,
+        "results_canonical": 2449,
+        "session_summary_canonical": 2411,
+        "stints_canonical": 8724
       },
       "source_files": [
         "data/staged/sessions",
@@ -94,17 +97,18 @@
       "warnings": []
     },
     "opening_evidence": {
+      "applicability": "active",
       "artifact_paths": [
         "data/race_analysis/race_analysis_opening_positions.csv"
       ],
-      "build_version": "opening_evidence_20261204T030558Z",
+      "build_version": "opening_evidence_20261207T190621Z",
       "errors": [],
-      "generated_at": "2026-12-04T03:05:58Z",
+      "generated_at": "2026-12-07T19:06:21Z",
       "last_validation_command": "python data/build_opening_evidence.py && python validate_opening_evidence.py",
       "last_validation_result": "passed",
       "quality_report": "data/reports/opening_evidence_quality_report.json",
       "row_counts": {
-        "race_analysis_opening_positions": 2092
+        "race_analysis_opening_positions": 2203
       },
       "source_files": [
         "data/raw/openf1/2026",
@@ -116,6 +120,7 @@
       "warnings": []
     },
     "race_analysis": {
+      "applicability": "active",
       "artifact_paths": [
         "data/race_analysis/race_analysis_index.csv",
         "data/race_analysis/race_analysis_summary.csv",
@@ -134,25 +139,25 @@
       ],
       "build_version": "race-analysis-v1",
       "errors": [],
-      "generated_at": "2026-12-04T02:59:53Z",
+      "generated_at": "2026-12-07T19:01:05Z",
       "last_validation_command": "python data/build_race_analysis_views.py && python validate_race_analysis_views.py",
       "last_validation_result": "passed",
       "quality_report": "data/reports/race_analysis_quality_report.json",
       "row_counts": {
-        "race_analysis_index": 22,
-        "race_analysis_links": 66,
+        "race_analysis_index": 23,
+        "race_analysis_links": 69,
         "race_analysis_neutralization_phases": 91,
-        "race_analysis_pace_evolution": 25608,
-        "race_analysis_pit_strategy": 896,
-        "race_analysis_position_changes": 482,
+        "race_analysis_pace_evolution": 26708,
+        "race_analysis_pit_strategy": 930,
+        "race_analysis_position_changes": 503,
         "race_analysis_position_swing_events": 3272,
         "race_analysis_position_timeline": 19586,
-        "race_analysis_stints": 1377,
-        "race_analysis_story_points": 81,
-        "race_analysis_summary": 22,
-        "race_analysis_track_status": 1329,
+        "race_analysis_stints": 1432,
+        "race_analysis_story_points": 83,
+        "race_analysis_summary": 23,
+        "race_analysis_track_status": 1387,
         "race_analysis_traffic_proxy": 19627,
-        "race_analysis_weather_context": 1329
+        "race_analysis_weather_context": 1387
       },
       "source_files": [
         "data/canonical_sessions",
@@ -166,6 +171,7 @@
       "warnings": []
     },
     "race_evidence": {
+      "applicability": "active",
       "artifact_paths": [
         "data/race_analysis/race_analysis_events.csv",
         "data/race_analysis/race_analysis_gap_timeline.csv",
@@ -175,20 +181,20 @@
         "data/race_analysis/race_analysis_featured_lap_sectors.csv",
         "data/reports/decisive_lap_quality_report.json"
       ],
-      "build_version": "race_evidence_20261204T030057Z",
+      "build_version": "race_evidence_20261207T190209Z",
       "errors": [],
-      "generated_at": "2026-12-04T03:00:57Z",
+      "generated_at": "2026-12-07T19:02:09Z",
       "last_validation_command": "python data/build_race_evidence.py && python data/build_decisive_lap_evidence.py && python validate_race_evidence.py && python validate_decisive_lap_evidence.py",
       "last_validation_result": "passed",
       "quality_report": "data/reports/race_evidence_quality_report.json",
       "row_counts": {
         "decisive_lap_quality_report": 1,
-        "race_analysis_events": 12368,
-        "race_analysis_evidence_manifest": 22,
-        "race_analysis_featured_lap_sectors": 830,
-        "race_analysis_featured_laps": 44,
-        "race_analysis_gap_timeline": 25408,
-        "race_analysis_lap_traces": 131540
+        "race_analysis_events": 12957,
+        "race_analysis_evidence_manifest": 23,
+        "race_analysis_featured_lap_sectors": 867,
+        "race_analysis_featured_laps": 46,
+        "race_analysis_gap_timeline": 26506,
+        "race_analysis_lap_traces": 137460
       },
       "source_files": [
         "data/staged/openf1/2026",
@@ -200,6 +206,7 @@
       "warnings": []
     },
     "race_week": {
+      "applicability": "inactive",
       "artifact_paths": [
         "data/race_week/race_week_overview.csv",
         "data/race_week/race_week_driver_board.csv",
@@ -208,19 +215,19 @@
         "data/race_week/race_week_storylines.csv",
         "data/race_week/race_week_confidence.csv"
       ],
-      "build_version": "race_week_20261204T030653Z",
+      "build_version": "race_week_20261207T192710Z",
       "errors": [],
-      "generated_at": "2026-12-04T03:06:53Z",
+      "generated_at": "2026-12-07T19:27:10Z",
       "last_validation_command": "python build_product_manifest.py && python validate_product_manifest.py",
       "last_validation_result": "passed",
       "quality_report": null,
       "row_counts": {
-        "race_week_confidence": 34,
-        "race_week_constructor_board": 11,
-        "race_week_driver_board": 22,
-        "race_week_overview": 1,
-        "race_week_storylines": 2,
-        "race_week_strategy": 22
+        "race_week_confidence": 0,
+        "race_week_constructor_board": 0,
+        "race_week_driver_board": 0,
+        "race_week_overview": 0,
+        "race_week_storylines": 0,
+        "race_week_strategy": 0
       },
       "source_files": [
         "data/curated",
@@ -229,16 +236,19 @@
       "stale_after_hours": 720,
       "surface": "race_week",
       "validation_status": "passed",
-      "warnings": []
+      "warnings": [
+        "No upcoming race; this pre-race surface is inactive after the season."
+      ]
     },
     "season_state": {
+      "applicability": "active",
       "artifact_paths": [
         "data/season_state.json",
         "data/reports/season_state_quality_report.json"
       ],
-      "build_version": "season_state_20261204T030711Z",
+      "build_version": "season_state_20261207T190759Z",
       "errors": [],
-      "generated_at": "2026-12-04T03:07:11Z",
+      "generated_at": "2026-12-07T19:07:59Z",
       "last_validation_command": "python build_season_state.py && python validate_season_state.py",
       "last_validation_result": "passed",
       "quality_report": "data/reports/season_state_quality_report.json",
@@ -260,6 +270,7 @@
       "warnings": []
     },
     "strategy_lab": {
+      "applicability": "inactive",
       "artifact_paths": [
         "data/strategy_lab/strategy_lab_overview.csv",
         "data/strategy_lab/strategy_features.csv",
@@ -269,20 +280,20 @@
         "data/strategy_lab/driver_strategy_profile.csv",
         "data/strategy_lab/constructor_strategy_profile.csv"
       ],
-      "build_version": "strategy_lab_20261204T030659Z",
+      "build_version": "strategy_lab_20261207T192712Z",
       "errors": [],
-      "generated_at": "2026-12-04T03:06:59Z",
+      "generated_at": "2026-12-07T19:27:12Z",
       "last_validation_command": "python data/build_strategy_lab_layers.py",
       "last_validation_result": "passed",
       "quality_report": "data/reports/strategy_lab_signal_quality.json",
       "row_counts": {
-        "constructor_strategy_profile": 11,
-        "driver_strategy_profile": 22,
-        "pit_window": 132,
-        "race_projection": 22,
-        "strategy_comparison": 88,
-        "strategy_features": 22,
-        "strategy_lab_overview": 1
+        "constructor_strategy_profile": 0,
+        "driver_strategy_profile": 0,
+        "pit_window": 0,
+        "race_projection": 0,
+        "strategy_comparison": 0,
+        "strategy_features": 0,
+        "strategy_lab_overview": 0
       },
       "source_files": [
         "data/canonical_sessions",
@@ -292,9 +303,12 @@
       "stale_after_hours": 720,
       "surface": "strategy_lab",
       "validation_status": "passed",
-      "warnings": []
+      "warnings": [
+        "No upcoming race; this pre-race surface is inactive after the season."
+      ]
     },
     "telemetry_features": {
+      "applicability": "active",
       "artifact_paths": [
         "data/telemetry_features/telemetry_lap_summary.csv",
         "data/telemetry_features/corner_speed_profile.csv",
@@ -304,20 +318,20 @@
         "data/telemetry_features/energy_deployment_proxy.csv",
         "data/telemetry_features/driver_corner_delta.csv"
       ],
-      "build_version": "telemetry_features_20261204T025727Z",
+      "build_version": "telemetry_features_20261207T185729Z",
       "errors": [],
-      "generated_at": "2026-12-04T02:57:27Z",
+      "generated_at": "2026-12-07T18:57:29Z",
       "last_validation_command": "python validate_telemetry_features.py",
       "last_validation_result": "passed",
       "quality_report": "data/reports/telemetry_feature_quality.json",
       "row_counts": {
-        "corner_braking_profile": 18168,
-        "corner_speed_profile": 18168,
-        "corner_throttle_profile": 18168,
-        "driver_corner_delta": 18168,
-        "energy_deployment_proxy": 15715,
-        "straight_speed_profile": 15715,
-        "telemetry_lap_summary": 2275
+        "corner_braking_profile": 18832,
+        "corner_speed_profile": 18832,
+        "corner_throttle_profile": 18832,
+        "driver_corner_delta": 18832,
+        "energy_deployment_proxy": 16316,
+        "straight_speed_profile": 16316,
+        "telemetry_lap_summary": 2358
       },
       "source_files": [
         "data/canonical_sessions",

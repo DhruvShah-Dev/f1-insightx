@@ -1,88 +1,64 @@
 {
   "audit": {
     "latest_analytics_race": {
-      "circuit_id": "losail",
-      "id": "2026-22-losail",
-      "race_name": "Qatar Grand Prix",
-      "round": 22,
-      "scheduled_at": "2026-11-29T16:00:00Z",
+      "circuit_id": "yas_marina",
+      "id": "2026-23-yas_marina",
+      "race_name": "Abu Dhabi Grand Prix",
+      "round": 23,
+      "scheduled_at": "2026-12-06T13:00:00Z",
       "season": 2026,
       "status": "data_available"
     },
     "latest_canonical_race": {
-      "circuit_id": "losail",
-      "id": "2026-22-losail",
-      "race_name": "Qatar Grand Prix",
-      "round": 22,
-      "scheduled_at": "2026-11-29T16:00:00Z",
+      "circuit_id": "yas_marina",
+      "id": "2026-23-yas_marina",
+      "race_name": "Abu Dhabi Grand Prix",
+      "round": 23,
+      "scheduled_at": "2026-12-06T13:00:00Z",
       "season": 2026,
       "status": "data_available"
     },
     "latest_completed_by_schedule": {
-      "circuit_id": "losail",
-      "id": "2026-22-losail",
-      "race_name": "Qatar Grand Prix",
-      "round": 22,
-      "scheduled_at": "2026-11-29T16:00:00Z",
+      "circuit_id": "yas_marina",
+      "id": "2026-23-yas_marina",
+      "race_name": "Abu Dhabi Grand Prix",
+      "round": 23,
+      "scheduled_at": "2026-12-06T13:00:00Z",
       "season": 2026,
       "status": "completed_by_schedule"
     },
     "latest_race_analysis_race": {
-      "circuit_id": "losail",
-      "id": "2026-22-losail",
-      "race_name": "Qatar Grand Prix",
-      "round": 22,
-      "scheduled_at": "2026-11-29T16:00:00Z",
+      "circuit_id": "yas_marina",
+      "id": "2026-23-yas_marina",
+      "race_name": "Abu Dhabi Grand Prix",
+      "round": 23,
+      "scheduled_at": "2026-12-06T13:00:00Z",
       "season": 2026,
       "status": "race_analysis_available"
     },
     "latest_results_race": {
-      "circuit_id": "losail",
-      "id": "2026-22-losail",
-      "race_name": "Qatar Grand Prix",
-      "round": 22,
-      "scheduled_at": "2026-11-29T16:00:00Z",
+      "circuit_id": "yas_marina",
+      "id": "2026-23-yas_marina",
+      "race_name": "Abu Dhabi Grand Prix",
+      "round": 23,
+      "scheduled_at": "2026-12-06T13:00:00Z",
       "season": 2026,
       "status": "results_available"
     },
     "latest_telemetry_race": {
-      "circuit_id": "losail",
-      "id": "2026-22-losail",
-      "race_name": "Qatar Grand Prix",
-      "round": 22,
-      "scheduled_at": "2026-11-29T16:00:00Z",
+      "circuit_id": "yas_marina",
+      "id": "2026-23-yas_marina",
+      "race_name": "Abu Dhabi Grand Prix",
+      "round": 23,
+      "scheduled_at": "2026-12-06T13:00:00Z",
       "season": 2026,
       "status": "data_available"
     },
-    "next_race": {
-      "circuit_id": "yas_marina",
-      "id": "2026-23-yas_marina",
-      "race_name": "Abu Dhabi Grand Prix",
-      "round": 23,
-      "scheduled_at": "2026-12-06T13:00:00Z",
-      "season": 2026,
-      "status": "upcoming"
-    },
-    "race_week_product_race": {
-      "circuit_id": "yas_marina",
-      "id": "2026-23-yas_marina",
-      "race_name": "Abu Dhabi Grand Prix",
-      "round": 23,
-      "scheduled_at": "2026-12-06T13:00:00Z",
-      "season": 2026,
-      "status": "race_week_product_available"
-    },
-    "strategy_lab_product_race": {
-      "circuit_id": "yas_marina",
-      "id": "2026-23-yas_marina",
-      "race_name": "Abu Dhabi Grand Prix",
-      "round": 23,
-      "scheduled_at": null,
-      "season": 2026,
-      "status": "strategy_lab_available"
-    }
+    "next_race": null,
+    "race_week_product_race": null,
+    "strategy_lab_product_race": null
   },
-  "build_version": "season_state_20261204T030718Z",
+  "build_version": "season_state_20261207T192721Z",
   "data_gaps": {
     "clean_lap_filtering": "inferred/proxy",
     "drs_gap_context": "partial",
@@ -94,7 +70,7 @@
     "weather": "available"
   },
   "errors": [],
-  "generated_at": "2026-12-04T03:07:18Z",
+  "generated_at": "2026-12-07T19:27:21Z",
   "missing_data_flags": [],
   "schema_version": 1,
   "status": "passed",

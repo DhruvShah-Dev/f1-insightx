@@ -11,6 +11,7 @@ import {
   Trophy,
 } from "iconoir-react/regular";
 import { SiteShell } from "@/components/site-shell";
+import { nextRace } from "@/data/season";
 import { team } from "@/data/teams";
 import { getChampionship } from "@/lib/f1.functions";
 import { pageSeo } from "@/lib/seo";
@@ -84,7 +85,7 @@ function Championship() {
               <p className="cp-overline">Season {data.season} <span /> Round {data.round}</p>
               <h1>Championship<span className="cp-heading-dot">.</span></h1>
             </div>
-            <div className="cp-heading-aside"><span className="cp-live-dot" /> Standings through round {data.round}</div>
+            <div className="cp-heading-aside"><span className="cp-live-dot" /> {nextRace.seasonComplete ? "Final standings" : `Standings through round ${data.round}`}</div>
           </header>
 
           <section className="cp-leaders" aria-label="Championship leaders">

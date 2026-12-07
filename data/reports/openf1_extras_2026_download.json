@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-04T02:16:37.378423+00:00",
+  "checked_at": "2026-12-07T18:23:54.605428+00:00",
   "season": 2026,
   "counts": {
     "unavailable": 23,
-    "existing": 129,
-    "downloaded": 14
+    "existing": 143,
+    "downloaded": 7
   },
   "records": [
     {
@@ -946,95 +946,130 @@
       "session_key": 11413,
       "session": "FP1",
       "endpoint": "team_radio",
-      "status": "downloaded",
-      "rows": 5
+      "status": "existing"
     },
     {
       "session_key": 11414,
       "session": "FP2",
       "endpoint": "team_radio",
-      "status": "downloaded",
-      "rows": 13
+      "status": "existing"
     },
     {
       "session_key": 11415,
       "session": "FP3",
       "endpoint": "team_radio",
-      "status": "downloaded",
-      "rows": 11
+      "status": "existing"
     },
     {
       "session_key": 11416,
       "session": "Q",
       "endpoint": "team_radio",
-      "status": "downloaded",
-      "rows": 18
+      "status": "existing"
     },
     {
       "session_key": 11420,
       "session": "R",
       "endpoint": "team_radio",
-      "status": "downloaded",
-      "rows": 21
+      "status": "existing"
     },
     {
       "session_key": 11420,
       "session": "R",
       "endpoint": "championship_drivers",
-      "status": "downloaded",
-      "rows": 25
+      "status": "existing"
     },
     {
       "session_key": 11420,
       "session": "R",
       "endpoint": "championship_teams",
-      "status": "downloaded",
-      "rows": 11
+      "status": "existing"
     },
     {
       "session_key": 11421,
       "session": "FP1",
       "endpoint": "team_radio",
-      "status": "downloaded",
-      "rows": 13
+      "status": "existing"
     },
     {
       "session_key": 11422,
       "session": "FP2",
       "endpoint": "team_radio",
-      "status": "downloaded",
-      "rows": 11
+      "status": "existing"
     },
     {
       "session_key": 11423,
       "session": "FP3",
       "endpoint": "team_radio",
-      "status": "downloaded",
-      "rows": 11
+      "status": "existing"
     },
     {
       "session_key": 11424,
       "session": "Q",
       "endpoint": "team_radio",
-      "status": "downloaded",
-      "rows": 13
+      "status": "existing"
     },
     {
       "session_key": 11428,
       "session": "R",
       "endpoint": "team_radio",
-      "status": "downloaded",
-      "rows": 24
+      "status": "existing"
     },
     {
       "session_key": 11428,
+      "session": "R",
+      "endpoint": "championship_drivers",
+      "status": "existing"
+    },
+    {
+      "session_key": 11428,
+      "session": "R",
+      "endpoint": "championship_teams",
+      "status": "existing"
+    },
+    {
+      "session_key": 11429,
+      "session": "FP1",
+      "endpoint": "team_radio",
+      "status": "downloaded",
+      "rows": 10
+    },
+    {
+      "session_key": 11430,
+      "session": "FP2",
+      "endpoint": "team_radio",
+      "status": "downloaded",
+      "rows": 10
+    },
+    {
+      "session_key": 11431,
+      "session": "FP3",
+      "endpoint": "team_radio",
+      "status": "downloaded",
+      "rows": 10
+    },
+    {
+      "session_key": 11432,
+      "session": "Q",
+      "endpoint": "team_radio",
+      "status": "downloaded",
+      "rows": 16
+    },
+    {
+      "session_key": 11436,
+      "session": "R",
+      "endpoint": "team_radio",
+      "status": "downloaded",
+      "rows": 23
+    },
+    {
+      "session_key": 11436,
       "session": "R",
       "endpoint": "championship_drivers",
       "status": "downloaded",
       "rows": 25
     },
     {
-      "session_key": 11428,
+      "session_key": 11436,
       "session": "R",
       "endpoint": "championship_teams",
       "status": "downloaded",

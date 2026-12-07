@@ -175,6 +175,22 @@ def csv_row_count(path: Path) -> int:
         return max(sum(1 for _ in handle) - 1, 0)
 
 
+def has_upcoming_race() -> bool:
+    races_path = DATA_DIR / "curated" / "races.csv"
+    if not races_path.exists():
+        return False
+    now = datetime.now(UTC)
+    with races_path.open("r", encoding="utf-8", newline="") as handle:
+        for row in csv.DictReader(handle):
+            try:
+                scheduled = datetime.fromisoformat(str(row.get("scheduled_at", "")).replace("Z", "+00:00"))
+            except ValueError:
+                continue
+            if scheduled > now:
+                return True
+    return False
+
+
 def first_csv_metadata(paths: list[Path]) -> tuple[str | None, str | None]:
     for path in paths:
         if not path.exists() or path.suffix.lower() != ".csv":
@@ -247,7 +263,12 @@ def build_surface(name: str, config: dict[str, Any]) -> dict[str, Any]:
             row_counts[path.name] = sum(1 for child in path.rglob("*") if child.is_file())
 
     errors = report_errors(report)
+    inactive = name in {"race_week", "strategy_lab"} and not has_upcoming_race()
     zero_rows = [key for key, value in row_counts.items() if value == 0]
+    if inactive and zero_rows and len(zero_rows) == len(row_counts):
+        warnings.append("No upcoming race; this pre-race surface is inactive after the season.")
+        errors = [error for error in errors if not error.endswith(" has zero rows")]
+        zero_rows = []
     if zero_rows:
         errors.extend(f"{key} has zero rows" for key in zero_rows)
     if missing:
@@ -260,6 +281,7 @@ def build_surface(name: str, config: dict[str, Any]) -> dict[str, Any]:
 
     return {
         "surface": name,
+        "applicability": "inactive" if inactive else "active",
         "generated_at": generated_at,
         "build_version": build_version,
         "source_files": config["source_files"],

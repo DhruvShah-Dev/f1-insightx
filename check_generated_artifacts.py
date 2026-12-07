@@ -1,8 +1,9 @@
 from __future__ import annotations
 
 import fnmatch
+import json
 import subprocess
-from pathlib import PurePosixPath
+from pathlib import Path, PurePosixPath
 
 BLOCKED_PATTERNS = [
     "data/raw/**",
@@ -27,6 +28,18 @@ RELEASE_REPORTS = {
     "data/reports/opening_evidence_quality_report.json",
     "data/reports/decisive_lap_quality_report.json",
 }
+MAX_RUNTIME_TRACE_BYTES = 64 * 1024
+TRACE_ROOT = Path("data/analytics/indexed/traces")
+
+
+def compact_runtime_trace(path: str) -> bool:
+    manifest_path = TRACE_ROOT / "analytics_trace_manifest.json"
+    if not manifest_path.exists() or not path.startswith(f"{TRACE_ROOT.as_posix()}/"):
+        return False
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    files = {row.get("file") for row in manifest.get("sessions", {}).values() if isinstance(row, dict)}
+    target = Path(path)
+    return target.name in files and target.is_file() and target.stat().st_size <= MAX_RUNTIME_TRACE_BYTES
 
 
 def new_files() -> list[str]:
@@ -52,7 +65,7 @@ def main() -> None:
     violations = sorted(
         path
         for path in added
-        if path not in RELEASE_REPORTS and not path.endswith(".gitkeep")
+        if path not in RELEASE_REPORTS and not path.endswith(".gitkeep") and not compact_runtime_trace(path)
         and any(matches(path, pattern) for pattern in BLOCKED_PATTERNS)
     )
 

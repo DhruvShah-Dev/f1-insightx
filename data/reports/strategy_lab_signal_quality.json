@@ -1,12 +1,12 @@
 {
   "model_version": "strategy_lab_model_v2",
   "telemetry_signal_coverage": {
-    "rows": 22,
-    "drivers_with_signals": 22,
+    "rows": 0,
+    "drivers_with_signals": 0,
     "missing_signal_count": 0
   },
   "track_archetype_coverage": {
-    "rows": 22,
+    "rows": 23,
     "archetypes": [
       "braking-heavy",
       "high-degradation",
@@ -16,9 +16,9 @@
     ]
   },
   "proxy_confidence_distribution": {
-    "min": 0.0,
-    "median": 0.55,
-    "max": 0.55
+    "min": null,
+    "median": null,
+    "max": null
   },
   "formula_notes": {
     "corner_speed_strength": "1 - mean speed_delta_vs_session_best normalized to a 0-35 kph practical range",
@@ -31,5 +31,7 @@
     "clipping_risk_proxy": "mean speed plateau proxy on straights"
   },
   "proxy_note": "Energy deployment fields are proxy-derived from precomputed telemetry features only; no true ERS or battery state is available.",
-  "validation_errors": []
+  "validation_errors": [
+    "telemetry_strategy_signals has zero rows"
+  ]
 }

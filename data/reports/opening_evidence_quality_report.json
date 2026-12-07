@@ -1,7 +1,7 @@
 {
-  "races_expected": 22,
-  "races_built": 22,
-  "rows": 2092,
+  "races_expected": 23,
+  "races_built": 23,
+  "rows": 2203,
   "coverage": [
     {
       "race_analysis_id": "2026-01-albert_park",
@@ -134,6 +134,12 @@
       "events": 214,
       "drivers": 21,
       "duration_ms": 88770
+    },
+    {
+      "race_analysis_id": "2026-23-yas_marina",
+      "events": 111,
+      "drivers": 21,
+      "duration_ms": 92840
     }
   ],
   "errors": [],

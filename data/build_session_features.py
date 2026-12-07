@@ -43,9 +43,14 @@ def build_driver_form_snapshots(session_summary: pd.DataFrame) -> pd.DataFrame:
         return pd.DataFrame()
 
     rows: list[dict[str, object]] = []
-    grouped = session_summary.groupby(["season", "round", "event_name", "driver", "team"], dropna=False)
+    grouped = session_summary.groupby(["season", "round", "event_name", "driver"], dropna=False)
 
-    for (season, round_number, event_name, driver, team), driver_rows in grouped:
+    for (season, round_number, event_name, driver), driver_rows in grouped:
+        # A source can report different team labels across one weekend. Keep one
+        # driver record per round and use the qualifying entry as the race team.
+        qualifying_rows = driver_rows[driver_rows["session_code"] == "Q"]
+        team_rows = qualifying_rows if not qualifying_rows.empty else driver_rows
+        team = team_rows["team"].mode().iloc[0]
         source_prefix = "openf1" if driver_rows.get("source_label", pd.Series(dtype=str)).astype(str).str.startswith("openf1").any() else "fastf1_legacy"
         fp1 = driver_rows[driver_rows["session_code"] == "FP1"]
         fp2 = driver_rows[driver_rows["session_code"] == "FP2"]

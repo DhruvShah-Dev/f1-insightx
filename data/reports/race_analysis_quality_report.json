@@ -2,12 +2,12 @@
   "build_version": "race-analysis-v1",
   "confidence_distribution": {
     "max": 1.0,
-    "mean": 0.768,
+    "mean": 0.765,
     "min": 0.35,
     "tier": "moderate"
   },
-  "generated_at": "2026-12-04T02:59:53Z",
-  "latest_race": "Qatar Grand Prix",
+  "generated_at": "2026-12-07T19:01:05Z",
+  "latest_race": "Abu Dhabi Grand Prix",
   "missing_data_flags": {
     "drs_window": "proxy_only_no_exact_gap_feed",
     "dynamic_gap_feed": "missing",
@@ -18,22 +18,22 @@
     "track_status": "partial",
     "traffic_proxy": "proxy_no_exact_gap_feed"
   },
-  "races_generated": 22,
+  "races_generated": 23,
   "rows": {
-    "index": 22,
-    "links": 66,
+    "index": 23,
+    "links": 69,
     "neutralization_phases": 91,
-    "pace_evolution": 25608,
-    "pit_strategy": 896,
-    "position_changes": 482,
+    "pace_evolution": 26708,
+    "pit_strategy": 930,
+    "position_changes": 503,
     "position_swing_events": 3272,
     "position_timeline": 19586,
-    "stints": 1377,
-    "story_points": 81,
-    "summary": 22,
-    "track_status": 1329,
+    "stints": 1432,
+    "story_points": 83,
+    "summary": 23,
+    "track_status": 1387,
     "traffic_proxy": 19627,
-    "weather_context": 1329
+    "weather_context": 1387
   },
   "season_coverage": [
     2026

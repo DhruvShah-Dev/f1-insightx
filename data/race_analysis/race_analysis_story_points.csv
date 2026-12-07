@@ -80,3 +80,5 @@ race_analysis_id,story_point_id,lap_number,phase,title,summary,evidence_type,dri
 2026-21-vegas,2026-21-vegas-story-02,26,middle,HAD showed stable tyre life,MEDIUM stint degradation measured at -5.47s/lap.,derived,HAD,Red Bull Racing,stint degradation slope,0.58,0.583,Traffic and fuel effects are approximated.
 2026-22-losail,2026-22-losail-story-01,58,result,ANT controlled the result,ANT won for Mercedes.,observed,ANT,Mercedes,classified result,0.9,0.937,
 2026-22-losail,2026-22-losail-story-02,56,closing,COL showed stable tyre life,MEDIUM stint degradation measured at -1.21s/lap.,derived,COL,Alpine,stint degradation slope,0.58,0.683,Traffic and fuel effects are approximated.
+2026-23-yas_marina,2026-23-yas_marina-story-01,58,result,VER controlled the result,VER won for Red Bull Racing.,observed,VER,Red Bull Racing,classified result,0.9,0.937,
+2026-23-yas_marina,2026-23-yas_marina-story-02,36,middle,BOR showed stable tyre life,SOFT stint degradation measured at -3.14s/lap.,derived,BOR,Audi,stint degradation slope,0.58,0.55,Traffic and fuel effects are approximated.

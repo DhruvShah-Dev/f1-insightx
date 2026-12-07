@@ -20,7 +20,7 @@ export const Route = createFileRoute("/raceweek")({
   loader: ({ context }) => context.queryClient.ensureQueryData(raceWeekQuery),
   head: () => pageSeo({
     title: "F1 Race Week: Track, Schedule and Predictions | F1 InsightX",
-    description: "Explore the next F1 circuit, weekend countdown, qualifying and race predictions, and session evidence as it arrives.",
+    description: "Explore the F1 circuit, session evidence, race results and season standings, with race week predictions when a new event is scheduled.",
     path: "/raceweek",
   }),
   component: RaceWeek,
@@ -54,6 +54,27 @@ function RaceWeek() {
   const { data } = useSuspenseQuery(raceWeekQuery);
   const now = useClock();
   if (!data) return <SiteShell fullWidth><p role="alert">Race week data is unavailable.</p></SiteShell>;
+
+  if (data.seasonComplete) return <SiteShell fullWidth><main className="rw-page">
+    <header className="rw-heading">
+      <div><p className="rw-overline">Season {data.season} / Complete</p><h1>Season complete</h1><p className="rw-subtitle">{data.raceName} closed the {data.season} championship.</p></div>
+      <div className="rw-countdown"><span>Final round</span><strong>Round {data.round}</strong><small>{timeInZone(data.scheduledAt, data.venueTimeZone)}</small></div>
+    </header>
+    <section className="rw-section" aria-labelledby="final-race-title">
+      <div className="rw-section-heading"><div><p className="rw-overline">01 / Final race</p><h2 id="final-race-title">{data.raceName}</h2></div><p>Results and race analysis are available for the final round.</p></div>
+      <p>{data.circuit.name} · {data.circuit.location ?? data.circuit.country}</p>
+      {data.lastCompleted?.slug ? <Link className="rw-analysis-link" to="/analysis/$slug" params={{ slug: data.lastCompleted.slug }}>Read the final race report ↗</Link> : null}
+    </section>
+    <section className="rw-section" aria-labelledby="final-standings-title">
+      <div className="rw-section-heading"><div><p className="rw-overline">02 / Championship</p><h2 id="final-standings-title">Final standings</h2></div><p>Confirmed points after round {data.round}.</p></div>
+      {data.championship.slice(0, 3).map((driver) => <p key={driver.code}>P{driver.position} · {driver.name} · {driver.points} points</p>)}
+      <Link className="rw-analysis-link" to="/championship">View the full championship ↗</Link>
+    </section>
+    <section className="rw-section" aria-labelledby="season-reports-title">
+      <div className="rw-section-heading"><div><p className="rw-overline">03 / Season archive</p><h2 id="season-reports-title">Every race, in focus</h2></div><p>Browse reports from the completed season.</p></div>
+      <Link className="rw-analysis-link" to="/analysis">Explore all race reports ↗</Link>
+    </section>
+  </main></SiteShell>;
 
   const sessions = [...data.sessions].sort((a, b) => a.startISO.localeCompare(b.startISO));
   const nextSession = sessions.find((session) => new Date(session.startISO).getTime() > now);

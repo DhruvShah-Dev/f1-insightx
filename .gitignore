@@ -24,12 +24,15 @@ data/ml/generated/
 # of git, including partitioned car telemetry and GPS files.
 data/raw/openf1/
 data/staged/openf1/
+data/raw/reference/seasons/*/qualifying/*.json
+data/raw/reference/seasons/*/results/*.json
 
 # Reproducible OpenF1 v2 build products. Durable copies live in the pipeline
 # archive; Git contains the builders, policy, schemas, and tests.
 data/staged/sessions/
 data/quarantine/
 data/canonical_sessions/
+data/analytics/indexed/sessions/*.json.gz
 data/reports/openf1_cleaning_quality.json
 data/reports/canonical_sessions_quality.json
 

@@ -1,1037 +1,367 @@
 id,season,round,race_id,driver_id,constructor_id,recommended_stop_count,preferred_primary_compound,preferred_secondary_compound,pit_window_start_lap,pit_window_end_lap,tyre_life_index,degradation_risk,strategy_confidence,rationale,source_label
-2026-01|ALB,2026,1,2026-01,ALB,"season  round  driver_id
-2026    1      ALB          Williams
-Name: constructor_id, dtype: object",2,HARD,HARD,41,49,27.0,15.948,0.82,"FP2 HARD stint showed 6 laps with 0.532s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-01|ALO,2026,1,2026-01,ALO,"season  round  driver_id
-2026    1      ALO          Aston Martin
-Name: constructor_id, dtype: object",2,SOFT,SOFT,6,14,6.0,-30.0,0.82,"FP2 SOFT stint showed 3 laps with -1.633s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-01|ANT,2026,1,2026-01,ANT,"season  round  driver_id
-2026    1      ANT          Mercedes
-Name: constructor_id, dtype: object",1,HARD,HARD,17,25,37.0,0.514,0.82,"FP2 HARD stint showed 15 laps with 0.017s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-01|BEA,2026,1,2026-01,BEA,"season  round  driver_id
-2026    1      BEA          Haas F1 Team
-Name: constructor_id, dtype: object",2,HARD,HARD,21,29,39.0,3.24,0.82,"FP2 HARD stint showed 14 laps with 0.108s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-01|BOR,2026,1,2026-01,BOR,"season  round  driver_id
-2026    1      BOR          Audi
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,7,15,27.0,-9.019,0.82,"FP2 MEDIUM stint showed 9 laps with -0.301s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-01|BOT,2026,1,2026-01,BOT,"season  round  driver_id
-2026    1      BOT          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,32,40,28.0,11.668,0.82,"FP2 MEDIUM stint showed 14 laps with 0.389s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-01|COL,2026,1,2026-01,COL,"season  round  driver_id
-2026    1      COL          Alpine
-Name: constructor_id, dtype: object",1,MEDIUM,MEDIUM,16,24,20.0,-1.557,0.82,"FP2 MEDIUM stint showed 10 laps with -0.052s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-01|GAS,2026,1,2026-01,GAS,"season  round  driver_id
-2026    1      GAS          Alpine
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,6,14,8.0,-30.0,0.82,"FP2 SOFT stint showed 4 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-01|HAD,2026,1,2026-01,HAD,"season  round  driver_id
-2026    1      HAD          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,42,50,24.0,18.608,0.82,"FP2 MEDIUM stint showed 12 laps with 0.620s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-01|HAM,2026,1,2026-01,HAM,"season  round  driver_id
-2026    1      HAM          Ferrari
-Name: constructor_id, dtype: object",2,HARD,HARD,36,44,31.0,13.328,0.82,"FP2 HARD stint showed 9 laps with 0.444s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-01|HUL,2026,1,2026-01,HUL,"season  round  driver_id
-2026    1      HUL          Audi
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,24,32,30.0,4.493,0.82,"FP2 MEDIUM stint showed 10 laps with 0.150s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-01|LAW,2026,1,2026-01,LAW,"season  round  driver_id
-2026    1      LAW          Racing Bulls
-Name: constructor_id, dtype: object",1,MEDIUM,MEDIUM,16,24,34.0,-0.627,0.82,"FP2 MEDIUM stint showed 13 laps with -0.021s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-01|LEC,2026,1,2026-01,LEC,"season  round  driver_id
-2026    1      LEC          Ferrari
-Name: constructor_id, dtype: object",2,HARD,HARD,20,28,10.0,-0.21,0.82,"FP2 HARD stint showed 5 laps with -0.007s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-01|LIN,2026,1,2026-01,LIN,"season  round  driver_id
-2026    1      LIN          Racing Bulls
-Name: constructor_id, dtype: object",1,SOFT,SOFT,7,15,36.0,-7.082,0.82,"FP2 SOFT stint showed 14 laps with -0.236s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-01|NOR,2026,1,2026-01,NOR,"season  round  driver_id
-2026    1      NOR          McLaren
-Name: constructor_id, dtype: object",2,HARD,SOFT,22,30,16.0,1.908,0.82,"FP2 HARD stint showed 6 laps with 0.064s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-01|OCO,2026,1,2026-01,OCO,"season  round  driver_id
-2026    1      OCO          Haas F1 Team
-Name: constructor_id, dtype: object",2,HARD,HARD,18,26,25.0,-0.945,0.82,"FP2 HARD stint showed 7 laps with -0.032s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-01|PER,2026,1,2026-01,PER,"season  round  driver_id
-2026    1      PER          Cadillac
-Name: constructor_id, dtype: object",2,SOFT,SOFT,22,30,2.0,0.0,0.82,"FP2 SOFT stint showed 1 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-01|PIA,2026,1,2026-01,PIA,"season  round  driver_id
-2026    1      PIA          McLaren
-Name: constructor_id, dtype: object",2,SOFT,HARD,36,44,21.0,13.129,0.82,"FP2 SOFT stint showed 9 laps with 0.438s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-01|RUS,2026,1,2026-01,RUS,"season  round  driver_id
-2026    1      RUS          Mercedes
-Name: constructor_id, dtype: object",1,HARD,HARD,15,23,31.0,-1.502,0.82,"FP2 HARD stint showed 13 laps with -0.050s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-01|SAI,2026,1,2026-01,SAI,"season  round  driver_id
-2026    1      SAI          Williams
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,15.0,-30.0,0.82,"FP2 MEDIUM stint showed 6 laps with -2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-01|STR,2026,1,2026-01,STR,"season  round  driver_id
-2026    1      STR          Aston Martin
-Name: constructor_id, dtype: object",2,SOFT,SOFT,6,14,4.0,-30.0,0.82,"FP2 SOFT stint showed 2 laps with -8.265s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-01|VER,2026,1,2026-01,VER,"season  round  driver_id
-2026    1      VER          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,20,28,10.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|ALB,2026,3,2026-03,ALB,"season  round  driver_id
-2026    3      ALB          Williams
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,19,27,19.0,0.0,0.82,"FP2 MEDIUM stint showed 9 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|ALO,2026,3,2026-03,ALO,"season  round  driver_id
-2026    3      ALO          Aston Martin
-Name: constructor_id, dtype: object",2,SOFT,SOFT,20,28,14.0,0.0,0.82,"FP2 SOFT stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|ANT,2026,3,2026-03,ANT,"season  round  driver_id
-2026    3      ANT          Mercedes
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,21,29,9.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|BEA,2026,3,2026-03,BEA,"season  round  driver_id
-2026    3      BEA          Haas F1 Team
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|BOR,2026,3,2026-03,BOR,"season  round  driver_id
-2026    3      BOR          Audi
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,22,30,3.0,0.0,0.82,"FP2 MEDIUM stint showed 1 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|BOT,2026,3,2026-03,BOT,"season  round  driver_id
-2026    3      BOT          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|COL,2026,3,2026-03,COL,"season  round  driver_id
-2026    3      COL          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|GAS,2026,3,2026-03,GAS,"season  round  driver_id
-2026    3      GAS          Alpine
-Name: constructor_id, dtype: object",2,HARD,HARD,19,27,19.0,0.0,0.82,"FP2 HARD stint showed 9 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|HAD,2026,3,2026-03,HAD,"season  round  driver_id
-2026    3      HAD          Red Bull Racing
-Name: constructor_id, dtype: object",2,HARD,HARD,20,28,11.0,0.0,0.82,"FP2 HARD stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|HAM,2026,3,2026-03,HAM,"season  round  driver_id
-2026    3      HAM          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,26.0,34.736,0.82,"FP2 MEDIUM stint showed 8 laps with 1.158s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|HUL,2026,3,2026-03,HUL,"season  round  driver_id
-2026    3      HUL          Audi
-Name: constructor_id, dtype: object",2,HARD,HARD,44,52,13.0,60.0,0.82,"FP2 HARD stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|LAW,2026,3,2026-03,LAW,"season  round  driver_id
-2026    3      LAW          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,17.0,60.021,0.82,"FP2 MEDIUM stint showed 8 laps with 2.001s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|LEC,2026,3,2026-03,LEC,"season  round  driver_id
-2026    3      LEC          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|NOR,2026,3,2026-03,NOR,"season  round  driver_id
-2026    3      NOR          McLaren
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,22,30,3.0,0.0,0.82,"FP2 MEDIUM stint showed 1 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|OCO,2026,3,2026-03,OCO,"season  round  driver_id
-2026    3      OCO          Haas F1 Team
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,17.0,42.857,0.82,"FP2 MEDIUM stint showed 8 laps with 1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|PER,2026,3,2026-03,PER,"season  round  driver_id
-2026    3      PER          Cadillac
-Name: constructor_id, dtype: object",2,SOFT,HARD,44,52,9.0,90.0,0.82,"FP2 SOFT stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|PIA,2026,3,2026-03,PIA,"season  round  driver_id
-2026    3      PIA          McLaren
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|RUS,2026,3,2026-03,RUS,"season  round  driver_id
-2026    3      RUS          Mercedes
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,21,29,10.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|SAI,2026,3,2026-03,SAI,"season  round  driver_id
-2026    3      SAI          Williams
-Name: constructor_id, dtype: object",2,HARD,HARD,44,52,9.0,90.0,0.82,"FP2 HARD stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|STR,2026,3,2026-03,STR,"season  round  driver_id
-2026    3      STR          Aston Martin
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-03|VER,2026,3,2026-03,VER,"season  round  driver_id
-2026    3      VER          Red Bull Racing
-Name: constructor_id, dtype: object",2,HARD,HARD,21,29,7.0,0.0,0.82,"FP2 HARD stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-06|ALB,2026,6,2026-06,ALB,"season  round  driver_id
-2026    6      ALB          Williams
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,20,28,34.0,3.007,0.82,"FP2 MEDIUM stint showed 17 laps with 0.100s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-06|ALO,2026,6,2026-06,ALO,"season  round  driver_id
-2026    6      ALO          Aston Martin
-Name: constructor_id, dtype: object",2,SOFT,SOFT,35,43,17.0,10.38,0.82,"FP2 SOFT stint showed 3 laps with 0.346s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-06|ANT,2026,6,2026-06,ANT,"season  round  driver_id
-2026    6      ANT          Mercedes
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,6,14,14.0,-30.0,0.82,"FP2 MEDIUM stint showed 7 laps with -1.574s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-06|BEA,2026,6,2026-06,BEA,"season  round  driver_id
-2026    6      BEA          Haas F1 Team
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,19,27,25.0,-0.16,0.82,"FP2 SOFT stint showed 7 laps with -0.005s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-06|BOR,2026,6,2026-06,BOR,"season  round  driver_id
-2026    6      BOR          Audi
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,27,35,18.0,6.487,0.82,"FP2 MEDIUM stint showed 9 laps with 0.216s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-06|BOT,2026,6,2026-06,BOT,"season  round  driver_id
-2026    6      BOT          Cadillac
-Name: constructor_id, dtype: object",2,SOFT,SOFT,6,14,25.0,-30.0,0.82,"FP2 SOFT stint showed 7 laps with -1.696s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-06|COL,2026,6,2026-06,COL,"season  round  driver_id
-2026    6      COL          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,41,49,8.0,15.49,0.82,"FP2 MEDIUM stint showed 4 laps with 0.516s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-06|GAS,2026,6,2026-06,GAS,"season  round  driver_id
-2026    6      GAS          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,11,19,23.0,-6.58,0.82,"FP2 MEDIUM stint showed 7 laps with -0.219s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-06|HAD,2026,6,2026-06,HAD,"season  round  driver_id
-2026    6      HAD          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,18.0,90.0,0.82,"FP2 MEDIUM stint showed 3 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-06|HAM,2026,6,2026-06,HAM,"season  round  driver_id
-2026    6      HAM          Ferrari
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,6,14,14.0,-30.0,0.82,"FP2 SOFT stint showed 7 laps with -2.532s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-06|HUL,2026,6,2026-06,HUL,"season  round  driver_id
-2026    6      HUL          Audi
-Name: constructor_id, dtype: object",1,MEDIUM,MEDIUM,11,19,30.0,-5.427,0.82,"FP2 MEDIUM stint showed 10 laps with -0.181s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-06|LAW,2026,6,2026-06,LAW,"season  round  driver_id
-2026    6      LAW          Racing Bulls
-Name: constructor_id, dtype: object",1,MEDIUM,MEDIUM,6,14,30.0,-30.0,0.82,"FP2 MEDIUM stint showed 15 laps with -2.604s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-06|LEC,2026,6,2026-06,LEC,"season  round  driver_id
-2026    6      LEC          Ferrari
-Name: constructor_id, dtype: object",1,MEDIUM,MEDIUM,6,14,32.0,-21.528,0.82,"FP2 MEDIUM stint showed 16 laps with -0.718s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-06|LIN,2026,6,2026-06,LIN,"season  round  driver_id
-2026    6      LIN          Racing Bulls
-Name: constructor_id, dtype: object",1,MEDIUM,SOFT,6,14,28.0,-30.0,0.82,"FP2 MEDIUM stint showed 14 laps with -1.441s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-06|NOR,2026,6,2026-06,NOR,"season  round  driver_id
-2026    6      NOR          McLaren
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,8,16,12.0,-8.712,0.82,"FP2 MEDIUM stint showed 6 laps with -0.290s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-06|OCO,2026,6,2026-06,OCO,"season  round  driver_id
-2026    6      OCO          Haas F1 Team
-Name: constructor_id, dtype: object",1,MEDIUM,MEDIUM,6,14,30.0,-30.0,0.82,"FP2 MEDIUM stint showed 15 laps with -2.024s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-06|PER,2026,6,2026-06,PER,"season  round  driver_id
-2026    6      PER          Cadillac
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,6,14,12.0,-30.0,0.82,"FP2 SOFT stint showed 6 laps with -1.190s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-06|PIA,2026,6,2026-06,PIA,"season  round  driver_id
-2026    6      PIA          McLaren
-Name: constructor_id, dtype: object",2,SOFT,SOFT,26,34,6.0,3.675,0.82,"FP2 SOFT stint showed 3 laps with 0.123s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-06|RUS,2026,6,2026-06,RUS,"season  round  driver_id
-2026    6      RUS          Mercedes
-Name: constructor_id, dtype: object",2,SOFT,SOFT,44,52,26.0,45.702,0.82,"FP2 SOFT stint showed 6 laps with 1.523s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-06|SAI,2026,6,2026-06,SAI,"season  round  driver_id
-2026    6      SAI          Williams
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,18.0,26.662,0.82,"FP2 MEDIUM stint showed 9 laps with 0.889s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-06|STR,2026,6,2026-06,STR,"season  round  driver_id
-2026    6      STR          Aston Martin
-Name: constructor_id, dtype: object",1,SOFT,SOFT,6,14,22.0,-30.0,0.82,"FP2 SOFT stint showed 11 laps with -1.674s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-06|VER,2026,6,2026-06,VER,"season  round  driver_id
-2026    6      VER          Red Bull Racing
-Name: constructor_id, dtype: object",1,SOFT,SOFT,18,26,20.0,-0.477,0.82,"FP2 SOFT stint showed 10 laps with -0.016s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-07|ALB,2026,7,2026-07,ALB,"season  round  driver_id
-2026    7      ALB          Williams
-Name: constructor_id, dtype: object",2,SOFT,SOFT,44,52,27.0,34.602,0.82,"FP2 SOFT stint showed 11 laps with 1.153s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|ALO,2026,7,2026-07,ALO,"season  round  driver_id
-2026    7      ALO          Aston Martin
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|ANT,2026,7,2026-07,ANT,"season  round  driver_id
-2026    7      ANT          Mercedes
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|BEA,2026,7,2026-07,BEA,"season  round  driver_id
-2026    7      BEA          Haas F1 Team
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,17,25,22.0,-2.526,0.82,"FP2 MEDIUM stint showed 6 laps with -0.084s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|BOR,2026,7,2026-07,BOR,"season  round  driver_id
-2026    7      BOR          Audi
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|BOT,2026,7,2026-07,BOT,"season  round  driver_id
-2026    7      BOT          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|COL,2026,7,2026-07,COL,"season  round  driver_id
-2026    7      COL          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,39.0,28.901,0.82,"FP2 MEDIUM stint showed 15 laps with 0.963s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|GAS,2026,7,2026-07,GAS,"season  round  driver_id
-2026    7      GAS          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|HAD,2026,7,2026-07,HAD,"season  round  driver_id
-2026    7      HAD          Red Bull Racing
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,44,52,20.0,26.145,0.82,"FP2 SOFT stint showed 7 laps with 0.871s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|HAM,2026,7,2026-07,HAM,"season  round  driver_id
-2026    7      HAM          Ferrari
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,6,14,8.0,-30.0,0.82,"FP2 SOFT stint showed 4 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|HUL,2026,7,2026-07,HUL,"season  round  driver_id
-2026    7      HUL          Audi
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,11.0,43.125,0.82,"FP2 MEDIUM stint showed 5 laps with 1.438s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|LAW,2026,7,2026-07,LAW,"season  round  driver_id
-2026    7      LAW          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|LEC,2026,7,2026-07,LEC,"season  round  driver_id
-2026    7      LEC          Ferrari
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,6,14,9.0,-30.0,0.82,"FP2 SOFT stint showed 2 laps with -10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|LIN,2026,7,2026-07,LIN,"season  round  driver_id
-2026    7      LIN          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|NOR,2026,7,2026-07,NOR,"season  round  driver_id
-2026    7      NOR          McLaren
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|OCO,2026,7,2026-07,OCO,"season  round  driver_id
-2026    7      OCO          Haas F1 Team
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|PER,2026,7,2026-07,PER,"season  round  driver_id
-2026    7      PER          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,11.0,77.858,0.82,"FP2 MEDIUM stint showed 5 laps with 2.595s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|PIA,2026,7,2026-07,PIA,"season  round  driver_id
-2026    7      PIA          McLaren
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,26.0,-17.745,0.82,"FP2 MEDIUM stint showed 9 laps with -0.591s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|RUS,2026,7,2026-07,RUS,"season  round  driver_id
-2026    7      RUS          Mercedes
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,6,14,17.0,-30.0,0.82,"FP2 SOFT stint showed 7 laps with -1.568s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|SAI,2026,7,2026-07,SAI,"season  round  driver_id
-2026    7      SAI          Williams
-Name: constructor_id, dtype: object",1,MEDIUM,MEDIUM,6,14,32.0,-17.833,0.82,"FP2 MEDIUM stint showed 10 laps with -0.594s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-07|STR,2026,7,2026-07,STR,"season  round  driver_id
-2026    7      STR          Aston Martin
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,11.0,47.438,0.82,"FP2 MEDIUM stint showed 5 laps with 1.581s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-07|VER,2026,7,2026-07,VER,"season  round  driver_id
-2026    7      VER          Red Bull Racing
-Name: constructor_id, dtype: object",2,HARD,SOFT,44,52,5.0,90.0,0.82,"FP2 HARD stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|ALB,2026,8,2026-08,ALB,"season  round  driver_id
-2026    8      ALB          Williams
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,20,28,43.0,2.78,0.82,"FP2 MEDIUM stint showed 16 laps with 0.093s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|ALO,2026,8,2026-08,ALO,"season  round  driver_id
-2026    8      ALO          Aston Martin
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,6,14,9.0,-30.0,0.82,"FP2 MEDIUM stint showed 4 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|ANT,2026,8,2026-08,ANT,"season  round  driver_id
-2026    8      ANT          Mercedes
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|BEA,2026,8,2026-08,BEA,"season  round  driver_id
-2026    8      BEA          Haas F1 Team
-Name: constructor_id, dtype: object",2,HARD,SOFT,18,26,23.0,-1.218,0.82,"FP2 HARD stint showed 6 laps with -0.041s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|BOR,2026,8,2026-08,BOR,"season  round  driver_id
-2026    8      BOR          Audi
-Name: constructor_id, dtype: object",2,HARD,HARD,44,52,9.0,90.0,0.82,"FP2 HARD stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|BOT,2026,8,2026-08,BOT,"season  round  driver_id
-2026    8      BOT          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,9.0,51.04,0.82,"FP2 MEDIUM stint showed 4 laps with 1.701s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|COL,2026,8,2026-08,COL,"season  round  driver_id
-2026    8      COL          Alpine
-Name: constructor_id, dtype: object",2,SOFT,HARD,21,29,9.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|GAS,2026,8,2026-08,GAS,"season  round  driver_id
-2026    8      GAS          Alpine
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,6,14,7.0,-30.0,0.82,"FP2 SOFT stint showed 2 laps with -10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|HAD,2026,8,2026-08,HAD,"season  round  driver_id
-2026    8      HAD          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|HAM,2026,8,2026-08,HAM,"season  round  driver_id
-2026    8      HAM          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|HUL,2026,8,2026-08,HUL,"season  round  driver_id
-2026    8      HUL          Audi
-Name: constructor_id, dtype: object",2,HARD,HARD,6,14,13.0,-30.0,0.82,"FP2 HARD stint showed 6 laps with -1.954s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|LAW,2026,8,2026-08,LAW,"season  round  driver_id
-2026    8      LAW          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,20,28,11.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|LEC,2026,8,2026-08,LEC,"season  round  driver_id
-2026    8      LEC          Ferrari
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,6,14,11.0,-30.0,0.82,"FP2 SOFT stint showed 4 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|LIN,2026,8,2026-08,LIN,"season  round  driver_id
-2026    8      LIN          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,25,33,11.0,3.578,0.82,"FP2 MEDIUM stint showed 5 laps with 0.119s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|NOR,2026,8,2026-08,NOR,"season  round  driver_id
-2026    8      NOR          McLaren
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,21,29,9.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|OCO,2026,8,2026-08,OCO,"season  round  driver_id
-2026    8      OCO          Haas F1 Team
-Name: constructor_id, dtype: object",1,HARD,HARD,13,21,41.0,-2.525,0.82,"FP2 HARD stint showed 14 laps with -0.084s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-08|PIA,2026,8,2026-08,PIA,"season  round  driver_id
-2026    8      PIA          McLaren
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,21,29,9.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|RUS,2026,8,2026-08,RUS,"season  round  driver_id
-2026    8      RUS          Mercedes
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,13.0,-30.0,0.82,"FP2 MEDIUM stint showed 6 laps with -1.979s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|SAI,2026,8,2026-08,SAI,"season  round  driver_id
-2026    8      SAI          Williams
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,21,29,10.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|STR,2026,8,2026-08,STR,"season  round  driver_id
-2026    8      STR          Aston Martin
-Name: constructor_id, dtype: object",2,SOFT,SOFT,21,29,9.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-08|VER,2026,8,2026-08,VER,"season  round  driver_id
-2026    8      VER          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,16.0,-30.0,0.82,"FP2 MEDIUM stint showed 4 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|ALB,2026,10,2026-10,ALB,"season  round  driver_id
-2026    10     ALB          Williams
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,6,14,9.0,-30.0,0.82,"FP2 MEDIUM stint showed 2 laps with -10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|ALO,2026,10,2026-10,ALO,"season  round  driver_id
-2026    10     ALO          Aston Martin
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|ANT,2026,10,2026-10,ANT,"season  round  driver_id
-2026    10     ANT          Mercedes
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|BEA,2026,10,2026-10,BEA,"season  round  driver_id
-2026    10     BEA          Haas F1 Team
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|BOR,2026,10,2026-10,BOR,"season  round  driver_id
-2026    10     BOR          Audi
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|BOT,2026,10,2026-10,BOT,"season  round  driver_id
-2026    10     BOT          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|COL,2026,10,2026-10,COL,"season  round  driver_id
-2026    10     COL          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|GAS,2026,10,2026-10,GAS,"season  round  driver_id
-2026    10     GAS          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|HAD,2026,10,2026-10,HAD,"season  round  driver_id
-2026    10     HAD          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|HAM,2026,10,2026-10,HAM,"season  round  driver_id
-2026    10     HAM          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|HUL,2026,10,2026-10,HUL,"season  round  driver_id
-2026    10     HUL          Audi
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,22,30,3.0,0.0,0.82,"FP2 MEDIUM stint showed 1 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|LAW,2026,10,2026-10,LAW,"season  round  driver_id
-2026    10     LAW          Racing Bulls
-Name: constructor_id, dtype: object",2,SOFT,SOFT,20,28,10.0,0.0,0.82,"FP2 SOFT stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|LEC,2026,10,2026-10,LEC,"season  round  driver_id
-2026    10     LEC          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|LIN,2026,10,2026-10,LIN,"season  round  driver_id
-2026    10     LIN          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|NOR,2026,10,2026-10,NOR,"season  round  driver_id
-2026    10     NOR          McLaren
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,6.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|OCO,2026,10,2026-10,OCO,"season  round  driver_id
-2026    10     OCO          Haas F1 Team
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|PER,2026,10,2026-10,PER,"season  round  driver_id
-2026    10     PER          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|PIA,2026,10,2026-10,PIA,"season  round  driver_id
-2026    10     PIA          McLaren
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|RUS,2026,10,2026-10,RUS,"season  round  driver_id
-2026    10     RUS          Mercedes
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|SAI,2026,10,2026-10,SAI,"season  round  driver_id
-2026    10     SAI          Williams
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|STR,2026,10,2026-10,STR,"season  round  driver_id
-2026    10     STR          Aston Martin
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-10|VER,2026,10,2026-10,VER,"season  round  driver_id
-2026    10     VER          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|ALB,2026,11,2026-11,ALB,"season  round  driver_id
-2026    11     ALB          Williams
-Name: constructor_id, dtype: object",2,HARD,HARD,44,52,23.0,24.864,0.82,"FP2 HARD stint showed 11 laps with 0.829s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|ALO,2026,11,2026-11,ALO,"season  round  driver_id
-2026    11     ALO          Aston Martin
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|ANT,2026,11,2026-11,ANT,"season  round  driver_id
-2026    11     ANT          Mercedes
-Name: constructor_id, dtype: object",1,SOFT,SOFT,6,14,28.0,-10.909,0.82,"FP2 SOFT stint showed 12 laps with -0.364s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-11|BEA,2026,11,2026-11,BEA,"season  round  driver_id
-2026    11     BEA          Haas F1 Team
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,14.0,-30.0,0.82,"FP2 MEDIUM stint showed 7 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|BOR,2026,11,2026-11,BOR,"season  round  driver_id
-2026    11     BOR          Audi
-Name: constructor_id, dtype: object",2,HARD,HARD,44,52,9.0,90.0,0.82,"FP2 HARD stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|BOT,2026,11,2026-11,BOT,"season  round  driver_id
-2026    11     BOT          Cadillac
-Name: constructor_id, dtype: object",1,MEDIUM,MEDIUM,6,14,25.0,-20.198,0.82,"FP2 MEDIUM stint showed 12 laps with -0.673s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-11|COL,2026,11,2026-11,COL,"season  round  driver_id
-2026    11     COL          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,17.0,-30.0,0.82,"FP2 MEDIUM stint showed 8 laps with -1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|GAS,2026,11,2026-11,GAS,"season  round  driver_id
-2026    11     GAS          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,20,28,11.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|HAD,2026,11,2026-11,HAD,"season  round  driver_id
-2026    11     HAD          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,9.0,-30.0,0.82,"FP2 MEDIUM stint showed 4 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|HAM,2026,11,2026-11,HAM,"season  round  driver_id
-2026    11     HAM          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,17.0,40.089,0.82,"FP2 MEDIUM stint showed 8 laps with 1.336s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|HUL,2026,11,2026-11,HUL,"season  round  driver_id
-2026    11     HUL          Audi
-Name: constructor_id, dtype: object",2,HARD,SOFT,6,14,17.0,-30.0,0.82,"FP2 HARD stint showed 8 laps with -1.203s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|LAW,2026,11,2026-11,LAW,"season  round  driver_id
-2026    11     LAW          Racing Bulls
-Name: constructor_id, dtype: object",2,HARD,HARD,44,52,5.0,90.0,0.82,"FP2 HARD stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|LEC,2026,11,2026-11,LEC,"season  round  driver_id
-2026    11     LEC          Ferrari
-Name: constructor_id, dtype: object",1,MEDIUM,SOFT,6,14,21.0,-30.0,0.82,"FP2 MEDIUM stint showed 10 laps with -2.706s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-11|LIN,2026,11,2026-11,LIN,"season  round  driver_id
-2026    11     LIN          Racing Bulls
-Name: constructor_id, dtype: object",2,HARD,HARD,6,14,17.0,-30.0,0.82,"FP2 HARD stint showed 8 laps with -1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|NOR,2026,11,2026-11,NOR,"season  round  driver_id
-2026    11     NOR          McLaren
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,20,28,11.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|OCO,2026,11,2026-11,OCO,"season  round  driver_id
-2026    11     OCO          Haas F1 Team
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,11.0,24.48,0.82,"FP2 MEDIUM stint showed 5 laps with 0.816s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|PER,2026,11,2026-11,PER,"season  round  driver_id
-2026    11     PER          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,15.0,71.795,0.82,"FP2 MEDIUM stint showed 7 laps with 2.393s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|PIA,2026,11,2026-11,PIA,"season  round  driver_id
-2026    11     PIA          McLaren
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|RUS,2026,11,2026-11,RUS,"season  round  driver_id
-2026    11     RUS          Mercedes
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|SAI,2026,11,2026-11,SAI,"season  round  driver_id
-2026    11     SAI          Williams
-Name: constructor_id, dtype: object",2,HARD,HARD,19,27,19.0,0.0,0.82,"FP2 HARD stint showed 9 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-11|VER,2026,11,2026-11,VER,"season  round  driver_id
-2026    11     VER          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|ALB,2026,13,2026-13,ALB,"season  round  driver_id
-2026    13     ALB          Williams
-Name: constructor_id, dtype: object",1,MEDIUM,MEDIUM,6,14,21.0,-30.0,0.82,"FP2 MEDIUM stint showed 10 laps with -1.111s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-13|ALO,2026,13,2026-13,ALO,"season  round  driver_id
-2026    13     ALO          Aston Martin
-Name: constructor_id, dtype: object",2,SOFT,SOFT,44,52,13.0,60.0,0.82,"FP2 SOFT stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|ANT,2026,13,2026-13,ANT,"season  round  driver_id
-2026    13     ANT          Mercedes
-Name: constructor_id, dtype: object",2,HARD,HARD,21,29,7.0,0.0,0.82,"FP2 HARD stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|BEA,2026,13,2026-13,BEA,"season  round  driver_id
-2026    13     BEA          Haas F1 Team
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,6,14,8.0,-30.0,0.82,"FP2 SOFT stint showed 4 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|BOR,2026,13,2026-13,BOR,"season  round  driver_id
-2026    13     BOR          Audi
-Name: constructor_id, dtype: object",2,HARD,HARD,21,29,14.0,0.0,0.82,"FP2 HARD stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|BOT,2026,13,2026-13,BOT,"season  round  driver_id
-2026    13     BOT          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|COL,2026,13,2026-13,COL,"season  round  driver_id
-2026    13     COL          Alpine
-Name: constructor_id, dtype: object",2,HARD,SOFT,44,52,17.0,42.857,0.82,"FP2 HARD stint showed 8 laps with 1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|GAS,2026,13,2026-13,GAS,"season  round  driver_id
-2026    13     GAS          Alpine
-Name: constructor_id, dtype: object",2,HARD,HARD,44,52,17.0,42.857,0.82,"FP2 HARD stint showed 8 laps with 1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|HAM,2026,13,2026-13,HAM,"season  round  driver_id
-2026    13     HAM          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|HUL,2026,13,2026-13,HUL,"season  round  driver_id
-2026    13     HUL          Audi
-Name: constructor_id, dtype: object",1,MEDIUM,MEDIUM,6,14,21.0,-9.17,0.82,"FP2 MEDIUM stint showed 10 laps with -0.306s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-13|LAW,2026,13,2026-13,LAW,"season  round  driver_id
-2026    13     LAW          Red Bull Racing
-Name: constructor_id, dtype: object",2,HARD,HARD,36,44,32.0,15.19,0.82,"FP2 HARD stint showed 16 laps with 0.506s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|LEC,2026,13,2026-13,LEC,"season  round  driver_id
-2026    13     LEC          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|LIN,2026,13,2026-13,LIN,"season  round  driver_id
-2026    13     LIN          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|NOR,2026,13,2026-13,NOR,"season  round  driver_id
-2026    13     NOR          McLaren
-Name: constructor_id, dtype: object",2,HARD,HARD,44,52,13.0,60.0,0.82,"FP2 HARD stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|OCO,2026,13,2026-13,OCO,"season  round  driver_id
-2026    13     OCO          Haas F1 Team
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|PER,2026,13,2026-13,PER,"season  round  driver_id
-2026    13     PER          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,17.0,42.857,0.82,"FP2 MEDIUM stint showed 8 laps with 1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|PIA,2026,13,2026-13,PIA,"season  round  driver_id
-2026    13     PIA          McLaren
-Name: constructor_id, dtype: object",2,HARD,SOFT,44,52,13.0,60.0,0.82,"FP2 HARD stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|RUS,2026,13,2026-13,RUS,"season  round  driver_id
-2026    13     RUS          Mercedes
-Name: constructor_id, dtype: object",2,HARD,HARD,21,29,11.0,0.0,0.82,"FP2 HARD stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|SAI,2026,13,2026-13,SAI,"season  round  driver_id
-2026    13     SAI          Williams
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|STR,2026,13,2026-13,STR,"season  round  driver_id
-2026    13     STR          Aston Martin
-Name: constructor_id, dtype: object",2,SOFT,SOFT,6,14,19.0,-30.0,0.82,"FP2 SOFT stint showed 9 laps with -2.500s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|TSU,2026,13,2026-13,TSU,"season  round  driver_id
-2026    13     TSU          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,17.0,-30.0,0.82,"FP2 MEDIUM stint showed 8 laps with -1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-13|VER,2026,13,2026-13,VER,"season  round  driver_id
-2026    13     VER          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|ALB,2026,14,2026-14,ALB,"season  round  driver_id
-2026    14     ALB          Williams
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|ALO,2026,14,2026-14,ALO,"season  round  driver_id
-2026    14     ALO          Aston Martin
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|ANT,2026,14,2026-14,ANT,"season  round  driver_id
-2026    14     ANT          Mercedes
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|BEA,2026,14,2026-14,BEA,"season  round  driver_id
-2026    14     BEA          Haas F1 Team
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,15.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|BOR,2026,14,2026-14,BOR,"season  round  driver_id
-2026    14     BOR          Audi
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,7.0,-30.0,0.82,"FP2 MEDIUM stint showed 2 laps with -10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|BOT,2026,14,2026-14,BOT,"season  round  driver_id
-2026    14     BOT          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|COL,2026,14,2026-14,COL,"season  round  driver_id
-2026    14     COL          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|GAS,2026,14,2026-14,GAS,"season  round  driver_id
-2026    14     GAS          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|HAM,2026,14,2026-14,HAM,"season  round  driver_id
-2026    14     HAM          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,11.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|HUL,2026,14,2026-14,HUL,"season  round  driver_id
-2026    14     HUL          Audi
-Name: constructor_id, dtype: object",2,HARD,HARD,44,52,17.0,42.857,0.82,"FP2 HARD stint showed 8 laps with 1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|LAW,2026,14,2026-14,LAW,"season  round  driver_id
-2026    14     LAW             Racing Bulls
-               LAW          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,11.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|LEC,2026,14,2026-14,LEC,"season  round  driver_id
-2026    14     LEC          Ferrari
-Name: constructor_id, dtype: object",2,SOFT,SOFT,6,14,7.0,-30.0,0.82,"FP2 SOFT stint showed 2 laps with -10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|LIN,2026,14,2026-14,LIN,"season  round  driver_id
-2026    14     LIN          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|NOR,2026,14,2026-14,NOR,"season  round  driver_id
-2026    14     NOR          McLaren
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,22,30,3.0,0.0,0.82,"FP2 MEDIUM stint showed 1 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|OCO,2026,14,2026-14,OCO,"season  round  driver_id
-2026    14     OCO          Haas F1 Team
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,21,29,15.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|PER,2026,14,2026-14,PER,"season  round  driver_id
-2026    14     PER          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|PIA,2026,14,2026-14,PIA,"season  round  driver_id
-2026    14     PIA          McLaren
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|RUS,2026,14,2026-14,RUS,"season  round  driver_id
-2026    14     RUS          Mercedes
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|SAI,2026,14,2026-14,SAI,"season  round  driver_id
-2026    14     SAI          Williams
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|STR,2026,14,2026-14,STR,"season  round  driver_id
-2026    14     STR          Aston Martin
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,17.0,42.857,0.82,"FP2 MEDIUM stint showed 8 laps with 1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-14|VER,2026,14,2026-14,VER,"season  round  driver_id
-2026    14     VER          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|ALB,2026,15,2026-15,ALB,"season  round  driver_id
-2026    15     ALB          Williams
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|ALO,2026,15,2026-15,ALO,"season  round  driver_id
-2026    15     ALO          Aston Martin
-Name: constructor_id, dtype: object",2,SOFT,SOFT,20,28,15.0,0.0,0.82,"FP2 SOFT stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|ANT,2026,15,2026-15,ANT,"season  round  driver_id
-2026    15     ANT          Mercedes
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,20,28,15.0,0.0,0.82,"FP2 SOFT stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|BEA,2026,15,2026-15,BEA,"season  round  driver_id
-2026    15     BEA          Haas F1 Team
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|BOR,2026,15,2026-15,BOR,"season  round  driver_id
-2026    15     BOR          Audi
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|BOT,2026,15,2026-15,BOT,"season  round  driver_id
-2026    15     BOT          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,27,35,15.0,5.7,0.82,"FP2 MEDIUM stint showed 7 laps with 0.190s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|COL,2026,15,2026-15,COL,"season  round  driver_id
-2026    15     COL          Alpine
-Name: constructor_id, dtype: object",2,HARD,HARD,44,52,13.0,60.0,0.82,"FP2 HARD stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|GAS,2026,15,2026-15,GAS,"season  round  driver_id
-2026    15     GAS          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|HAD,2026,15,2026-15,HAD,"season  round  driver_id
-2026    15     HAD          Red Bull Racing
-Name: constructor_id, dtype: object",2,SOFT,SOFT,44,52,11.0,90.0,0.82,"FP2 SOFT stint showed 5 laps with 5.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|HAM,2026,15,2026-15,HAM,"season  round  driver_id
-2026    15     HAM          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,13,21,13.0,-5.088,0.82,"FP2 MEDIUM stint showed 6 laps with -0.170s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|HUL,2026,15,2026-15,HUL,"season  round  driver_id
-2026    15     HUL          Audi
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|LAW,2026,15,2026-15,LAW,"season  round  driver_id
-2026    15     LAW          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,15.0,-30.0,0.82,"FP2 MEDIUM stint showed 7 laps with -2.079s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|LEC,2026,15,2026-15,LEC,"season  round  driver_id
-2026    15     LEC          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,6,14,13.0,-30.0,0.82,"FP2 MEDIUM stint showed 6 laps with -2.405s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|LIN,2026,15,2026-15,LIN,"season  round  driver_id
-2026    15     LIN          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|NOR,2026,15,2026-15,NOR,"season  round  driver_id
-2026    15     NOR          McLaren
-Name: constructor_id, dtype: object",2,HARD,SOFT,20,28,11.0,0.0,0.82,"FP2 HARD stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|OCO,2026,15,2026-15,OCO,"season  round  driver_id
-2026    15     OCO          Haas F1 Team
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|PER,2026,15,2026-15,PER,"season  round  driver_id
-2026    15     PER          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,11.0,20.993,0.82,"FP2 MEDIUM stint showed 5 laps with 0.700s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|PIA,2026,15,2026-15,PIA,"season  round  driver_id
-2026    15     PIA          McLaren
-Name: constructor_id, dtype: object",2,HARD,SOFT,20,28,11.0,0.0,0.82,"FP2 HARD stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|RUS,2026,15,2026-15,RUS,"season  round  driver_id
-2026    15     RUS          Mercedes
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|SAI,2026,15,2026-15,SAI,"season  round  driver_id
-2026    15     SAI          Williams
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|STR,2026,15,2026-15,STR,"season  round  driver_id
-2026    15     STR          Aston Martin
-Name: constructor_id, dtype: object",2,SOFT,SOFT,6,14,13.0,-30.0,0.82,"FP2 SOFT stint showed 6 laps with -2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-15|VER,2026,15,2026-15,VER,"season  round  driver_id
-2026    15     VER          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-16|ALB,2026,16,2026-16,ALB,"season  round  driver_id
-2026    16     ALB          Williams
-Name: constructor_id, dtype: object",1,SOFT,SOFT,18,26,28.0,0.712,0.82,"FP2 SOFT stint showed 12 laps with 0.024s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-16|ALO,2026,16,2026-16,ALO,"season  round  driver_id
-2026    16     ALO          Aston Martin
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,11.0,18.893,0.82,"FP2 MEDIUM stint showed 5 laps with 0.630s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-16|ANT,2026,16,2026-16,ANT,"season  round  driver_id
-2026    16     ANT          Mercedes
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,6,14,19.0,-12.2,0.82,"FP2 MEDIUM stint showed 7 laps with -0.407s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-16|BEA,2026,16,2026-16,BEA,"season  round  driver_id
-2026    16     BEA          Haas F1 Team
-Name: constructor_id, dtype: object",1,SOFT,SOFT,6,14,25.0,-29.289,0.82,"FP2 SOFT stint showed 11 laps with -0.976s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-16|BOR,2026,16,2026-16,BOR,"season  round  driver_id
-2026    16     BOR          Audi
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,6,14,9.0,-30.0,0.82,"FP2 SOFT stint showed 3 laps with -4.657s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-16|BOT,2026,16,2026-16,BOT,"season  round  driver_id
-2026    16     BOT          Cadillac
-Name: constructor_id, dtype: object",2,SOFT,SOFT,44,52,11.0,33.765,0.82,"FP2 SOFT stint showed 5 laps with 1.126s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-16|COL,2026,16,2026-16,COL,"season  round  driver_id
-2026    16     COL          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,17.0,51.501,0.82,"FP2 MEDIUM stint showed 8 laps with 1.717s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-16|GAS,2026,16,2026-16,GAS,"season  round  driver_id
-2026    16     GAS          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,9.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-16|HAD,2026,16,2026-16,HAD,"season  round  driver_id
-2026    16     HAD          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-16|HAM,2026,16,2026-16,HAM,"season  round  driver_id
-2026    16     HAM          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,6,14,20.0,-30.0,0.82,"FP2 MEDIUM stint showed 7 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-16|HUL,2026,16,2026-16,HUL,"season  round  driver_id
-2026    16     HUL          Audi
-Name: constructor_id, dtype: object",1,SOFT,SOFT,12,20,20.0,-4.62,0.82,"FP2 SOFT stint showed 10 laps with -0.154s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-16|LAW,2026,16,2026-16,LAW,"season  round  driver_id
-2026    16     LAW          Racing Bulls
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,6,14,21.0,-13.151,0.82,"FP2 SOFT stint showed 9 laps with -0.438s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-16|LEC,2026,16,2026-16,LEC,"season  round  driver_id
-2026    16     LEC          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,20,28,11.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-16|LIN,2026,16,2026-16,LIN,"season  round  driver_id
-2026    16     LIN          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-16|NOR,2026,16,2026-16,NOR,"season  round  driver_id
-2026    16     NOR          McLaren
-Name: constructor_id, dtype: object",2,SOFT,SOFT,44,52,11.0,52.23,0.82,"FP2 SOFT stint showed 5 laps with 1.741s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-16|OCO,2026,16,2026-16,OCO,"season  round  driver_id
-2026    16     OCO          Haas F1 Team
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-16|PER,2026,16,2026-16,PER,"season  round  driver_id
-2026    16     PER          Cadillac
-Name: constructor_id, dtype: object",2,SOFT,SOFT,21,29,7.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-16|PIA,2026,16,2026-16,PIA,"season  round  driver_id
-2026    16     PIA          McLaren
-Name: constructor_id, dtype: object",2,SOFT,SOFT,44,52,5.0,90.0,0.82,"FP2 SOFT stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-16|RUS,2026,16,2026-16,RUS,"season  round  driver_id
-2026    16     RUS          Mercedes
-Name: constructor_id, dtype: object",1,SOFT,SOFT,9,17,36.0,-4.941,0.82,"FP2 SOFT stint showed 17 laps with -0.165s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-16|SAI,2026,16,2026-16,SAI,"season  round  driver_id
-2026    16     SAI          Williams
-Name: constructor_id, dtype: object",1,SOFT,SOFT,6,14,27.0,-30.0,0.82,"FP2 SOFT stint showed 12 laps with -1.611s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-16|STR,2026,16,2026-16,STR,"season  round  driver_id
-2026    16     STR          Aston Martin
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,21.0,-30.0,0.82,"FP2 MEDIUM stint showed 8 laps with -1.356s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-16|VER,2026,16,2026-16,VER,"season  round  driver_id
-2026    16     VER          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|ALB,2026,18,2026-18,ALB,"season  round  driver_id
-2026    18     ALB          Williams
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,6,14,17.0,-30.0,0.82,"FP2 MEDIUM stint showed 8 laps with -1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|ALO,2026,18,2026-18,ALO,"season  round  driver_id
-2026    18     ALO          Aston Martin
-Name: constructor_id, dtype: object",2,HARD,HARD,20,28,11.0,0.0,0.82,"FP2 HARD stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|ANT,2026,18,2026-18,ANT,"season  round  driver_id
-2026    18     ANT          Mercedes
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|BEA,2026,18,2026-18,BEA,"season  round  driver_id
-2026    18     BEA          Haas F1 Team
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,6,14,4.0,-30.0,0.82,"FP2 MEDIUM stint showed 2 laps with -10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|BOR,2026,18,2026-18,BOR,"season  round  driver_id
-2026    18     BOR          Audi
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,21,29,9.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|BOT,2026,18,2026-18,BOT,"season  round  driver_id
-2026    18     BOT          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|COL,2026,18,2026-18,COL,"season  round  driver_id
-2026    18     COL          Alpine
-Name: constructor_id, dtype: object",2,SOFT,HARD,20,28,24.0,1.947,0.82,"FP2 SOFT stint showed 12 laps with 0.065s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|GAS,2026,18,2026-18,GAS,"season  round  driver_id
-2026    18     GAS          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|HAD,2026,18,2026-18,HAD,"season  round  driver_id
-2026    18     HAD          Red Bull Racing
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,21,29,9.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|HAM,2026,18,2026-18,HAM,"season  round  driver_id
-2026    18     HAM          Ferrari
-Name: constructor_id, dtype: object",2,SOFT,SOFT,21,29,9.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|HUL,2026,18,2026-18,HUL,"season  round  driver_id
-2026    18     HUL          Audi
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|LAW,2026,18,2026-18,LAW,"season  round  driver_id
-2026    18     LAW          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|LEC,2026,18,2026-18,LEC,"season  round  driver_id
-2026    18     LEC          Ferrari
-Name: constructor_id, dtype: object",2,HARD,SOFT,20,28,15.0,0.0,0.82,"FP2 HARD stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|LIN,2026,18,2026-18,LIN,"season  round  driver_id
-2026    18     LIN          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,17.0,-30.0,0.82,"FP2 MEDIUM stint showed 8 laps with -1.363s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|NOR,2026,18,2026-18,NOR,"season  round  driver_id
-2026    18     NOR          McLaren
-Name: constructor_id, dtype: object",2,HARD,HARD,44,52,13.0,60.0,0.82,"FP2 HARD stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|OCO,2026,18,2026-18,OCO,"season  round  driver_id
-2026    18     OCO          Haas F1 Team
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,15.0,-30.0,0.82,"FP2 MEDIUM stint showed 7 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|PER,2026,18,2026-18,PER,"season  round  driver_id
-2026    18     PER          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|PIA,2026,18,2026-18,PIA,"season  round  driver_id
-2026    18     PIA          McLaren
-Name: constructor_id, dtype: object",2,HARD,SOFT,20,28,15.0,0.0,0.82,"FP2 HARD stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|RUS,2026,18,2026-18,RUS,"season  round  driver_id
-2026    18     RUS          Mercedes
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,18.0,-30.0,0.82,"FP2 MEDIUM stint showed 2 laps with -10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|SAI,2026,18,2026-18,SAI,"season  round  driver_id
-2026    18     SAI          Williams
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,6,14,17.0,-30.0,0.82,"FP2 MEDIUM stint showed 8 laps with -1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|STR,2026,18,2026-18,STR,"season  round  driver_id
-2026    18     STR          Aston Martin
-Name: constructor_id, dtype: object",2,HARD,HARD,44,52,17.0,42.857,0.82,"FP2 HARD stint showed 8 laps with 1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-18|VER,2026,18,2026-18,VER,"season  round  driver_id
-2026    18     VER          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,6,14,13.0,-30.0,0.82,"FP2 MEDIUM stint showed 6 laps with -1.668s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|ALB,2026,19,2026-19,ALB,"season  round  driver_id
-2026    19     ALB          Williams
-Name: constructor_id, dtype: object",2,SOFT,SOFT,6,14,13.0,-28.194,0.82,"FP2 SOFT stint showed 6 laps with -0.940s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|ALO,2026,19,2026-19,ALO,"season  round  driver_id
-2026    19     ALO          Aston Martin
-Name: constructor_id, dtype: object",1,SOFT,SOFT,14,22,30.0,-2.962,0.82,"FP2 SOFT stint showed 12 laps with -0.099s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-19|ANT,2026,19,2026-19,ANT,"season  round  driver_id
-2026    19     ANT          Mercedes
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|BEA,2026,19,2026-19,BEA,"season  round  driver_id
-2026    19     BEA          Haas F1 Team
-Name: constructor_id, dtype: object",2,SOFT,SOFT,29,37,35.0,8.956,0.82,"FP2 SOFT stint showed 14 laps with 0.299s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|BOR,2026,19,2026-19,BOR,"season  round  driver_id
-2026    19     BOR          Audi
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,7.0,41.64,0.82,"FP2 MEDIUM stint showed 3 laps with 1.388s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|BOT,2026,19,2026-19,BOT,"season  round  driver_id
-2026    19     BOT          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,13.0,73.092,0.82,"FP2 MEDIUM stint showed 6 laps with 2.436s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|COL,2026,19,2026-19,COL,"season  round  driver_id
-2026    19     COL          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|GAS,2026,19,2026-19,GAS,"season  round  driver_id
-2026    19     GAS          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,13.0,-30.0,0.82,"FP2 MEDIUM stint showed 6 laps with -5.157s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|HAD,2026,19,2026-19,HAD,"season  round  driver_id
-2026    19     HAD          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|HAM,2026,19,2026-19,HAM,"season  round  driver_id
-2026    19     HAM          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|HUL,2026,19,2026-19,HUL,"season  round  driver_id
-2026    19     HUL          Audi
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,6,14,13.0,-30.0,0.82,"FP2 MEDIUM stint showed 6 laps with -2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|LAW,2026,19,2026-19,LAW,"season  round  driver_id
-2026    19     LAW          Racing Bulls
-Name: constructor_id, dtype: object",2,HARD,SOFT,44,52,13.0,60.0,0.82,"FP2 HARD stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|LEC,2026,19,2026-19,LEC,"season  round  driver_id
-2026    19     LEC          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,20,28,11.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|LIN,2026,19,2026-19,LIN,"season  round  driver_id
-2026    19     LIN          Racing Bulls
-Name: constructor_id, dtype: object",2,HARD,SOFT,44,52,9.0,90.0,0.82,"FP2 HARD stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|NOR,2026,19,2026-19,NOR,"season  round  driver_id
-2026    19     NOR          McLaren
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,11.0,49.057,0.82,"FP2 MEDIUM stint showed 5 laps with 1.635s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|OCO,2026,19,2026-19,OCO,"season  round  driver_id
-2026    19     OCO          Haas F1 Team
-Name: constructor_id, dtype: object",2,SOFT,MEDIUM,21,29,10.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|PER,2026,19,2026-19,PER,"season  round  driver_id
-2026    19     PER          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,13.0,20.214,0.82,"FP2 MEDIUM stint showed 6 laps with 0.674s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|PIA,2026,19,2026-19,PIA,"season  round  driver_id
-2026    19     PIA          McLaren
-Name: constructor_id, dtype: object",2,HARD,SOFT,6,14,13.0,-30.0,0.82,"FP2 HARD stint showed 6 laps with -2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|RUS,2026,19,2026-19,RUS,"season  round  driver_id
-2026    19     RUS          Mercedes
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,26,34,15.0,5.075,0.82,"FP2 MEDIUM stint showed 7 laps with 0.169s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|SAI,2026,19,2026-19,SAI,"season  round  driver_id
-2026    19     SAI          Williams
-Name: constructor_id, dtype: object",2,SOFT,SOFT,6,14,9.0,-30.0,0.82,"FP2 SOFT stint showed 4 laps with -3.166s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|STR,2026,19,2026-19,STR,"season  round  driver_id
-2026    19     STR          Aston Martin
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,20,28,11.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-19|VER,2026,19,2026-19,VER,"season  round  driver_id
-2026    19     VER          Red Bull Racing
-Name: constructor_id, dtype: object",2,SOFT,SOFT,44,52,9.0,90.0,0.82,"FP2 SOFT stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-20|ALB,2026,20,2026-20,ALB,"season  round  driver_id
-2026    20     ALB          Williams
-Name: constructor_id, dtype: object",1,HARD,SOFT,6,14,23.0,-30.0,0.82,"FP2 HARD stint showed 11 laps with -1.214s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-20|ALO,2026,20,2026-20,ALO,"season  round  driver_id
-2026    20     ALO          Aston Martin
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,6,14,17.0,-26.987,0.82,"FP2 MEDIUM stint showed 8 laps with -0.900s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-20|ANT,2026,20,2026-20,ANT,"season  round  driver_id
-2026    20     ANT          Mercedes
-Name: constructor_id, dtype: object",2,HARD,SOFT,6,14,19.0,-30.0,0.82,"FP2 HARD stint showed 8 laps with -3.013s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-20|BEA,2026,20,2026-20,BEA,"season  round  driver_id
-2026    20     BEA          Haas F1 Team
-Name: constructor_id, dtype: object",1,SOFT,SOFT,15,23,34.0,-1.567,0.82,"FP2 SOFT stint showed 14 laps with -0.052s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-20|BOR,2026,20,2026-20,BOR,"season  round  driver_id
-2026    20     BOR          Audi
-Name: constructor_id, dtype: object",2,HARD,SOFT,19,27,19.0,0.0,0.82,"FP2 HARD stint showed 9 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-20|BOT,2026,20,2026-20,BOT,"season  round  driver_id
-2026    20     BOT          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,6,14,17.0,-20.323,0.82,"FP2 MEDIUM stint showed 8 laps with -0.677s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-20|CAM,2026,20,2026-20,CAM,"season  round  driver_id
-2026    20     CAM          Haas F1 Team
-Name: constructor_id, dtype: object",2,HARD,SOFT,6,14,13.0,-30.0,0.82,"FP2 HARD stint showed 6 laps with -1.666s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-20|COL,2026,20,2026-20,COL,"season  round  driver_id
-2026    20     COL          Alpine
-Name: constructor_id, dtype: object",2,HARD,HARD,44,52,17.0,42.857,0.82,"FP2 HARD stint showed 8 laps with 1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-20|GAS,2026,20,2026-20,GAS,"season  round  driver_id
-2026    20     GAS          Alpine
-Name: constructor_id, dtype: object",2,HARD,SOFT,21,29,18.0,0.0,0.82,"FP2 HARD stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-20|HAD,2026,20,2026-20,HAD,"season  round  driver_id
-2026    20     HAD          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-20|HAM,2026,20,2026-20,HAM,"season  round  driver_id
-2026    20     HAM          Ferrari
-Name: constructor_id, dtype: object",1,SOFT,SOFT,6,14,25.0,-30.0,0.82,"FP2 SOFT stint showed 10 laps with -1.164s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-20|LAW,2026,20,2026-20,LAW,"season  round  driver_id
-2026    20     LAW          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,6,14,19.0,-30.0,0.82,"FP2 MEDIUM stint showed 9 laps with -2.500s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-20|LEC,2026,20,2026-20,LEC,"season  round  driver_id
-2026    20     LEC          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,7,15,13.0,-9.522,0.82,"FP2 MEDIUM stint showed 6 laps with -0.317s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-20|LIN,2026,20,2026-20,LIN,"season  round  driver_id
-2026    20     LIN          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,6,14,16.0,-30.0,0.82,"FP2 MEDIUM stint showed 4 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-20|NOR,2026,20,2026-20,NOR,"season  round  driver_id
-2026    20     NOR          McLaren
-Name: constructor_id, dtype: object",2,HARD,HARD,44,52,13.0,60.0,0.82,"FP2 HARD stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-20|PER,2026,20,2026-20,PER,"season  round  driver_id
-2026    20     PER          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,6,14,19.0,-30.0,0.82,"FP2 MEDIUM stint showed 9 laps with -1.256s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-20|PIA,2026,20,2026-20,PIA,"season  round  driver_id
-2026    20     PIA          McLaren
-Name: constructor_id, dtype: object",2,HARD,SOFT,44,52,9.0,90.0,0.82,"FP2 HARD stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-20|RUS,2026,20,2026-20,RUS,"season  round  driver_id
-2026    20     RUS          Mercedes
-Name: constructor_id, dtype: object",2,HARD,SOFT,22,30,3.0,0.0,0.82,"FP2 HARD stint showed 1 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-20|SAI,2026,20,2026-20,SAI,"season  round  driver_id
-2026    20     SAI          Williams
-Name: constructor_id, dtype: object",1,SOFT,SOFT,6,14,31.0,-24.833,0.82,"FP2 SOFT stint showed 13 laps with -0.828s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-20|STR,2026,20,2026-20,STR,"season  round  driver_id
-2026    20     STR          Aston Martin
-Name: constructor_id, dtype: object",2,HARD,HARD,6,14,17.0,-30.0,0.82,"FP2 HARD stint showed 8 laps with -1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-20|VER,2026,20,2026-20,VER,"season  round  driver_id
-2026    20     VER          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,11.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|ALB,2026,21,2026-21,ALB,"season  round  driver_id
-2026    21     ALB          Williams
-Name: constructor_id, dtype: object",2,WET,INTERMEDIATE,25,33,14.0,4.056,0.82,"FP2 WET stint showed 6 laps with 0.135s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|ALO,2026,21,2026-21,ALO,"season  round  driver_id
-2026    21     ALO          Aston Martin
-Name: constructor_id, dtype: object",2,INTERMEDIATE,INTERMEDIATE,6,14,18.0,-30.0,0.82,"FP2 INTERMEDIATE stint showed 9 laps with -2.817s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|ANT,2026,21,2026-21,ANT,"season  round  driver_id
-2026    21     ANT          Mercedes
-Name: constructor_id, dtype: object",2,WET,WET,44,52,14.0,29.058,0.82,"FP2 WET stint showed 6 laps with 0.969s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|BEA,2026,21,2026-21,BEA,"season  round  driver_id
-2026    21     BEA          Haas F1 Team
-Name: constructor_id, dtype: object",1,INTERMEDIATE,INTERMEDIATE,6,14,24.0,-30.0,0.82,"FP2 INTERMEDIATE stint showed 12 laps with -1.883s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
-2026-21|BOR,2026,21,2026-21,BOR,"season  round  driver_id
-2026    21     BOR          Audi
-Name: constructor_id, dtype: object",2,WET,INTERMEDIATE,44,52,14.0,50.292,0.82,"FP2 WET stint showed 6 laps with 1.676s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|BOT,2026,21,2026-21,BOT,"season  round  driver_id
-2026    21     BOT          Cadillac
-Name: constructor_id, dtype: object",2,INTERMEDIATE,INTERMEDIATE,6,14,13.0,-30.0,0.82,"FP2 INTERMEDIATE stint showed 6 laps with -2.440s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|COL,2026,21,2026-21,COL,"season  round  driver_id
-2026    21     COL          Alpine
-Name: constructor_id, dtype: object",2,INTERMEDIATE,INTERMEDIATE,6,14,15.0,-30.0,0.82,"FP2 INTERMEDIATE stint showed 7 laps with -1.821s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|GAS,2026,21,2026-21,GAS,"season  round  driver_id
-2026    21     GAS          Alpine
-Name: constructor_id, dtype: object",2,INTERMEDIATE,INTERMEDIATE,6,14,15.0,-26.735,0.82,"FP2 INTERMEDIATE stint showed 7 laps with -0.891s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|HAD,2026,21,2026-21,HAD,"season  round  driver_id
-2026    21     HAD          Red Bull Racing
-Name: constructor_id, dtype: object",2,WET,INTERMEDIATE,27,35,10.0,4.44,0.82,"FP2 WET stint showed 4 laps with 0.148s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|HAM,2026,21,2026-21,HAM,"season  round  driver_id
-2026    21     HAM          Ferrari
-Name: constructor_id, dtype: object",2,WET,INTERMEDIATE,29,37,18.0,7.333,0.82,"FP2 WET stint showed 8 laps with 0.244s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|HUL,2026,21,2026-21,HUL,"season  round  driver_id
-2026    21     HUL          Audi
-Name: constructor_id, dtype: object",2,WET,INTERMEDIATE,44,52,12.0,28.44,0.82,"FP2 WET stint showed 5 laps with 0.948s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|LAW,2026,21,2026-21,LAW,"season  round  driver_id
-2026    21     LAW          Racing Bulls
-Name: constructor_id, dtype: object",2,INTERMEDIATE,INTERMEDIATE,6,14,8.0,-13.44,0.82,"FP2 INTERMEDIATE stint showed 4 laps with -0.448s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|LEC,2026,21,2026-21,LEC,"season  round  driver_id
-2026    21     LEC          Ferrari
-Name: constructor_id, dtype: object",2,WET,INTERMEDIATE,44,52,17.0,38.207,0.82,"FP2 WET stint showed 8 laps with 1.274s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|LIN,2026,21,2026-21,LIN,"season  round  driver_id
-2026    21     LIN          Racing Bulls
-Name: constructor_id, dtype: object",2,INTERMEDIATE,INTERMEDIATE,6,14,13.0,-13.815,0.82,"FP2 INTERMEDIATE stint showed 5 laps with -0.460s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|NOR,2026,21,2026-21,NOR,"season  round  driver_id
-2026    21     NOR          McLaren
-Name: constructor_id, dtype: object",2,INTERMEDIATE,INTERMEDIATE,6,14,14.0,-30.0,0.82,"FP2 INTERMEDIATE stint showed 7 laps with -1.413s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|PER,2026,21,2026-21,PER,"season  round  driver_id
-2026    21     PER          Cadillac
-Name: constructor_id, dtype: object",2,INTERMEDIATE,INTERMEDIATE,6,14,18.0,-30.0,0.82,"FP2 INTERMEDIATE stint showed 9 laps with -2.229s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|PIA,2026,21,2026-21,PIA,"season  round  driver_id
-2026    21     PIA          McLaren
-Name: constructor_id, dtype: object",2,INTERMEDIATE,INTERMEDIATE,6,14,14.0,-30.0,0.82,"FP2 INTERMEDIATE stint showed 7 laps with -1.106s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|RUS,2026,21,2026-21,RUS,"season  round  driver_id
-2026    21     RUS          Mercedes
-Name: constructor_id, dtype: object",2,WET,INTERMEDIATE,44,52,12.0,23.115,0.82,"FP2 WET stint showed 5 laps with 0.770s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|SAI,2026,21,2026-21,SAI,"season  round  driver_id
-2026    21     SAI          Williams
-Name: constructor_id, dtype: object",2,WET,INTERMEDIATE,44,52,7.0,90.0,0.82,"FP2 WET stint showed 3 laps with 3.907s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|STR,2026,21,2026-21,STR,"season  round  driver_id
-2026    21     STR          Aston Martin
-Name: constructor_id, dtype: object",2,WET,INTERMEDIATE,44,52,13.0,23.682,0.82,"FP2 WET stint showed 6 laps with 0.789s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-21|VER,2026,21,2026-21,VER,"season  round  driver_id
-2026    21     VER          Red Bull Racing
-Name: constructor_id, dtype: object",2,WET,INTERMEDIATE,22,30,5.0,0.0,0.82,"FP2 WET stint showed 1 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|ALB,2026,22,2026-22,ALB,"season  round  driver_id
-2026    22     ALB          Williams
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|ALO,2026,22,2026-22,ALO,"season  round  driver_id
-2026    22     ALO          Aston Martin
-Name: constructor_id, dtype: object",2,MEDIUM,SOFT,44,52,7.0,33.09,0.82,"FP2 MEDIUM stint showed 3 laps with 1.103s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|ANT,2026,22,2026-22,ANT,"season  round  driver_id
-2026    22     ANT          Mercedes
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,13.0,48.666,0.82,"FP2 MEDIUM stint showed 6 laps with 1.622s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|BEA,2026,22,2026-22,BEA,"season  round  driver_id
-2026    22     BEA          Haas F1 Team
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,19,27,27.0,0.051,0.82,"FP2 MEDIUM stint showed 8 laps with 0.002s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|BOR,2026,22,2026-22,BOR,"season  round  driver_id
-2026    22     BOR          Audi
-Name: constructor_id, dtype: object",2,HARD,HARD,6,14,17.0,-30.0,0.82,"FP2 HARD stint showed 8 laps with -1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|BOT,2026,22,2026-22,BOT,"season  round  driver_id
-2026    22     BOT          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|COL,2026,22,2026-22,COL,"season  round  driver_id
-2026    22     COL          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|GAS,2026,22,2026-22,GAS,"season  round  driver_id
-2026    22     GAS          Alpine
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,13.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|HAD,2026,22,2026-22,HAD,"season  round  driver_id
-2026    22     HAD          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,11.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|HAM,2026,22,2026-22,HAM,"season  round  driver_id
-2026    22     HAM          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|HUL,2026,22,2026-22,HUL,"season  round  driver_id
-2026    22     HUL          Audi
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,20,28,11.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|LAW,2026,22,2026-22,LAW,"season  round  driver_id
-2026    22     LAW          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|LEC,2026,22,2026-22,LEC,"season  round  driver_id
-2026    22     LEC          Ferrari
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|LIN,2026,22,2026-22,LIN,"season  round  driver_id
-2026    22     LIN          Racing Bulls
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,15.0,-30.0,0.82,"FP2 MEDIUM stint showed 7 laps with -3.053s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|NOR,2026,22,2026-22,NOR,"season  round  driver_id
-2026    22     NOR          McLaren
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|PER,2026,22,2026-22,PER,"season  round  driver_id
-2026    22     PER          Cadillac
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,14.0,-18.93,0.82,"FP2 MEDIUM stint showed 3 laps with -0.631s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|PIA,2026,22,2026-22,PIA,"season  round  driver_id
-2026    22     PIA          McLaren
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,20,28,11.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|RUS,2026,22,2026-22,RUS,"season  round  driver_id
-2026    22     RUS          Mercedes
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,6,14,19.0,-30.0,0.82,"FP2 MEDIUM stint showed 9 laps with -1.804s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|SAI,2026,22,2026-22,SAI,"season  round  driver_id
-2026    22     SAI          Williams
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|STR,2026,22,2026-22,STR,"season  round  driver_id
-2026    22     STR          Aston Martin
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,26,34,15.0,4.655,0.82,"FP2 MEDIUM stint showed 7 laps with 0.155s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
-2026-22|VER,2026,22,2026-22,VER,"season  round  driver_id
-2026    22     VER          Red Bull Racing
-Name: constructor_id, dtype: object",2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-01|ALB,2026,1,2026-01,ALB,Williams,2,HARD,HARD,41,49,27.0,15.948,0.82,"FP2 HARD stint showed 6 laps with 0.532s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-01|ALO,2026,1,2026-01,ALO,Aston Martin,2,SOFT,SOFT,6,14,6.0,-30.0,0.82,"FP2 SOFT stint showed 3 laps with -1.633s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-01|ANT,2026,1,2026-01,ANT,Mercedes,1,HARD,HARD,17,25,37.0,0.514,0.82,"FP2 HARD stint showed 15 laps with 0.017s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-01|BEA,2026,1,2026-01,BEA,Haas F1 Team,2,HARD,HARD,21,29,39.0,3.24,0.82,"FP2 HARD stint showed 14 laps with 0.108s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-01|BOR,2026,1,2026-01,BOR,Audi,2,MEDIUM,MEDIUM,7,15,27.0,-9.019,0.82,"FP2 MEDIUM stint showed 9 laps with -0.301s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-01|BOT,2026,1,2026-01,BOT,Cadillac,2,MEDIUM,MEDIUM,32,40,28.0,11.668,0.82,"FP2 MEDIUM stint showed 14 laps with 0.389s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-01|COL,2026,1,2026-01,COL,Alpine,1,MEDIUM,MEDIUM,16,24,20.0,-1.557,0.82,"FP2 MEDIUM stint showed 10 laps with -0.052s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-01|GAS,2026,1,2026-01,GAS,Alpine,2,SOFT,MEDIUM,6,14,8.0,-30.0,0.82,"FP2 SOFT stint showed 4 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-01|HAD,2026,1,2026-01,HAD,Red Bull Racing,2,MEDIUM,MEDIUM,42,50,24.0,18.608,0.82,"FP2 MEDIUM stint showed 12 laps with 0.620s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-01|HAM,2026,1,2026-01,HAM,Ferrari,2,HARD,HARD,36,44,31.0,13.328,0.82,"FP2 HARD stint showed 9 laps with 0.444s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-01|HUL,2026,1,2026-01,HUL,Audi,2,MEDIUM,MEDIUM,24,32,30.0,4.493,0.82,"FP2 MEDIUM stint showed 10 laps with 0.150s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-01|LAW,2026,1,2026-01,LAW,Racing Bulls,1,MEDIUM,MEDIUM,16,24,34.0,-0.627,0.82,"FP2 MEDIUM stint showed 13 laps with -0.021s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-01|LEC,2026,1,2026-01,LEC,Ferrari,2,HARD,HARD,20,28,10.0,-0.21,0.82,"FP2 HARD stint showed 5 laps with -0.007s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-01|LIN,2026,1,2026-01,LIN,Racing Bulls,1,SOFT,SOFT,7,15,36.0,-7.082,0.82,"FP2 SOFT stint showed 14 laps with -0.236s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-01|NOR,2026,1,2026-01,NOR,McLaren,2,HARD,SOFT,22,30,16.0,1.908,0.82,"FP2 HARD stint showed 6 laps with 0.064s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-01|OCO,2026,1,2026-01,OCO,Haas F1 Team,2,HARD,HARD,18,26,25.0,-0.945,0.82,"FP2 HARD stint showed 7 laps with -0.032s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-01|PER,2026,1,2026-01,PER,Cadillac,2,SOFT,SOFT,22,30,2.0,0.0,0.82,"FP2 SOFT stint showed 1 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-01|PIA,2026,1,2026-01,PIA,McLaren,2,SOFT,HARD,36,44,21.0,13.129,0.82,"FP2 SOFT stint showed 9 laps with 0.438s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-01|RUS,2026,1,2026-01,RUS,Mercedes,1,HARD,HARD,15,23,31.0,-1.502,0.82,"FP2 HARD stint showed 13 laps with -0.050s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-01|SAI,2026,1,2026-01,SAI,Williams,2,MEDIUM,MEDIUM,6,14,15.0,-30.0,0.82,"FP2 MEDIUM stint showed 6 laps with -2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-01|STR,2026,1,2026-01,STR,Aston Martin,2,SOFT,SOFT,6,14,4.0,-30.0,0.82,"FP2 SOFT stint showed 2 laps with -8.265s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-01|VER,2026,1,2026-01,VER,Red Bull Racing,2,MEDIUM,MEDIUM,20,28,10.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|ALB,2026,3,2026-03,ALB,Williams,2,MEDIUM,MEDIUM,19,27,19.0,0.0,0.82,"FP2 MEDIUM stint showed 9 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|ALO,2026,3,2026-03,ALO,Aston Martin,2,SOFT,SOFT,20,28,14.0,0.0,0.82,"FP2 SOFT stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|ANT,2026,3,2026-03,ANT,Mercedes,2,SOFT,MEDIUM,21,29,9.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|BEA,2026,3,2026-03,BEA,Haas F1 Team,2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|BOR,2026,3,2026-03,BOR,Audi,2,MEDIUM,SOFT,22,30,3.0,0.0,0.82,"FP2 MEDIUM stint showed 1 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|BOT,2026,3,2026-03,BOT,Cadillac,2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|COL,2026,3,2026-03,COL,Alpine,2,MEDIUM,MEDIUM,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|GAS,2026,3,2026-03,GAS,Alpine,2,HARD,HARD,19,27,19.0,0.0,0.82,"FP2 HARD stint showed 9 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|HAD,2026,3,2026-03,HAD,Red Bull Racing,2,HARD,HARD,20,28,11.0,0.0,0.82,"FP2 HARD stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|HAM,2026,3,2026-03,HAM,Ferrari,2,MEDIUM,SOFT,44,52,26.0,34.736,0.82,"FP2 MEDIUM stint showed 8 laps with 1.158s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|HUL,2026,3,2026-03,HUL,Audi,2,HARD,HARD,44,52,13.0,60.0,0.82,"FP2 HARD stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|LAW,2026,3,2026-03,LAW,Racing Bulls,2,MEDIUM,MEDIUM,44,52,17.0,60.021,0.82,"FP2 MEDIUM stint showed 8 laps with 2.001s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|LEC,2026,3,2026-03,LEC,Ferrari,2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|NOR,2026,3,2026-03,NOR,McLaren,2,MEDIUM,SOFT,22,30,3.0,0.0,0.82,"FP2 MEDIUM stint showed 1 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|OCO,2026,3,2026-03,OCO,Haas F1 Team,2,MEDIUM,MEDIUM,44,52,17.0,42.857,0.82,"FP2 MEDIUM stint showed 8 laps with 1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|PER,2026,3,2026-03,PER,Cadillac,2,SOFT,HARD,44,52,9.0,90.0,0.82,"FP2 SOFT stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|PIA,2026,3,2026-03,PIA,McLaren,2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|RUS,2026,3,2026-03,RUS,Mercedes,2,SOFT,MEDIUM,21,29,10.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|SAI,2026,3,2026-03,SAI,Williams,2,HARD,HARD,44,52,9.0,90.0,0.82,"FP2 HARD stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|STR,2026,3,2026-03,STR,Aston Martin,2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-03|VER,2026,3,2026-03,VER,Red Bull Racing,2,HARD,HARD,21,29,7.0,0.0,0.82,"FP2 HARD stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-06|ALB,2026,6,2026-06,ALB,Williams,2,MEDIUM,MEDIUM,20,28,34.0,3.007,0.82,"FP2 MEDIUM stint showed 17 laps with 0.100s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-06|ALO,2026,6,2026-06,ALO,Aston Martin,2,SOFT,SOFT,35,43,17.0,10.38,0.82,"FP2 SOFT stint showed 3 laps with 0.346s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-06|ANT,2026,6,2026-06,ANT,Mercedes,2,MEDIUM,SOFT,6,14,14.0,-30.0,0.82,"FP2 MEDIUM stint showed 7 laps with -1.574s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-06|BEA,2026,6,2026-06,BEA,Haas F1 Team,2,SOFT,MEDIUM,19,27,25.0,-0.16,0.82,"FP2 SOFT stint showed 7 laps with -0.005s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-06|BOR,2026,6,2026-06,BOR,Audi,2,MEDIUM,SOFT,27,35,18.0,6.487,0.82,"FP2 MEDIUM stint showed 9 laps with 0.216s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-06|BOT,2026,6,2026-06,BOT,Cadillac,2,SOFT,SOFT,6,14,25.0,-30.0,0.82,"FP2 SOFT stint showed 7 laps with -1.696s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-06|COL,2026,6,2026-06,COL,Alpine,2,MEDIUM,SOFT,41,49,8.0,15.49,0.82,"FP2 MEDIUM stint showed 4 laps with 0.516s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-06|GAS,2026,6,2026-06,GAS,Alpine,2,MEDIUM,SOFT,11,19,23.0,-6.58,0.82,"FP2 MEDIUM stint showed 7 laps with -0.219s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-06|HAD,2026,6,2026-06,HAD,Red Bull Racing,2,MEDIUM,SOFT,44,52,18.0,90.0,0.82,"FP2 MEDIUM stint showed 3 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-06|HAM,2026,6,2026-06,HAM,Ferrari,2,SOFT,MEDIUM,6,14,14.0,-30.0,0.82,"FP2 SOFT stint showed 7 laps with -2.532s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-06|HUL,2026,6,2026-06,HUL,Audi,1,MEDIUM,MEDIUM,11,19,30.0,-5.427,0.82,"FP2 MEDIUM stint showed 10 laps with -0.181s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-06|LAW,2026,6,2026-06,LAW,Racing Bulls,1,MEDIUM,MEDIUM,6,14,30.0,-30.0,0.82,"FP2 MEDIUM stint showed 15 laps with -2.604s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-06|LEC,2026,6,2026-06,LEC,Ferrari,1,MEDIUM,MEDIUM,6,14,32.0,-21.528,0.82,"FP2 MEDIUM stint showed 16 laps with -0.718s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-06|LIN,2026,6,2026-06,LIN,Racing Bulls,1,MEDIUM,SOFT,6,14,28.0,-30.0,0.82,"FP2 MEDIUM stint showed 14 laps with -1.441s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-06|NOR,2026,6,2026-06,NOR,McLaren,2,MEDIUM,MEDIUM,8,16,12.0,-8.712,0.82,"FP2 MEDIUM stint showed 6 laps with -0.290s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-06|OCO,2026,6,2026-06,OCO,Haas F1 Team,1,MEDIUM,MEDIUM,6,14,30.0,-30.0,0.82,"FP2 MEDIUM stint showed 15 laps with -2.024s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-06|PER,2026,6,2026-06,PER,Cadillac,2,SOFT,MEDIUM,6,14,12.0,-30.0,0.82,"FP2 SOFT stint showed 6 laps with -1.190s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-06|PIA,2026,6,2026-06,PIA,McLaren,2,SOFT,SOFT,26,34,6.0,3.675,0.82,"FP2 SOFT stint showed 3 laps with 0.123s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-06|RUS,2026,6,2026-06,RUS,Mercedes,2,SOFT,SOFT,44,52,26.0,45.702,0.82,"FP2 SOFT stint showed 6 laps with 1.523s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-06|SAI,2026,6,2026-06,SAI,Williams,2,MEDIUM,SOFT,44,52,18.0,26.662,0.82,"FP2 MEDIUM stint showed 9 laps with 0.889s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-06|STR,2026,6,2026-06,STR,Aston Martin,1,SOFT,SOFT,6,14,22.0,-30.0,0.82,"FP2 SOFT stint showed 11 laps with -1.674s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-06|VER,2026,6,2026-06,VER,Red Bull Racing,1,SOFT,SOFT,18,26,20.0,-0.477,0.82,"FP2 SOFT stint showed 10 laps with -0.016s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-07|ALB,2026,7,2026-07,ALB,Williams,2,SOFT,SOFT,44,52,27.0,34.602,0.82,"FP2 SOFT stint showed 11 laps with 1.153s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|ALO,2026,7,2026-07,ALO,Aston Martin,2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|ANT,2026,7,2026-07,ANT,Mercedes,2,MEDIUM,SOFT,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|BEA,2026,7,2026-07,BEA,Haas F1 Team,2,MEDIUM,SOFT,17,25,22.0,-2.526,0.82,"FP2 MEDIUM stint showed 6 laps with -0.084s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|BOR,2026,7,2026-07,BOR,Audi,2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|BOT,2026,7,2026-07,BOT,Cadillac,2,MEDIUM,SOFT,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|COL,2026,7,2026-07,COL,Alpine,2,MEDIUM,MEDIUM,44,52,39.0,28.901,0.82,"FP2 MEDIUM stint showed 15 laps with 0.963s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|GAS,2026,7,2026-07,GAS,Alpine,2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|HAD,2026,7,2026-07,HAD,Red Bull Racing,2,SOFT,MEDIUM,44,52,20.0,26.145,0.82,"FP2 SOFT stint showed 7 laps with 0.871s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|HAM,2026,7,2026-07,HAM,Ferrari,2,SOFT,MEDIUM,6,14,8.0,-30.0,0.82,"FP2 SOFT stint showed 4 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|HUL,2026,7,2026-07,HUL,Audi,2,MEDIUM,MEDIUM,44,52,11.0,43.125,0.82,"FP2 MEDIUM stint showed 5 laps with 1.438s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|LAW,2026,7,2026-07,LAW,Racing Bulls,2,MEDIUM,SOFT,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|LEC,2026,7,2026-07,LEC,Ferrari,2,SOFT,MEDIUM,6,14,9.0,-30.0,0.82,"FP2 SOFT stint showed 2 laps with -10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|LIN,2026,7,2026-07,LIN,Racing Bulls,2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|NOR,2026,7,2026-07,NOR,McLaren,2,MEDIUM,SOFT,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|OCO,2026,7,2026-07,OCO,Haas F1 Team,2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|PER,2026,7,2026-07,PER,Cadillac,2,MEDIUM,MEDIUM,44,52,11.0,77.858,0.82,"FP2 MEDIUM stint showed 5 laps with 2.595s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|PIA,2026,7,2026-07,PIA,McLaren,2,MEDIUM,MEDIUM,6,14,26.0,-17.745,0.82,"FP2 MEDIUM stint showed 9 laps with -0.591s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|RUS,2026,7,2026-07,RUS,Mercedes,2,SOFT,MEDIUM,6,14,17.0,-30.0,0.82,"FP2 SOFT stint showed 7 laps with -1.568s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|SAI,2026,7,2026-07,SAI,Williams,1,MEDIUM,MEDIUM,6,14,32.0,-17.833,0.82,"FP2 MEDIUM stint showed 10 laps with -0.594s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-07|STR,2026,7,2026-07,STR,Aston Martin,2,MEDIUM,MEDIUM,44,52,11.0,47.438,0.82,"FP2 MEDIUM stint showed 5 laps with 1.581s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-07|VER,2026,7,2026-07,VER,Red Bull Racing,2,HARD,SOFT,44,52,5.0,90.0,0.82,"FP2 HARD stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|ALB,2026,8,2026-08,ALB,Williams,2,MEDIUM,MEDIUM,20,28,43.0,2.78,0.82,"FP2 MEDIUM stint showed 16 laps with 0.093s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|ALO,2026,8,2026-08,ALO,Aston Martin,2,MEDIUM,SOFT,6,14,9.0,-30.0,0.82,"FP2 MEDIUM stint showed 4 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|ANT,2026,8,2026-08,ANT,Mercedes,2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|BEA,2026,8,2026-08,BEA,Haas F1 Team,2,HARD,SOFT,18,26,23.0,-1.218,0.82,"FP2 HARD stint showed 6 laps with -0.041s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|BOR,2026,8,2026-08,BOR,Audi,2,HARD,HARD,44,52,9.0,90.0,0.82,"FP2 HARD stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|BOT,2026,8,2026-08,BOT,Cadillac,2,MEDIUM,MEDIUM,44,52,9.0,51.04,0.82,"FP2 MEDIUM stint showed 4 laps with 1.701s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|COL,2026,8,2026-08,COL,Alpine,2,SOFT,HARD,21,29,9.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|GAS,2026,8,2026-08,GAS,Alpine,2,SOFT,MEDIUM,6,14,7.0,-30.0,0.82,"FP2 SOFT stint showed 2 laps with -10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|HAD,2026,8,2026-08,HAD,Red Bull Racing,2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|HAM,2026,8,2026-08,HAM,Ferrari,2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|HUL,2026,8,2026-08,HUL,Audi,2,HARD,HARD,6,14,13.0,-30.0,0.82,"FP2 HARD stint showed 6 laps with -1.954s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|LAW,2026,8,2026-08,LAW,Racing Bulls,2,MEDIUM,MEDIUM,20,28,11.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|LEC,2026,8,2026-08,LEC,Ferrari,2,SOFT,MEDIUM,6,14,11.0,-30.0,0.82,"FP2 SOFT stint showed 4 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|LIN,2026,8,2026-08,LIN,Racing Bulls,2,MEDIUM,MEDIUM,25,33,11.0,3.578,0.82,"FP2 MEDIUM stint showed 5 laps with 0.119s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|NOR,2026,8,2026-08,NOR,McLaren,2,SOFT,MEDIUM,21,29,9.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|OCO,2026,8,2026-08,OCO,Haas F1 Team,1,HARD,HARD,13,21,41.0,-2.525,0.82,"FP2 HARD stint showed 14 laps with -0.084s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-08|PIA,2026,8,2026-08,PIA,McLaren,2,SOFT,MEDIUM,21,29,9.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|RUS,2026,8,2026-08,RUS,Mercedes,2,MEDIUM,MEDIUM,6,14,13.0,-30.0,0.82,"FP2 MEDIUM stint showed 6 laps with -1.979s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|SAI,2026,8,2026-08,SAI,Williams,2,SOFT,MEDIUM,21,29,10.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|STR,2026,8,2026-08,STR,Aston Martin,2,SOFT,SOFT,21,29,9.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-08|VER,2026,8,2026-08,VER,Red Bull Racing,2,MEDIUM,MEDIUM,6,14,16.0,-30.0,0.82,"FP2 MEDIUM stint showed 4 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|ALB,2026,10,2026-10,ALB,Williams,2,MEDIUM,SOFT,6,14,9.0,-30.0,0.82,"FP2 MEDIUM stint showed 2 laps with -10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|ALO,2026,10,2026-10,ALO,Aston Martin,2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|ANT,2026,10,2026-10,ANT,Mercedes,2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|BEA,2026,10,2026-10,BEA,Haas F1 Team,2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|BOR,2026,10,2026-10,BOR,Audi,2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|BOT,2026,10,2026-10,BOT,Cadillac,2,MEDIUM,MEDIUM,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|COL,2026,10,2026-10,COL,Alpine,2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|GAS,2026,10,2026-10,GAS,Alpine,2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|HAD,2026,10,2026-10,HAD,Red Bull Racing,2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|HAM,2026,10,2026-10,HAM,Ferrari,2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|HUL,2026,10,2026-10,HUL,Audi,2,MEDIUM,SOFT,22,30,3.0,0.0,0.82,"FP2 MEDIUM stint showed 1 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|LAW,2026,10,2026-10,LAW,Racing Bulls,2,SOFT,SOFT,20,28,10.0,0.0,0.82,"FP2 SOFT stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|LEC,2026,10,2026-10,LEC,Ferrari,2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|LIN,2026,10,2026-10,LIN,Racing Bulls,2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|NOR,2026,10,2026-10,NOR,McLaren,2,MEDIUM,SOFT,44,52,6.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|OCO,2026,10,2026-10,OCO,Haas F1 Team,2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|PER,2026,10,2026-10,PER,Cadillac,2,MEDIUM,MEDIUM,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|PIA,2026,10,2026-10,PIA,McLaren,2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|RUS,2026,10,2026-10,RUS,Mercedes,2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|SAI,2026,10,2026-10,SAI,Williams,2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|STR,2026,10,2026-10,STR,Aston Martin,2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-10|VER,2026,10,2026-10,VER,Red Bull Racing,2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|ALB,2026,11,2026-11,ALB,Williams,2,HARD,HARD,44,52,23.0,24.864,0.82,"FP2 HARD stint showed 11 laps with 0.829s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|ALO,2026,11,2026-11,ALO,Aston Martin,2,MEDIUM,SOFT,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|ANT,2026,11,2026-11,ANT,Mercedes,1,SOFT,SOFT,6,14,28.0,-10.909,0.82,"FP2 SOFT stint showed 12 laps with -0.364s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-11|BEA,2026,11,2026-11,BEA,Haas F1 Team,2,MEDIUM,MEDIUM,6,14,14.0,-30.0,0.82,"FP2 MEDIUM stint showed 7 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|BOR,2026,11,2026-11,BOR,Audi,2,HARD,HARD,44,52,9.0,90.0,0.82,"FP2 HARD stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|BOT,2026,11,2026-11,BOT,Cadillac,1,MEDIUM,MEDIUM,6,14,25.0,-20.198,0.82,"FP2 MEDIUM stint showed 12 laps with -0.673s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-11|COL,2026,11,2026-11,COL,Alpine,2,MEDIUM,MEDIUM,6,14,17.0,-30.0,0.82,"FP2 MEDIUM stint showed 8 laps with -1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|GAS,2026,11,2026-11,GAS,Alpine,2,MEDIUM,MEDIUM,20,28,11.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|HAD,2026,11,2026-11,HAD,Red Bull Racing,2,MEDIUM,MEDIUM,6,14,9.0,-30.0,0.82,"FP2 MEDIUM stint showed 4 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|HAM,2026,11,2026-11,HAM,Ferrari,2,MEDIUM,MEDIUM,44,52,17.0,40.089,0.82,"FP2 MEDIUM stint showed 8 laps with 1.336s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|HUL,2026,11,2026-11,HUL,Audi,2,HARD,SOFT,6,14,17.0,-30.0,0.82,"FP2 HARD stint showed 8 laps with -1.203s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|LAW,2026,11,2026-11,LAW,Racing Bulls,2,HARD,HARD,44,52,5.0,90.0,0.82,"FP2 HARD stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|LEC,2026,11,2026-11,LEC,Ferrari,1,MEDIUM,SOFT,6,14,21.0,-30.0,0.82,"FP2 MEDIUM stint showed 10 laps with -2.706s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-11|LIN,2026,11,2026-11,LIN,Racing Bulls,2,HARD,HARD,6,14,17.0,-30.0,0.82,"FP2 HARD stint showed 8 laps with -1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|NOR,2026,11,2026-11,NOR,McLaren,2,MEDIUM,MEDIUM,20,28,11.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|OCO,2026,11,2026-11,OCO,Haas F1 Team,2,MEDIUM,MEDIUM,44,52,11.0,24.48,0.82,"FP2 MEDIUM stint showed 5 laps with 0.816s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|PER,2026,11,2026-11,PER,Cadillac,2,MEDIUM,MEDIUM,44,52,15.0,71.795,0.82,"FP2 MEDIUM stint showed 7 laps with 2.393s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|PIA,2026,11,2026-11,PIA,McLaren,2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|RUS,2026,11,2026-11,RUS,Mercedes,2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|SAI,2026,11,2026-11,SAI,Williams,2,HARD,HARD,19,27,19.0,0.0,0.82,"FP2 HARD stint showed 9 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-11|VER,2026,11,2026-11,VER,Red Bull Racing,2,MEDIUM,SOFT,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|ALB,2026,13,2026-13,ALB,Williams,1,MEDIUM,MEDIUM,6,14,21.0,-30.0,0.82,"FP2 MEDIUM stint showed 10 laps with -1.111s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-13|ALO,2026,13,2026-13,ALO,Aston Martin,2,SOFT,SOFT,44,52,13.0,60.0,0.82,"FP2 SOFT stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|ANT,2026,13,2026-13,ANT,Mercedes,2,HARD,HARD,21,29,7.0,0.0,0.82,"FP2 HARD stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|BEA,2026,13,2026-13,BEA,Haas F1 Team,2,SOFT,MEDIUM,6,14,8.0,-30.0,0.82,"FP2 SOFT stint showed 4 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|BOR,2026,13,2026-13,BOR,Audi,2,HARD,HARD,21,29,14.0,0.0,0.82,"FP2 HARD stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|BOT,2026,13,2026-13,BOT,Cadillac,2,MEDIUM,SOFT,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|COL,2026,13,2026-13,COL,Alpine,2,HARD,SOFT,44,52,17.0,42.857,0.82,"FP2 HARD stint showed 8 laps with 1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|GAS,2026,13,2026-13,GAS,Alpine,2,HARD,HARD,44,52,17.0,42.857,0.82,"FP2 HARD stint showed 8 laps with 1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|HAM,2026,13,2026-13,HAM,Ferrari,2,MEDIUM,SOFT,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|HUL,2026,13,2026-13,HUL,Audi,1,MEDIUM,MEDIUM,6,14,21.0,-9.17,0.82,"FP2 MEDIUM stint showed 10 laps with -0.306s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-13|LAW,2026,13,2026-13,LAW,Red Bull Racing,2,HARD,HARD,36,44,32.0,15.19,0.82,"FP2 HARD stint showed 16 laps with 0.506s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|LEC,2026,13,2026-13,LEC,Ferrari,2,MEDIUM,SOFT,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|LIN,2026,13,2026-13,LIN,Racing Bulls,2,MEDIUM,MEDIUM,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|NOR,2026,13,2026-13,NOR,McLaren,2,HARD,HARD,44,52,13.0,60.0,0.82,"FP2 HARD stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|OCO,2026,13,2026-13,OCO,Haas F1 Team,2,MEDIUM,SOFT,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|PER,2026,13,2026-13,PER,Cadillac,2,MEDIUM,SOFT,44,52,17.0,42.857,0.82,"FP2 MEDIUM stint showed 8 laps with 1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|PIA,2026,13,2026-13,PIA,McLaren,2,HARD,SOFT,44,52,13.0,60.0,0.82,"FP2 HARD stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|RUS,2026,13,2026-13,RUS,Mercedes,2,HARD,HARD,21,29,11.0,0.0,0.82,"FP2 HARD stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|SAI,2026,13,2026-13,SAI,Williams,2,MEDIUM,SOFT,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|STR,2026,13,2026-13,STR,Aston Martin,2,SOFT,SOFT,6,14,19.0,-30.0,0.82,"FP2 SOFT stint showed 9 laps with -2.500s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|TSU,2026,13,2026-13,TSU,Racing Bulls,2,MEDIUM,MEDIUM,6,14,17.0,-30.0,0.82,"FP2 MEDIUM stint showed 8 laps with -1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-13|VER,2026,13,2026-13,VER,Red Bull Racing,2,MEDIUM,MEDIUM,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|ALB,2026,14,2026-14,ALB,Williams,2,MEDIUM,MEDIUM,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|ALO,2026,14,2026-14,ALO,Aston Martin,2,MEDIUM,SOFT,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|ANT,2026,14,2026-14,ANT,Mercedes,2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|BEA,2026,14,2026-14,BEA,Haas F1 Team,2,MEDIUM,MEDIUM,21,29,15.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|BOR,2026,14,2026-14,BOR,Audi,2,MEDIUM,MEDIUM,6,14,7.0,-30.0,0.82,"FP2 MEDIUM stint showed 2 laps with -10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|BOT,2026,14,2026-14,BOT,Cadillac,2,MEDIUM,SOFT,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|COL,2026,14,2026-14,COL,Alpine,2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|GAS,2026,14,2026-14,GAS,Alpine,2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|HAM,2026,14,2026-14,HAM,Ferrari,2,MEDIUM,MEDIUM,21,29,11.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|HUL,2026,14,2026-14,HUL,Audi,2,HARD,HARD,44,52,17.0,42.857,0.82,"FP2 HARD stint showed 8 laps with 1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|LAW,2026,14,2026-14,LAW,Red Bull Racing,2,MEDIUM,MEDIUM,21,29,11.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|LEC,2026,14,2026-14,LEC,Ferrari,2,SOFT,SOFT,6,14,7.0,-30.0,0.82,"FP2 SOFT stint showed 2 laps with -10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|LIN,2026,14,2026-14,LIN,Racing Bulls,2,MEDIUM,MEDIUM,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|NOR,2026,14,2026-14,NOR,McLaren,2,MEDIUM,MEDIUM,22,30,3.0,0.0,0.82,"FP2 MEDIUM stint showed 1 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|OCO,2026,14,2026-14,OCO,Haas F1 Team,2,MEDIUM,SOFT,21,29,15.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|PER,2026,14,2026-14,PER,Cadillac,2,MEDIUM,MEDIUM,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|PIA,2026,14,2026-14,PIA,McLaren,2,MEDIUM,MEDIUM,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|RUS,2026,14,2026-14,RUS,Mercedes,2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|SAI,2026,14,2026-14,SAI,Williams,2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|STR,2026,14,2026-14,STR,Aston Martin,2,MEDIUM,MEDIUM,44,52,17.0,42.857,0.82,"FP2 MEDIUM stint showed 8 laps with 1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-14|VER,2026,14,2026-14,VER,Red Bull Racing,2,MEDIUM,SOFT,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|ALB,2026,15,2026-15,ALB,Williams,2,MEDIUM,SOFT,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|ALO,2026,15,2026-15,ALO,Aston Martin,2,SOFT,SOFT,20,28,15.0,0.0,0.82,"FP2 SOFT stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|ANT,2026,15,2026-15,ANT,Mercedes,2,SOFT,MEDIUM,20,28,15.0,0.0,0.82,"FP2 SOFT stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|BEA,2026,15,2026-15,BEA,Haas F1 Team,2,MEDIUM,MEDIUM,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|BOR,2026,15,2026-15,BOR,Audi,2,MEDIUM,SOFT,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|BOT,2026,15,2026-15,BOT,Cadillac,2,MEDIUM,SOFT,27,35,15.0,5.7,0.82,"FP2 MEDIUM stint showed 7 laps with 0.190s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|COL,2026,15,2026-15,COL,Alpine,2,HARD,HARD,44,52,13.0,60.0,0.82,"FP2 HARD stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|GAS,2026,15,2026-15,GAS,Alpine,2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|HAD,2026,15,2026-15,HAD,Red Bull Racing,2,SOFT,SOFT,44,52,11.0,90.0,0.82,"FP2 SOFT stint showed 5 laps with 5.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|HAM,2026,15,2026-15,HAM,Ferrari,2,MEDIUM,SOFT,13,21,13.0,-5.088,0.82,"FP2 MEDIUM stint showed 6 laps with -0.170s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|HUL,2026,15,2026-15,HUL,Audi,2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|LAW,2026,15,2026-15,LAW,Racing Bulls,2,MEDIUM,MEDIUM,6,14,15.0,-30.0,0.82,"FP2 MEDIUM stint showed 7 laps with -2.079s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|LEC,2026,15,2026-15,LEC,Ferrari,2,MEDIUM,SOFT,6,14,13.0,-30.0,0.82,"FP2 MEDIUM stint showed 6 laps with -2.405s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|LIN,2026,15,2026-15,LIN,Racing Bulls,2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|NOR,2026,15,2026-15,NOR,McLaren,2,HARD,SOFT,20,28,11.0,0.0,0.82,"FP2 HARD stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|OCO,2026,15,2026-15,OCO,Haas F1 Team,2,MEDIUM,SOFT,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|PER,2026,15,2026-15,PER,Cadillac,2,MEDIUM,SOFT,44,52,11.0,20.993,0.82,"FP2 MEDIUM stint showed 5 laps with 0.700s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|PIA,2026,15,2026-15,PIA,McLaren,2,HARD,SOFT,20,28,11.0,0.0,0.82,"FP2 HARD stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|RUS,2026,15,2026-15,RUS,Mercedes,2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|SAI,2026,15,2026-15,SAI,Williams,2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|STR,2026,15,2026-15,STR,Aston Martin,2,SOFT,SOFT,6,14,13.0,-30.0,0.82,"FP2 SOFT stint showed 6 laps with -2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-15|VER,2026,15,2026-15,VER,Red Bull Racing,2,MEDIUM,SOFT,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-16|ALB,2026,16,2026-16,ALB,Williams,1,SOFT,SOFT,18,26,28.0,0.712,0.82,"FP2 SOFT stint showed 12 laps with 0.024s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-16|ALO,2026,16,2026-16,ALO,Aston Martin,2,MEDIUM,SOFT,44,52,11.0,18.893,0.82,"FP2 MEDIUM stint showed 5 laps with 0.630s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-16|ANT,2026,16,2026-16,ANT,Mercedes,2,MEDIUM,SOFT,6,14,19.0,-12.2,0.82,"FP2 MEDIUM stint showed 7 laps with -0.407s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-16|BEA,2026,16,2026-16,BEA,Haas F1 Team,1,SOFT,SOFT,6,14,25.0,-29.289,0.82,"FP2 SOFT stint showed 11 laps with -0.976s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-16|BOR,2026,16,2026-16,BOR,Audi,2,SOFT,MEDIUM,6,14,9.0,-30.0,0.82,"FP2 SOFT stint showed 3 laps with -4.657s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-16|BOT,2026,16,2026-16,BOT,Cadillac,2,SOFT,SOFT,44,52,11.0,33.765,0.82,"FP2 SOFT stint showed 5 laps with 1.126s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-16|COL,2026,16,2026-16,COL,Alpine,2,MEDIUM,SOFT,44,52,17.0,51.501,0.82,"FP2 MEDIUM stint showed 8 laps with 1.717s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-16|GAS,2026,16,2026-16,GAS,Alpine,2,MEDIUM,MEDIUM,21,29,9.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-16|HAD,2026,16,2026-16,HAD,Red Bull Racing,2,MEDIUM,MEDIUM,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-16|HAM,2026,16,2026-16,HAM,Ferrari,2,MEDIUM,SOFT,6,14,20.0,-30.0,0.82,"FP2 MEDIUM stint showed 7 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-16|HUL,2026,16,2026-16,HUL,Audi,1,SOFT,SOFT,12,20,20.0,-4.62,0.82,"FP2 SOFT stint showed 10 laps with -0.154s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-16|LAW,2026,16,2026-16,LAW,Racing Bulls,2,SOFT,MEDIUM,6,14,21.0,-13.151,0.82,"FP2 SOFT stint showed 9 laps with -0.438s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-16|LEC,2026,16,2026-16,LEC,Ferrari,2,MEDIUM,SOFT,20,28,11.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-16|LIN,2026,16,2026-16,LIN,Racing Bulls,2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-16|NOR,2026,16,2026-16,NOR,McLaren,2,SOFT,SOFT,44,52,11.0,52.23,0.82,"FP2 SOFT stint showed 5 laps with 1.741s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-16|OCO,2026,16,2026-16,OCO,Haas F1 Team,2,MEDIUM,SOFT,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-16|PER,2026,16,2026-16,PER,Cadillac,2,SOFT,SOFT,21,29,7.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-16|PIA,2026,16,2026-16,PIA,McLaren,2,SOFT,SOFT,44,52,5.0,90.0,0.82,"FP2 SOFT stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-16|RUS,2026,16,2026-16,RUS,Mercedes,1,SOFT,SOFT,9,17,36.0,-4.941,0.82,"FP2 SOFT stint showed 17 laps with -0.165s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-16|SAI,2026,16,2026-16,SAI,Williams,1,SOFT,SOFT,6,14,27.0,-30.0,0.82,"FP2 SOFT stint showed 12 laps with -1.611s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-16|STR,2026,16,2026-16,STR,Aston Martin,2,MEDIUM,MEDIUM,6,14,21.0,-30.0,0.82,"FP2 MEDIUM stint showed 8 laps with -1.356s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-16|VER,2026,16,2026-16,VER,Red Bull Racing,2,MEDIUM,MEDIUM,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|ALB,2026,18,2026-18,ALB,Williams,2,MEDIUM,SOFT,6,14,17.0,-30.0,0.82,"FP2 MEDIUM stint showed 8 laps with -1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|ALO,2026,18,2026-18,ALO,Aston Martin,2,HARD,HARD,20,28,11.0,0.0,0.82,"FP2 HARD stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|ANT,2026,18,2026-18,ANT,Mercedes,2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|BEA,2026,18,2026-18,BEA,Haas F1 Team,2,MEDIUM,SOFT,6,14,4.0,-30.0,0.82,"FP2 MEDIUM stint showed 2 laps with -10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|BOR,2026,18,2026-18,BOR,Audi,2,SOFT,MEDIUM,21,29,9.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|BOT,2026,18,2026-18,BOT,Cadillac,2,MEDIUM,SOFT,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|COL,2026,18,2026-18,COL,Alpine,2,SOFT,HARD,20,28,24.0,1.947,0.82,"FP2 SOFT stint showed 12 laps with 0.065s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|GAS,2026,18,2026-18,GAS,Alpine,2,MEDIUM,SOFT,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|HAD,2026,18,2026-18,HAD,Red Bull Racing,2,SOFT,MEDIUM,21,29,9.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|HAM,2026,18,2026-18,HAM,Ferrari,2,SOFT,SOFT,21,29,9.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|HUL,2026,18,2026-18,HUL,Audi,2,MEDIUM,SOFT,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|LAW,2026,18,2026-18,LAW,Racing Bulls,2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|LEC,2026,18,2026-18,LEC,Ferrari,2,HARD,SOFT,20,28,15.0,0.0,0.82,"FP2 HARD stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|LIN,2026,18,2026-18,LIN,Racing Bulls,2,MEDIUM,MEDIUM,6,14,17.0,-30.0,0.82,"FP2 MEDIUM stint showed 8 laps with -1.363s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|NOR,2026,18,2026-18,NOR,McLaren,2,HARD,HARD,44,52,13.0,60.0,0.82,"FP2 HARD stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|OCO,2026,18,2026-18,OCO,Haas F1 Team,2,MEDIUM,MEDIUM,6,14,15.0,-30.0,0.82,"FP2 MEDIUM stint showed 7 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|PER,2026,18,2026-18,PER,Cadillac,2,MEDIUM,SOFT,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|PIA,2026,18,2026-18,PIA,McLaren,2,HARD,SOFT,20,28,15.0,0.0,0.82,"FP2 HARD stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|RUS,2026,18,2026-18,RUS,Mercedes,2,MEDIUM,MEDIUM,6,14,18.0,-30.0,0.82,"FP2 MEDIUM stint showed 2 laps with -10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|SAI,2026,18,2026-18,SAI,Williams,2,MEDIUM,SOFT,6,14,17.0,-30.0,0.82,"FP2 MEDIUM stint showed 8 laps with -1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|STR,2026,18,2026-18,STR,Aston Martin,2,HARD,HARD,44,52,17.0,42.857,0.82,"FP2 HARD stint showed 8 laps with 1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-18|VER,2026,18,2026-18,VER,Red Bull Racing,2,MEDIUM,SOFT,6,14,13.0,-30.0,0.82,"FP2 MEDIUM stint showed 6 laps with -1.668s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|ALB,2026,19,2026-19,ALB,Williams,2,SOFT,SOFT,6,14,13.0,-28.194,0.82,"FP2 SOFT stint showed 6 laps with -0.940s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|ALO,2026,19,2026-19,ALO,Aston Martin,1,SOFT,SOFT,14,22,30.0,-2.962,0.82,"FP2 SOFT stint showed 12 laps with -0.099s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-19|ANT,2026,19,2026-19,ANT,Mercedes,2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|BEA,2026,19,2026-19,BEA,Haas F1 Team,2,SOFT,SOFT,29,37,35.0,8.956,0.82,"FP2 SOFT stint showed 14 laps with 0.299s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|BOR,2026,19,2026-19,BOR,Audi,2,MEDIUM,SOFT,44,52,7.0,41.64,0.82,"FP2 MEDIUM stint showed 3 laps with 1.388s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|BOT,2026,19,2026-19,BOT,Cadillac,2,MEDIUM,MEDIUM,44,52,13.0,73.092,0.82,"FP2 MEDIUM stint showed 6 laps with 2.436s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|COL,2026,19,2026-19,COL,Alpine,2,MEDIUM,SOFT,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|GAS,2026,19,2026-19,GAS,Alpine,2,MEDIUM,MEDIUM,6,14,13.0,-30.0,0.82,"FP2 MEDIUM stint showed 6 laps with -5.157s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|HAD,2026,19,2026-19,HAD,Red Bull Racing,2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|HAM,2026,19,2026-19,HAM,Ferrari,2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|HUL,2026,19,2026-19,HUL,Audi,2,MEDIUM,SOFT,6,14,13.0,-30.0,0.82,"FP2 MEDIUM stint showed 6 laps with -2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|LAW,2026,19,2026-19,LAW,Racing Bulls,2,HARD,SOFT,44,52,13.0,60.0,0.82,"FP2 HARD stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|LEC,2026,19,2026-19,LEC,Ferrari,2,MEDIUM,MEDIUM,20,28,11.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|LIN,2026,19,2026-19,LIN,Racing Bulls,2,HARD,SOFT,44,52,9.0,90.0,0.82,"FP2 HARD stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|NOR,2026,19,2026-19,NOR,McLaren,2,MEDIUM,SOFT,44,52,11.0,49.057,0.82,"FP2 MEDIUM stint showed 5 laps with 1.635s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|OCO,2026,19,2026-19,OCO,Haas F1 Team,2,SOFT,MEDIUM,21,29,10.0,0.0,0.82,"FP2 SOFT stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|PER,2026,19,2026-19,PER,Cadillac,2,MEDIUM,SOFT,44,52,13.0,20.214,0.82,"FP2 MEDIUM stint showed 6 laps with 0.674s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|PIA,2026,19,2026-19,PIA,McLaren,2,HARD,SOFT,6,14,13.0,-30.0,0.82,"FP2 HARD stint showed 6 laps with -2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|RUS,2026,19,2026-19,RUS,Mercedes,2,MEDIUM,SOFT,26,34,15.0,5.075,0.82,"FP2 MEDIUM stint showed 7 laps with 0.169s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|SAI,2026,19,2026-19,SAI,Williams,2,SOFT,SOFT,6,14,9.0,-30.0,0.82,"FP2 SOFT stint showed 4 laps with -3.166s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|STR,2026,19,2026-19,STR,Aston Martin,2,MEDIUM,SOFT,20,28,11.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-19|VER,2026,19,2026-19,VER,Red Bull Racing,2,SOFT,SOFT,44,52,9.0,90.0,0.82,"FP2 SOFT stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-20|ALB,2026,20,2026-20,ALB,Williams,1,HARD,SOFT,6,14,23.0,-30.0,0.82,"FP2 HARD stint showed 11 laps with -1.214s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-20|ALO,2026,20,2026-20,ALO,Aston Martin,2,MEDIUM,SOFT,6,14,17.0,-26.987,0.82,"FP2 MEDIUM stint showed 8 laps with -0.900s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-20|ANT,2026,20,2026-20,ANT,Mercedes,2,HARD,SOFT,6,14,19.0,-30.0,0.82,"FP2 HARD stint showed 8 laps with -3.013s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-20|BEA,2026,20,2026-20,BEA,Haas F1 Team,1,SOFT,SOFT,15,23,34.0,-1.567,0.82,"FP2 SOFT stint showed 14 laps with -0.052s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-20|BOR,2026,20,2026-20,BOR,Audi,2,HARD,SOFT,19,27,19.0,0.0,0.82,"FP2 HARD stint showed 9 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-20|BOT,2026,20,2026-20,BOT,Cadillac,2,MEDIUM,SOFT,6,14,17.0,-20.323,0.82,"FP2 MEDIUM stint showed 8 laps with -0.677s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-20|CAM,2026,20,2026-20,CAM,Haas F1 Team,2,HARD,SOFT,6,14,13.0,-30.0,0.82,"FP2 HARD stint showed 6 laps with -1.666s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-20|COL,2026,20,2026-20,COL,Alpine,2,HARD,HARD,44,52,17.0,42.857,0.82,"FP2 HARD stint showed 8 laps with 1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-20|GAS,2026,20,2026-20,GAS,Alpine,2,HARD,SOFT,21,29,18.0,0.0,0.82,"FP2 HARD stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-20|HAD,2026,20,2026-20,HAD,Red Bull Racing,2,MEDIUM,SOFT,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-20|HAM,2026,20,2026-20,HAM,Ferrari,1,SOFT,SOFT,6,14,25.0,-30.0,0.82,"FP2 SOFT stint showed 10 laps with -1.164s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-20|LAW,2026,20,2026-20,LAW,Racing Bulls,2,MEDIUM,SOFT,6,14,19.0,-30.0,0.82,"FP2 MEDIUM stint showed 9 laps with -2.500s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-20|LEC,2026,20,2026-20,LEC,Ferrari,2,MEDIUM,SOFT,7,15,13.0,-9.522,0.82,"FP2 MEDIUM stint showed 6 laps with -0.317s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-20|LIN,2026,20,2026-20,LIN,Racing Bulls,2,MEDIUM,SOFT,6,14,16.0,-30.0,0.82,"FP2 MEDIUM stint showed 4 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-20|NOR,2026,20,2026-20,NOR,McLaren,2,HARD,HARD,44,52,13.0,60.0,0.82,"FP2 HARD stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-20|PER,2026,20,2026-20,PER,Cadillac,2,MEDIUM,SOFT,6,14,19.0,-30.0,0.82,"FP2 MEDIUM stint showed 9 laps with -1.256s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-20|PIA,2026,20,2026-20,PIA,McLaren,2,HARD,SOFT,44,52,9.0,90.0,0.82,"FP2 HARD stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-20|RUS,2026,20,2026-20,RUS,Mercedes,2,HARD,SOFT,22,30,3.0,0.0,0.82,"FP2 HARD stint showed 1 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-20|SAI,2026,20,2026-20,SAI,Williams,1,SOFT,SOFT,6,14,31.0,-24.833,0.82,"FP2 SOFT stint showed 13 laps with -0.828s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-20|STR,2026,20,2026-20,STR,Aston Martin,2,HARD,HARD,6,14,17.0,-30.0,0.82,"FP2 HARD stint showed 8 laps with -1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-20|VER,2026,20,2026-20,VER,Red Bull Racing,2,MEDIUM,MEDIUM,21,29,11.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|ALB,2026,21,2026-21,ALB,Williams,2,WET,INTERMEDIATE,25,33,14.0,4.056,0.82,"FP2 WET stint showed 6 laps with 0.135s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|ALO,2026,21,2026-21,ALO,Aston Martin,2,INTERMEDIATE,INTERMEDIATE,6,14,18.0,-30.0,0.82,"FP2 INTERMEDIATE stint showed 9 laps with -2.817s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|ANT,2026,21,2026-21,ANT,Mercedes,2,WET,WET,44,52,14.0,29.058,0.82,"FP2 WET stint showed 6 laps with 0.969s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|BEA,2026,21,2026-21,BEA,Haas F1 Team,1,INTERMEDIATE,INTERMEDIATE,6,14,24.0,-30.0,0.82,"FP2 INTERMEDIATE stint showed 12 laps with -1.883s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-21|BOR,2026,21,2026-21,BOR,Audi,2,WET,INTERMEDIATE,44,52,14.0,50.292,0.82,"FP2 WET stint showed 6 laps with 1.676s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|BOT,2026,21,2026-21,BOT,Cadillac,2,INTERMEDIATE,INTERMEDIATE,6,14,13.0,-30.0,0.82,"FP2 INTERMEDIATE stint showed 6 laps with -2.440s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|COL,2026,21,2026-21,COL,Alpine,2,INTERMEDIATE,INTERMEDIATE,6,14,15.0,-30.0,0.82,"FP2 INTERMEDIATE stint showed 7 laps with -1.821s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|GAS,2026,21,2026-21,GAS,Alpine,2,INTERMEDIATE,INTERMEDIATE,6,14,15.0,-26.735,0.82,"FP2 INTERMEDIATE stint showed 7 laps with -0.891s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|HAD,2026,21,2026-21,HAD,Red Bull Racing,2,WET,INTERMEDIATE,27,35,10.0,4.44,0.82,"FP2 WET stint showed 4 laps with 0.148s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|HAM,2026,21,2026-21,HAM,Ferrari,2,WET,INTERMEDIATE,29,37,18.0,7.333,0.82,"FP2 WET stint showed 8 laps with 0.244s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|HUL,2026,21,2026-21,HUL,Audi,2,WET,INTERMEDIATE,44,52,12.0,28.44,0.82,"FP2 WET stint showed 5 laps with 0.948s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|LAW,2026,21,2026-21,LAW,Racing Bulls,2,INTERMEDIATE,INTERMEDIATE,6,14,8.0,-13.44,0.82,"FP2 INTERMEDIATE stint showed 4 laps with -0.448s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|LEC,2026,21,2026-21,LEC,Ferrari,2,WET,INTERMEDIATE,44,52,17.0,38.207,0.82,"FP2 WET stint showed 8 laps with 1.274s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|LIN,2026,21,2026-21,LIN,Racing Bulls,2,INTERMEDIATE,INTERMEDIATE,6,14,13.0,-13.815,0.82,"FP2 INTERMEDIATE stint showed 5 laps with -0.460s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|NOR,2026,21,2026-21,NOR,McLaren,2,INTERMEDIATE,INTERMEDIATE,6,14,14.0,-30.0,0.82,"FP2 INTERMEDIATE stint showed 7 laps with -1.413s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|PER,2026,21,2026-21,PER,Cadillac,2,INTERMEDIATE,INTERMEDIATE,6,14,18.0,-30.0,0.82,"FP2 INTERMEDIATE stint showed 9 laps with -2.229s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|PIA,2026,21,2026-21,PIA,McLaren,2,INTERMEDIATE,INTERMEDIATE,6,14,14.0,-30.0,0.82,"FP2 INTERMEDIATE stint showed 7 laps with -1.106s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|RUS,2026,21,2026-21,RUS,Mercedes,2,WET,INTERMEDIATE,44,52,12.0,23.115,0.82,"FP2 WET stint showed 5 laps with 0.770s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|SAI,2026,21,2026-21,SAI,Williams,2,WET,INTERMEDIATE,44,52,7.0,90.0,0.82,"FP2 WET stint showed 3 laps with 3.907s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|STR,2026,21,2026-21,STR,Aston Martin,2,WET,INTERMEDIATE,44,52,13.0,23.682,0.82,"FP2 WET stint showed 6 laps with 0.789s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-21|VER,2026,21,2026-21,VER,Red Bull Racing,2,WET,INTERMEDIATE,22,30,5.0,0.0,0.82,"FP2 WET stint showed 1 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|ALB,2026,22,2026-22,ALB,Williams,2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|ALO,2026,22,2026-22,ALO,Aston Martin,2,MEDIUM,SOFT,44,52,7.0,33.09,0.82,"FP2 MEDIUM stint showed 3 laps with 1.103s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|ANT,2026,22,2026-22,ANT,Mercedes,2,MEDIUM,MEDIUM,44,52,13.0,48.666,0.82,"FP2 MEDIUM stint showed 6 laps with 1.622s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|BEA,2026,22,2026-22,BEA,Haas F1 Team,2,MEDIUM,MEDIUM,19,27,27.0,0.051,0.82,"FP2 MEDIUM stint showed 8 laps with 0.002s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|BOR,2026,22,2026-22,BOR,Audi,2,HARD,HARD,6,14,17.0,-30.0,0.82,"FP2 HARD stint showed 8 laps with -1.429s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|BOT,2026,22,2026-22,BOT,Cadillac,2,MEDIUM,MEDIUM,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|COL,2026,22,2026-22,COL,Alpine,2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|GAS,2026,22,2026-22,GAS,Alpine,2,MEDIUM,MEDIUM,21,29,13.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|HAD,2026,22,2026-22,HAD,Red Bull Racing,2,MEDIUM,MEDIUM,21,29,11.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|HAM,2026,22,2026-22,HAM,Ferrari,2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|HUL,2026,22,2026-22,HUL,Audi,2,MEDIUM,MEDIUM,20,28,11.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|LAW,2026,22,2026-22,LAW,Racing Bulls,2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|LEC,2026,22,2026-22,LEC,Ferrari,2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|LIN,2026,22,2026-22,LIN,Racing Bulls,2,MEDIUM,MEDIUM,6,14,15.0,-30.0,0.82,"FP2 MEDIUM stint showed 7 laps with -3.053s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|NOR,2026,22,2026-22,NOR,McLaren,2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|PER,2026,22,2026-22,PER,Cadillac,2,MEDIUM,MEDIUM,6,14,14.0,-18.93,0.82,"FP2 MEDIUM stint showed 3 laps with -0.631s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|PIA,2026,22,2026-22,PIA,McLaren,2,MEDIUM,MEDIUM,20,28,11.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|RUS,2026,22,2026-22,RUS,Mercedes,2,MEDIUM,MEDIUM,6,14,19.0,-30.0,0.82,"FP2 MEDIUM stint showed 9 laps with -1.804s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|SAI,2026,22,2026-22,SAI,Williams,2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|STR,2026,22,2026-22,STR,Aston Martin,2,MEDIUM,MEDIUM,26,34,15.0,4.655,0.82,"FP2 MEDIUM stint showed 7 laps with 0.155s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-22|VER,2026,22,2026-22,VER,Red Bull Racing,2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|ALB,2026,23,2026-23,ALB,Williams,2,SOFT,SOFT,6,14,13.0,-30.0,0.82,"FP2 SOFT stint showed 6 laps with -3.516s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|ALO,2026,23,2026-23,ALO,Aston Martin,2,MEDIUM,SOFT,20,28,12.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|ANT,2026,23,2026-23,ANT,Mercedes,2,MEDIUM,MEDIUM,44,52,5.0,90.0,0.82,"FP2 MEDIUM stint showed 2 laps with 10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|BEA,2026,23,2026-23,BEA,Haas F1 Team,2,MEDIUM,MEDIUM,21,29,8.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|BOR,2026,23,2026-23,BOR,Audi,2,MEDIUM,MEDIUM,20,28,15.0,0.0,0.82,"FP2 MEDIUM stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|BOT,2026,23,2026-23,BOT,Cadillac,2,MEDIUM,SOFT,44,52,9.0,90.0,0.82,"FP2 MEDIUM stint showed 4 laps with 3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|COL,2026,23,2026-23,COL,Alpine,2,HARD,SOFT,19,27,19.0,0.0,0.82,"FP2 HARD stint showed 9 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|GAS,2026,23,2026-23,GAS,Alpine,2,SOFT,HARD,6,14,8.0,-30.0,0.82,"FP2 SOFT stint showed 2 laps with -10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|HAD,2026,23,2026-23,HAD,Red Bull Racing,2,SOFT,SOFT,6,14,9.0,-30.0,0.82,"FP2 SOFT stint showed 3 laps with -10.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|HAM,2026,23,2026-23,HAM,Ferrari,2,MEDIUM,SOFT,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|HUL,2026,23,2026-23,HUL,Audi,2,HARD,SOFT,41,49,17.0,16.616,0.82,"FP2 HARD stint showed 8 laps with 0.554s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|LAW,2026,23,2026-23,LAW,Racing Bulls,2,MEDIUM,SOFT,6,14,17.0,-30.0,0.82,"FP2 MEDIUM stint showed 8 laps with -1.287s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|LEC,2026,23,2026-23,LEC,Ferrari,2,SOFT,MEDIUM,6,14,11.0,-30.0,0.82,"FP2 SOFT stint showed 4 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|LIN,2026,23,2026-23,LIN,Racing Bulls,2,MEDIUM,MEDIUM,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|NOR,2026,23,2026-23,NOR,McLaren,2,MEDIUM,SOFT,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|PER,2026,23,2026-23,PER,Cadillac,2,MEDIUM,SOFT,20,28,11.0,0.0,0.82,"FP2 MEDIUM stint showed 5 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|PIA,2026,23,2026-23,PIA,McLaren,2,HARD,HARD,20,28,15.0,0.0,0.82,"FP2 HARD stint showed 7 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|RUS,2026,23,2026-23,RUS,Mercedes,2,MEDIUM,SOFT,6,14,16.0,-30.0,0.82,"FP2 MEDIUM stint showed 7 laps with -3.333s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|SAI,2026,23,2026-23,SAI,Williams,1,SOFT,SOFT,6,14,25.0,-23.427,0.82,"FP2 SOFT stint showed 10 laps with -0.781s/lap degradation, supporting a 1-stop baseline.",openf1_strategy_baseline_v1
+2026-23|STR,2026,23,2026-23,STR,Aston Martin,2,MEDIUM,MEDIUM,21,29,7.0,0.0,0.82,"FP2 MEDIUM stint showed 3 laps with 0.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1
+2026-23|VER,2026,23,2026-23,VER,Red Bull Racing,2,MEDIUM,SOFT,44,52,13.0,60.0,0.82,"FP2 MEDIUM stint showed 6 laps with 2.000s/lap degradation, supporting a 2-stop baseline.",openf1_strategy_baseline_v1

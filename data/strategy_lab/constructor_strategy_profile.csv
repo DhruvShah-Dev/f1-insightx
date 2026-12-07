@@ -1,12 +1,1 @@
 id,season,round,race_id,constructor_id,pit_efficiency_score,pit_loss_adjustment_s,strategy_success_proxy,double_stack_risk_score,confidence_score,source_label
-2026-23-yas_marina|alpine,2026,23,2026-23-yas_marina,alpine,0.225,0.52,0.369886,0.8425,0.466476,strategy_lab_constructor_profile_v1
-2026-23-yas_marina|aston_martin,2026,23,2026-23-yas_marina,aston_martin,0.04499999999999996,0.808,0.096978,0.9685,0.13163,strategy_lab_constructor_profile_v1
-2026-23-yas_marina|audi,2026,23,2026-23-yas_marina,audi,0.225,0.52,0.356608,0.8425,0.444347,strategy_lab_constructor_profile_v1
-2026-23-yas_marina|cadillac,2026,23,2026-23-yas_marina,cadillac,0.08999999999999996,0.736,0.119036,0.937,0.138393,strategy_lab_constructor_profile_v1
-2026-23-yas_marina|ferrari,2026,23,2026-23-yas_marina,ferrari,0.405,0.232,0.581351,0.7165,0.698919,strategy_lab_constructor_profile_v1
-2026-23-yas_marina|haas,2026,23,2026-23-yas_marina,haas,0.11999999999999998,0.688,0.218473,0.916,0.284121,strategy_lab_constructor_profile_v1
-2026-23-yas_marina|mclaren,2026,23,2026-23-yas_marina,mclaren,0.45,0.16,0.651247,0.685,0.785412,strategy_lab_constructor_profile_v1
-2026-23-yas_marina|mercedes,2026,23,2026-23-yas_marina,mercedes,0.45,0.16,0.657,0.685,0.795,strategy_lab_constructor_profile_v1
-2026-23-yas_marina|rb,2026,23,2026-23-yas_marina,rb,0.18000000000000002,0.592,0.333958,0.874,0.436597,strategy_lab_constructor_profile_v1
-2026-23-yas_marina|red_bull,2026,23,2026-23-yas_marina,red_bull,0.45,0.16,0.633527,0.685,0.755879,strategy_lab_constructor_profile_v1
-2026-23-yas_marina|williams,2026,23,2026-23-yas_marina,williams,0.135,0.664,0.145723,0.9055,0.152872,strategy_lab_constructor_profile_v1

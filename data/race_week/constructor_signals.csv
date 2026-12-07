@@ -1,12 +1,1 @@
 id,season,round,race_id,constructor_id,pace_strength_signal,degradation_strength_signal,reliability_signal,strategy_signal,track_affinity_signal,overall_signal,source_label
-2026-23-yas_marina|alpine,2026,23,2026-23-yas_marina,alpine,0.667232,0.527778,0.5,0.0,0.340618,0.466476,race_week_constructor_signals_v1
-2026-23-yas_marina|aston_martin,2026,23,2026-23-yas_marina,aston_martin,0.236618,0.027778,0.1,0.0,0.256242,0.13163,race_week_constructor_signals_v1
-2026-23-yas_marina|audi,2026,23,2026-23-yas_marina,audi,0.645344,0.444444,0.5,0.0,0.360412,0.444347,race_week_constructor_signals_v1
-2026-23-yas_marina|cadillac,2026,23,2026-23-yas_marina,cadillac,0.260542,0.0,0.2,0.0,0.098086,0.138393,race_week_constructor_signals_v1
-2026-23-yas_marina|ferrari,2026,23,2026-23-yas_marina,ferrari,0.863943,0.777778,0.9,0.0,0.696224,0.698919,race_week_constructor_signals_v1
-2026-23-yas_marina|haas,2026,23,2026-23-yas_marina,haas,0.457751,0.25,0.266667,0.0,0.251526,0.284121,race_week_constructor_signals_v1
-2026-23-yas_marina|mclaren,2026,23,2026-23-yas_marina,mclaren,0.9625,0.916667,1.0,0.0,0.748284,0.785412,race_week_constructor_signals_v1
-2026-23-yas_marina|mercedes,2026,23,2026-23-yas_marina,mercedes,0.946898,1.0,1.0,0.0,0.730549,0.795,race_week_constructor_signals_v1
-2026-23-yas_marina|rb,2026,23,2026-23-yas_marina,rb,0.607802,0.527778,0.4,0.0,0.443884,0.436597,race_week_constructor_signals_v1
-2026-23-yas_marina|red_bull,2026,23,2026-23-yas_marina,red_bull,0.935368,0.861111,1.0,0.0,0.656312,0.755879,race_week_constructor_signals_v1
-2026-23-yas_marina|williams,2026,23,2026-23-yas_marina,williams,0.075,0.166667,0.3,0.0,0.340389,0.152872,race_week_constructor_signals_v1

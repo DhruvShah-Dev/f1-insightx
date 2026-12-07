@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-04T03:04:41Z",
-  "races_expected": 22,
-  "races_built": 22,
+  "generated_at": "2026-12-07T19:06:10Z",
+  "races_expected": 23,
+  "races_built": 23,
   "rows": {
-    "events": 12368,
-    "gaps": 25408,
-    "traces": 131540
+    "events": 12957,
+    "gaps": 26506,
+    "traces": 137460
   },
   "scene_readiness": {
-    "scene_03": 22,
-    "scene_04": 22,
-    "scene_05": 22,
-    "scene_06": 22
+    "scene_03": 23,
+    "scene_04": 23,
+    "scene_05": 23,
+    "scene_06": 23
   },
   "feed_coverage": {
-    "position": 22,
-    "intervals": 22,
-    "overtakes": 22,
-    "race_control": 22,
-    "weather": 22,
-    "pit": 22,
-    "stints": 22,
-    "car_data": 22,
-    "gps": 22,
-    "radio": 18,
-    "championship": 22
+    "position": 23,
+    "intervals": 23,
+    "overtakes": 23,
+    "race_control": 23,
+    "weather": 23,
+    "pit": 23,
+    "stints": 23,
+    "car_data": 23,
+    "gps": 23,
+    "radio": 19,
+    "championship": 23
   },
   "errors": [],
   "status": "passed",

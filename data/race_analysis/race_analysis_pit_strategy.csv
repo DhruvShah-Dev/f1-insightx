@@ -895,3 +895,37 @@ race_analysis_id,driver,team,pit_stop_number,pit_lap,compound_from,compound_to,s
 2026-22-losail,STR,Aston Martin,2,24,MEDIUM,HARD,16,,,,,pit-cycle unknown,low,,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
 2026-22-losail,VER,Red Bull Racing,1,11,MEDIUM,HARD,11,,,,11.313,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
 2026-22-losail,VER,Red Bull Racing,2,31,HARD,HARD,20,,,,3.386,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,ALB,Williams,1,15,MEDIUM,SOFT,15,,,,3.184,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,ALB,Williams,2,42,SOFT,SOFT,27,,,,3.421,pit-cycle unknown,low,1.714,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,ALO,Aston Martin,1,15,SOFT,MEDIUM,15,,,,1.169,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,ALO,Aston Martin,2,37,MEDIUM,SOFT,22,,,,4.31,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,ANT,Mercedes,1,15,SOFT,MEDIUM,15,,,,2.382,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,ANT,Mercedes,2,31,MEDIUM,SOFT,16,,,,1.585,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,BEA,Haas F1 Team,1,21,SOFT,MEDIUM,21,,,,2.228,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,BEA,Haas F1 Team,2,38,MEDIUM,SOFT,17,,,,25.002,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,BOR,Audi,1,15,SOFT,MEDIUM,15,,,,1.107,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,BOR,Audi,2,30,MEDIUM,SOFT,15,,,,1.079,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,COL,Alpine,1,14,MEDIUM,HARD,14,,,,3.122,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,COL,Alpine,2,34,HARD,SOFT,20,,,,1.473,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,GAS,Alpine,1,16,SOFT,MEDIUM,16,,,,2.646,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,HAD,Red Bull Racing,1,15,SOFT,MEDIUM,15,,,,1.719,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,HAD,Red Bull Racing,2,35,MEDIUM,SOFT,20,,,,2.382,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,HAM,Ferrari,1,16,SOFT,MEDIUM,16,,,,2.286,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,HAM,Ferrari,2,36,MEDIUM,SOFT,20,,,,20.529,pit-cycle unknown,low,17.592,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,HUL,Audi,1,20,SOFT,MEDIUM,20,,,,2.415,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,HUL,Audi,2,38,MEDIUM,SOFT,18,,,,24.895,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,LAW,Racing Bulls,1,1,SOFT,MEDIUM,1,,,,9.982,pit-cycle unknown,low,0.062,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,LEC,Ferrari,1,21,SOFT,MEDIUM,21,,,,2.856,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,LEC,Ferrari,2,38,MEDIUM,SOFT,17,,,,11.369,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,NOR,McLaren,1,31,SOFT,MEDIUM,31,,,,0.8,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,PER,Cadillac,1,16,MEDIUM,SOFT,16,,,,4.515,pit-cycle unknown,low,0.285,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,PER,Cadillac,2,37,SOFT,SOFT,21,,,,19.089,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,PIA,McLaren,1,34,SOFT,MEDIUM,34,,,,1.109,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,RUS,Mercedes,1,19,SOFT,MEDIUM,19,,,,1.365,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,RUS,Mercedes,2,32,MEDIUM,SOFT,13,,,,1.81,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,SAI,Williams,1,18,SOFT,MEDIUM,18,,,,1.357,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,SAI,Williams,2,34,MEDIUM,SOFT,16,,,,1.364,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,STR,Aston Martin,1,23,SOFT,MEDIUM,23,,,,3.889,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,STR,Aston Martin,2,36,MEDIUM,SOFT,13,,,,7.012,pit-cycle unknown,low,5.353,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,VER,Red Bull Racing,1,14,SOFT,MEDIUM,14,,,,2.144,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.
+2026-23-yas_marina,VER,Red Bull Racing,2,34,MEDIUM,SOFT,20,,,,1.385,pit-cycle unknown,low,0.0,Pit-cycle effect is unavailable.,0.38,Pit-cycle position is a lap-position proxy; no gap feed is available.

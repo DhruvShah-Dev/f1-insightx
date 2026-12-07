@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 from datetime import UTC, datetime
 from pathlib import Path
@@ -17,6 +18,7 @@ REQUIRED_SURFACES = {
     "analytics_index",
     "canonical_sessions",
 }
+INACTIVE_AFTER_SEASON = {"race_week", "strategy_lab"}
 
 
 def parse_time(value: str | None) -> datetime | None:
@@ -31,6 +33,19 @@ def parse_time(value: str | None) -> datetime | None:
 def load_manifest(path: Path) -> dict[str, Any]:
     with path.open("r", encoding="utf-8") as handle:
         return json.load(handle)
+
+
+def has_upcoming_race() -> bool:
+    races_path = ROOT / "data" / "curated" / "races.csv"
+    if not races_path.exists():
+        return False
+    now = datetime.now(UTC)
+    with races_path.open("r", encoding="utf-8", newline="") as handle:
+        for row in csv.DictReader(handle):
+            scheduled = parse_time(row.get("scheduled_at"))
+            if scheduled and scheduled > now:
+                return True
+    return False
 
 
 def validate_manifest(path: Path, *, fail_on_stale: bool = False) -> tuple[list[str], list[str]]:
@@ -49,6 +64,7 @@ def validate_manifest(path: Path, *, fail_on_stale: bool = False) -> tuple[list[
     errors.extend(f"missing required surface: {surface}" for surface in missing_surfaces)
 
     now = datetime.now(UTC)
+    season_complete = not has_upcoming_race()
     for surface_name in sorted(REQUIRED_SURFACES.intersection(surfaces)):
         surface = surfaces[surface_name]
         if not isinstance(surface, dict):
@@ -62,7 +78,7 @@ def validate_manifest(path: Path, *, fail_on_stale: bool = False) -> tuple[list[
             for table, count in row_counts.items():
                 if not isinstance(count, int):
                     errors.append(f"{surface_name}: {table} row count is not an integer")
-                elif count <= 0:
+                elif count <= 0 and not (season_complete and surface_name in INACTIVE_AFTER_SEASON and surface.get("applicability") == "inactive"):
                     errors.append(f"{surface_name}: {table} has zero rows")
 
         surface_errors = surface.get("errors")
