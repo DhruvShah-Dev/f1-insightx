@@ -192,6 +192,7 @@ def refresh(race: dict[str, str], stage: str) -> None:
     if stage == "enriched":
         validate_enriched(race)
     run("data/build_web_fallback.py")
+    run("data/build_openf1_circuit_paths.py")
     run("data/build_race_week_circuit_catalog.py")
     build_web()
     print("Saving validated pipeline archive:", archive.save(), flush=True)

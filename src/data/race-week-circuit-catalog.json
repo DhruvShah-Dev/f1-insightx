@@ -106,12 +106,28 @@
       "country": "Italy"
     },
     {
+      "id": "madring",
+      "round": 14,
+      "raceName": "Spanish Grand Prix",
+      "name": "Madring",
+      "location": "Madrid",
+      "country": "Spain"
+    },
+    {
       "id": "baku",
       "round": 15,
       "raceName": "Azerbaijan Grand Prix",
       "name": "Baku City Circuit",
       "location": "Baku",
       "country": "Azerbaijan"
+    },
+    {
+      "id": "sepang",
+      "round": 16,
+      "raceName": "Bahrain Grand Prix in Malaysia",
+      "name": "Sepang International Circuit",
+      "location": "Kuala Lumpur",
+      "country": "Malaysia"
     },
     {
       "id": "marina_bay",

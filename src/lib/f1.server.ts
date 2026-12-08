@@ -82,6 +82,8 @@ export type TrackPath = {
   rotation: number;
   source: string | null;
   sourceSeason: number | null;
+  sectorSplitFractions?: [number, number];
+  raceLaps?: number | null;
 };
 
 export async function fetchTrackPath(sb: SB, circuitId: string): Promise<TrackPath | null> {

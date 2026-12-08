@@ -48,6 +48,7 @@ function pathModel(path: TrackPath | null) {
     sectorPoints.push(pointAt(end));
     return toPath(sectorPoints);
   };
+  const [split1, split2] = path.sectorSplitFractions ?? [1 / 3, 2 / 3];
   const xs = points.map((point) => point.x);
   const ys = points.map((point) => point.y);
   const center = { x: (Math.min(...xs) + Math.max(...xs)) / 2, y: (Math.min(...ys) + Math.max(...ys)) / 2 };
@@ -72,7 +73,7 @@ function pathModel(path: TrackPath | null) {
   const heading = Math.atan2(points[1]!.y - start.y, points[1]!.x - start.x) * 180 / Math.PI;
   return {
     viewBox: `${Math.min(...rx) - pad} ${Math.min(...ry) - pad} ${range(rx) + pad * 2} ${range(ry) + pad * 2}`,
-    sectors: [sectorPath(0, 1 / 3), sectorPath(1 / 3, 2 / 3), sectorPath(2 / 3, 1)],
+    sectors: [sectorPath(0, split1), sectorPath(split1, split2), sectorPath(split2, 1)],
     center,
     rotation,
     start,
@@ -85,15 +86,15 @@ export function RaceWeekTrack({ path, reference, circuitId, name, lengthKm }: { 
   const namedTurns = cornerGuideForCircuit(circuitId).filter((corner) => !/^Turn \d+$/i.test(corner.name));
   const facts = [
     { label: "Lap length", value: reference ? `${reference.lapKm.toFixed(3)} km` : lengthKm != null ? `${lengthKm.toFixed(3)} km` : null },
-    { label: "Race laps", value: reference ? String(reference.laps) : null },
+    { label: "Race laps", value: reference ? String(reference.laps) : path?.raceLaps != null ? String(path.raceLaps) : null },
     { label: "Turns", value: reference ? String(reference.turns) : null },
   ].filter((fact) => fact.value !== null);
   const checkersId = `rw-checkers-${circuitId}`;
 
   return <div className="rw-track-layout">
     <div className="rw-track-visual">
-      <div className="rw-sector-legend" aria-label="Approximate sectors">{SECTORS.map((sector) => <span key={sector.label}><i style={{ backgroundColor: sector.color }} />{sector.label}</span>)}<span className="rw-flag-legend"><i aria-hidden="true" />Start / finish</span></div>
-      {model && path ? <svg viewBox={model.viewBox} role="img" aria-label={`${name} circuit outline with three approximate sectors and a start finish flag at the trace origin`}>
+      <div className="rw-sector-legend" aria-label="Sectors">{SECTORS.map((sector) => <span key={sector.label}><i style={{ backgroundColor: sector.color }} />{sector.label}</span>)}<span className="rw-flag-legend"><i aria-hidden="true" />Start / finish</span></div>
+      {model && path ? <svg viewBox={model.viewBox} role="img" aria-label={`${name} circuit outline with three sectors and a start finish flag`}>
         <defs><pattern id={checkersId} width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#10171b" /><path d="M0 0h4v4H0zM4 4h4v4H4z" fill="#fff" /></pattern></defs>
         <g transform={`rotate(${model.rotation} ${model.center.x} ${model.center.y})`}>
           <path className="rw-track-shadow" d={path.pathData} />
@@ -107,9 +108,7 @@ export function RaceWeekTrack({ path, reference, circuitId, name, lengthKm }: { 
     <div className="rw-track-detail">
       <h3>{name}</h3>
       {facts.length ? <dl className="rw-track-facts">{facts.map((fact) => <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}</dl> : null}
-      <p className="rw-detail-intro">Sector splits and start/finish are approximate positions on the session trace.</p>
       {namedTurns.length ? <details className="rw-turn-guide"><summary>Named turns <span>{namedTurns.length}</span></summary><ol>{namedTurns.map((corner) => <li key={corner.number}><strong>T{corner.number}</strong><span>{corner.name}</span></li>)}</ol></details> : null}
-      <div className="rw-track-provenance"><span>Geometry</span><strong>{path?.source === "openf1_post_session_position" ? "OpenF1 session positions" : path?.source === "fastf1_position_parquet" ? "FastF1 session positions" : path?.source ?? "Source pending"}{path?.sourceSeason ? ` · ${path.sourceSeason}` : ""}</strong></div>
       {reference ? <p className="rw-source"><a href={reference.sourceUrl} target="_blank" rel="noopener noreferrer">{reference.sourceLabel ?? `${reference.season} circuit reference`} ↗</a> · <a href={reference.distanceSourceUrl} target="_blank" rel="noopener noreferrer">Race distance ↗</a></p> : null}
     </div>
   </div>;

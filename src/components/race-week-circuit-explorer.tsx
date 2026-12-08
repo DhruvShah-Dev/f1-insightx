@@ -25,7 +25,7 @@ export function RaceWeekCircuitExplorer({ current, currentPath, season, selected
   const id = circuit?.id ?? current.id;
   const name = id === current.id ? current.name : circuit?.name ?? current.name;
   const location = id === current.id ? current.location ?? current.country : circuit?.location ?? circuit?.country;
-  const path = id === current.id ? currentPath ?? localTrackPathForCircuit(id) : localTrackPathForCircuit(id);
+  const path = localTrackPathForCircuit(id) ?? (id === current.id ? currentPath : null);
   const reference = trackReferenceFor(id, season);
 
   return <div className="rw-circuit-explorer">

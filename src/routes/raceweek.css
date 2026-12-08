@@ -47,9 +47,6 @@
 .rw-turn-guide ol{list-style:none;padding:0;margin:.8rem 0 0;max-height:16rem;overflow:auto}
 .rw-turn-guide li{display:flex;gap:.8rem;padding:.4rem 0;border-bottom:1px solid var(--line)}
 .rw-turn-guide li strong{color:var(--accent);min-width:2rem}
-.rw-track-provenance{display:flex;flex-direction:column;gap:.3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.75rem}
-.rw-track-provenance span{color:var(--muted);text-transform:uppercase;letter-spacing:.1em;font-size:.68rem}
-.rw-track-provenance strong{font-weight:600}
 .rw-source{display:inline-block;font-size:.78rem;margin-top:1.4rem}
 .rw-schedule{list-style:none;padding:0;margin:0}
 .rw-schedule li{display:grid;grid-template-columns:4rem minmax(10rem,1fr) minmax(11rem,1.2fr) minmax(11rem,1.2fr) 8rem;gap:1rem;align-items:center;min-height:5.3rem;border-top:1px solid var(--line);font-size:.88rem}
