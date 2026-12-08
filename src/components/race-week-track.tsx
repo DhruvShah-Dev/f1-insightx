@@ -83,7 +83,6 @@ function pathModel(path: TrackPath | null) {
 export function RaceWeekTrack({ path, reference, circuitId, name, lengthKm }: { path: TrackPath | null; reference: TrackReference | null; circuitId: string; name: string; lengthKm: number | null }) {
   const model = useMemo(() => pathModel(path), [path]);
   const namedTurns = cornerGuideForCircuit(circuitId).filter((corner) => !/^Turn \d+$/i.test(corner.name));
-  const annotations = reference?.annotations.filter((annotation) => annotation.kind !== "overtake" && annotation.kind !== "start_finish") ?? [];
   const facts = [
     { label: "Lap length", value: reference ? `${reference.lapKm.toFixed(3)} km` : lengthKm != null ? `${lengthKm.toFixed(3)} km` : null },
     { label: "Race laps", value: reference ? String(reference.laps) : null },
@@ -93,7 +92,6 @@ export function RaceWeekTrack({ path, reference, circuitId, name, lengthKm }: { 
 
   return <div className="rw-track-layout">
     <div className="rw-track-visual">
-      <div className="rw-map-caption"><span>Track trace</span><strong>{path?.sourceSeason ?? "—"}</strong></div>
       <div className="rw-sector-legend" aria-label="Approximate sectors">{SECTORS.map((sector) => <span key={sector.label}><i style={{ backgroundColor: sector.color }} />{sector.label}</span>)}<span className="rw-flag-legend"><i aria-hidden="true" />Start / finish</span></div>
       {model && path ? <svg viewBox={model.viewBox} role="img" aria-label={`${name} circuit outline with three approximate sectors and a start finish flag at the trace origin`}>
         <defs><pattern id={checkersId} width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#10171b" /><path d="M0 0h4v4H0zM4 4h4v4H4z" fill="#fff" /></pattern></defs>
@@ -105,15 +103,12 @@ export function RaceWeekTrack({ path, reference, circuitId, name, lengthKm }: { 
           </g>
         </g>
       </svg> : <p className="rw-empty">Track outline pending verified geometry.</p>}
-      <span className="rw-track-note">Sector thirds and flag position are approximate · based on the session trace</span>
     </div>
     <div className="rw-track-detail">
-      <p className="rw-overline">Circuit profile</p>
       <h3>{name}</h3>
-      {facts.length ? <dl className="rw-track-facts">{facts.map((fact) => <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}</dl> : <p className="rw-detail-intro">Circuit measurements are pending a verified event reference.</p>}
-      <p className="rw-detail-intro">Purple, yellow and green divide the recorded trace into three equal distances. The checkered strip marks the trace origin as an approximate start/finish line. Official split and line positions are not yet aligned to this trace.</p>
-      {namedTurns.length ? <details className="rw-turn-guide"><summary>Named turns <span>{namedTurns.length}</span></summary><ol>{namedTurns.map((corner) => <li key={corner.number}><strong>T{corner.number}</strong><span>{corner.name}</span></li>)}</ol><p>Curated turn names; positions are not marked on this map.</p></details> : null}
-      {annotations.length ? <div className="rw-reference-only"><span>Sourced circuit details · positions not aligned</span><ul>{annotations.map((annotation) => <li key={annotation.id}><a href={annotation.sourceUrl} target="_blank" rel="noopener noreferrer">{annotation.label}</a>{annotation.distanceM != null ? ` · ${annotation.distanceM.toLocaleString()} m lap distance` : ""}</li>)}</ul></div> : null}
+      {facts.length ? <dl className="rw-track-facts">{facts.map((fact) => <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}</dl> : null}
+      <p className="rw-detail-intro">Sector splits and start/finish are approximate positions on the session trace.</p>
+      {namedTurns.length ? <details className="rw-turn-guide"><summary>Named turns <span>{namedTurns.length}</span></summary><ol>{namedTurns.map((corner) => <li key={corner.number}><strong>T{corner.number}</strong><span>{corner.name}</span></li>)}</ol></details> : null}
       <div className="rw-track-provenance"><span>Geometry</span><strong>{path?.source === "openf1_post_session_position" ? "OpenF1 session positions" : path?.source === "fastf1_position_parquet" ? "FastF1 session positions" : path?.source ?? "Source pending"}{path?.sourceSeason ? ` · ${path.sourceSeason}` : ""}</strong></div>
       {reference ? <p className="rw-source"><a href={reference.sourceUrl} target="_blank" rel="noopener noreferrer">{reference.sourceLabel ?? `${reference.season} circuit reference`} ↗</a> · <a href={reference.distanceSourceUrl} target="_blank" rel="noopener noreferrer">Race distance ↗</a></p> : null}
     </div>

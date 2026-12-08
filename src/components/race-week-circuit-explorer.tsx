@@ -30,8 +30,8 @@ export function RaceWeekCircuitExplorer({ current, currentPath, season, selected
 
   return <div className="rw-circuit-explorer">
     <div className="rw-circuit-toolbar">
-      <div className="rw-circuit-orientation"><span>{catalog.season} circuit archive</span><strong>{circuit ? `Round ${circuit.round.toString().padStart(2, "0")}` : "Current race"} / {location ?? "Location pending"}</strong></div>
-      <div className="rw-circuit-picker"><label htmlFor="rw-circuit-select">Explore a circuit</label><select id="rw-circuit-select" value={id} disabled={!entries.length} onChange={(event) => onSelect(event.target.value)}>
+      <div className="rw-circuit-orientation"><strong>{circuit ? `Round ${circuit.round.toString().padStart(2, "0")}` : "Current race"} / {location ?? "Location pending"}</strong></div>
+      <div className="rw-circuit-picker"><label htmlFor="rw-circuit-select">Circuit</label><select id="rw-circuit-select" value={id} disabled={!entries.length} onChange={(event) => onSelect(event.target.value)}>
         {entries.map((entry) => <option key={entry.id} value={entry.id}>{String(entry.round).padStart(2, "0")} · {entry.raceName}</option>)}
         {!entries.some((entry) => entry.id === current.id) ? <option value={current.id}>{current.name}</option> : null}
       </select></div>
