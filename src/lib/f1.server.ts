@@ -11,6 +11,7 @@ import { localTrackPathForCircuit } from "@/data/track-paths";
 import { localRaceWeekSessions, trackReferenceFor } from "@/data/race-week-reference";
 import { readSupabaseRuntimeEnv, shouldUseSupabaseProductData } from "./env.server";
 import { safeExternalHref } from "./security";
+import { assetBackedAnalyticsRows, comparisonRows, listAnalyticsSessions, loadAnalyticsSession } from "./analytics-session.server";
 
 export const SEASON = 2026;
 
@@ -1825,64 +1826,29 @@ async function fetchSwings(sb: SB, slug: string, codes: string[]): Promise<Swing
 }
 
 async function fetchCornerComparisons(
-  sb: SB,
   season: number,
   round: number,
   codeA: string,
   codeB: string,
 ): Promise<CornerComparison[]> {
   try {
-    const { data: sessions, error: sessionError } = await sb
-      .from("analytics_session_index")
-      .select("session_id, session")
-      .eq("season", season)
-      .eq("round", round)
-      .in("session", ["Q", "SQ", "S", "R"])
-      .limit(12);
-    if (sessionError) return [];
-
-    const sessionIds = ((sessions ?? []) as Row[])
-      .map((r) => String(r["session_id"] ?? ""))
-      .filter(Boolean);
-    if (!sessionIds.length) return [];
-    const sessionEntries: Array<readonly [string, string]> = ((sessions ?? []) as Row[])
-      .map((r) => [String(r["session_id"] ?? ""), String(r["session"] ?? "")] as const)
-      .filter(([sessionId, sessionName]) => Boolean(sessionId && sessionName));
-    const sessionById = new Map<string, string>(sessionEntries);
+    const sessions = listAnalyticsSessions(season, round).filter((row) => ["Q", "SQ", "S", "R"].includes(row.session));
+    if (!sessions.length) return [];
+    const sessionById = new Map(sessions.map((row) => [row.sessionId, row.session]));
 
     const left = codeA < codeB ? codeA : codeB;
     const right = codeA < codeB ? codeB : codeA;
     const invert = left !== codeA;
 
-    const [segments, braking, throttle] = await Promise.all([
-      sb
-        .from("analytics_segment_comparison")
-        .select("*")
-        .in("session_id", sessionIds)
-        .eq("driver_a", left)
-        .eq("driver_b", right)
-        .order("segment_id", { ascending: true })
-        .limit(240),
-      sb
-        .from("analytics_braking_comparison")
-        .select("*")
-        .in("session_id", sessionIds)
-        .eq("driver_a", left)
-        .eq("driver_b", right)
-        .limit(240),
-      sb
-        .from("analytics_throttle_comparison")
-        .select("*")
-        .in("session_id", sessionIds)
-        .eq("driver_a", left)
-        .eq("driver_b", right)
-        .limit(240),
-    ]);
-    if (segments.error) return [];
+    const assets = await Promise.all(sessions.map((session) => loadAnalyticsSession(session.sessionId)));
+    const segments = assets.flatMap((asset) => asset ? comparisonRows(asset.corner_segments, left, right) : [])
+      .sort((a, b) => String(a["segment_id"]).localeCompare(String(b["segment_id"]))).slice(0, 240);
+    const braking = assets.flatMap((asset) => asset ? comparisonRows(asset.braking, left, right) : []);
+    const throttle = assets.flatMap((asset) => asset ? comparisonRows(asset.throttle, left, right) : []);
 
     const keyOf = (r: Row) => `${String(r["session_id"])}|${String(r["segment_id"])}`;
-    const brakingByKey = new Map(((braking.data ?? []) as Row[]).map((r) => [keyOf(r), r]));
-    const throttleByKey = new Map(((throttle.data ?? []) as Row[]).map((r) => [keyOf(r), r]));
+    const brakingByKey = new Map(braking.map((r) => [keyOf(r), r]));
+    const throttleByKey = new Map(throttle.map((r) => [keyOf(r), r]));
     const signed = (value: unknown) => {
       const n = num(value);
       return n == null ? null : invert ? -n : n;
@@ -1901,7 +1867,7 @@ async function fetchCornerComparisons(
       return cornerNumber == null ? segmentId.replaceAll("_", " ") : `T${cornerNumber}`;
     };
 
-    return ((segments.data ?? []) as Row[]).map((r) => {
+    return segments.map((r) => {
       const key = keyOf(r);
       const bRow = brakingByKey.get(key);
       const tRow = throttleByKey.get(key);
@@ -1982,7 +1948,7 @@ export async function fetchHeadToHead(slug: string, codeA: string, codeB: string
     fetchPositionLaps(sb, slug, a),
     fetchPositionLaps(sb, slug, b),
     fetchSwings(sb, slug, [a, b]),
-    fetchCornerComparisons(sb, weekend.season, weekend.round, a, b),
+    fetchCornerComparisons(weekend.season, weekend.round, a, b),
     fetchSectorBests(sb, weekend.raceId, a, b),
   ]);
 
@@ -2695,7 +2661,7 @@ export type MethodDashboardData = {
 export type MethodDashboardLiveCount = {
   table: string;
   rows: number | null;
-  status: "matched" | "different" | "missing";
+  status: "matched" | "different" | "missing" | "app asset";
 };
 
 function parseJson<T>(raw: string, fallback: T): T {
@@ -2902,6 +2868,10 @@ export async function fetchMethodDashboardLiveCounts(
 
   return Promise.all(
     [...unique.entries()].slice(0, 50).map(async ([table, expectedRows]) => {
+      const assetRows = assetBackedAnalyticsRows(table);
+      if (assetRows != null) {
+        return { table, rows: assetRows, status: assetRows === expectedRows ? "app asset" as const : "different" as const };
+      }
       const rows = await countSupabaseRows(table);
       return {
         table,

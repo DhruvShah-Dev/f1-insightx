@@ -28,8 +28,8 @@ Required environment variables:
 ## Generated Data Expectations
 
 The app consumes Supabase product views and a compact bundled fallback. Keep
-the statically imported manifests, quality reports, segment map, and
-representative trace assets in Git. Raw archives, staged data, canonical
+the statically imported manifests, quality reports, segment map, compressed
+comparison session assets, and representative trace assets in Git. Raw archives, staged data, canonical
 tables, bulk analytics/analysis CSVs, and telemetry parquet stay local.
 
 For a full offline data rebuild, run the relevant builders before validation
@@ -47,6 +47,7 @@ python data/build_race_analysis_views.py
 python validate_canonical_sessions.py
 python validate_telemetry_features.py
 python validate_analytics_views.py
+python data/validate_analytics_runtime_assets.py
 python validate_analytics_telemetry_traces.py
 python validate_race_analysis_views.py
 python build_product_manifest.py

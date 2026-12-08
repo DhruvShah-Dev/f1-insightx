@@ -12,6 +12,7 @@ import psycopg
 from dotenv import load_dotenv
 
 from f1_insightx_data.settings import ROOT_DIR, load_settings
+from validate_analytics_runtime_assets import validate_runtime_assets
 
 
 def load_pipeline_release(cursor, settings) -> None:
@@ -1732,6 +1733,17 @@ TABLE_LOAD_ORDER: list[tuple[str, str, list[str]]] = [
     ]),
 ]
 
+# These pairwise rows are served from the versioned compressed session assets.
+# Keep the schema for compatibility, but never refill the tables after cleanup.
+ASSET_BACKED_TABLES = {
+    "analytics_segment_comparison",
+    "analytics_braking_comparison",
+    "analytics_throttle_comparison",
+    "analytics_straight_comparison",
+    "analytics_energy_proxy_comparison",
+}
+TABLE_LOAD_ORDER = [entry for entry in TABLE_LOAD_ORDER if entry[0] not in ASSET_BACKED_TABLES]
+
 OPTIONAL_TABLES = {
     "driver_form_snapshots",
     "constructor_form_snapshots",
@@ -2585,6 +2597,7 @@ def validate_csv_headers(file_path: Path, expected_columns: list[str]) -> list[s
 
 def validate_load_inputs(settings) -> None:
     errors: list[str] = []
+    errors.extend(validate_runtime_assets())
 
     evidence_report = ROOT_DIR / "data" / "reports" / "race_evidence_quality_report.json"
     if not evidence_report.exists() or json.loads(evidence_report.read_text(encoding="utf-8")).get("validation_status") != "passed":

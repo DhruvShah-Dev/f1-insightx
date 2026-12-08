@@ -1,6 +1,6 @@
 import traceManifestRaw from "../../data/analytics/indexed/traces/analytics_trace_manifest.json?raw";
 import segmentMapRaw from "../../data/analytics/analytics_segment_map.csv?raw";
-import { serverClient } from "./f1.server";
+import { comparisonRows, listAnalyticsSessions, loadAnalyticsSession } from "./analytics-session.server";
 import {
   ENERGY_PROXY_NOTE,
   TELEMETRY_SESSIONS,
@@ -84,12 +84,6 @@ function isSessionCode(value: string): value is TelemetrySessionCode {
   return TELEMETRY_SESSIONS.includes(value as TelemetrySessionCode);
 }
 
-function pairMatches(row: Row, left: string, right: string) {
-  const rowA = code(String(row["driver_a"] ?? ""));
-  const rowB = code(String(row["driver_b"] ?? ""));
-  return (rowA === left && rowB === right) || (rowA === right && rowB === left);
-}
-
 function requestedOrder(row: Row, driverA: string) {
   return code(String(row["driver_a"] ?? "")) === driverA;
 }
@@ -153,22 +147,6 @@ async function loadTraces(sessionId: string, driverA: string, driverB: string) {
   };
 }
 
-function manifestSessions(season: number, round: number) {
-  return Object.entries(traceManifest.sessions)
-    .filter(([, entry]) => entry.season === season && entry.round === round && isSessionCode(entry.session))
-    .map(([id, entry]) => ({
-      id,
-      session_id: id,
-      season,
-      round,
-      session: entry.session as TelemetrySessionCode,
-      event: entry.event,
-      generated_at: null,
-      telemetry_quality_mean: entry.quality,
-      track_archetype: "mixed",
-    }));
-}
-
 function sessionList(rows: Row[], season: number, round: number) {
   const seen = new Set<TelemetrySessionCode>();
   return rows
@@ -196,19 +174,10 @@ export async function fetchTelemetryComparison(input: {
   const driverB = code(input.b);
   if (driverA === driverB) throw new Error("Select two different drivers.");
 
-  let indexRows: Row[] = [];
-  try {
-    const { data } = await serverClient()
-      .from("analytics_session_index")
-      .select("*")
-      .eq("season", input.season)
-      .eq("round", input.round)
-      .limit(12);
-    indexRows = (data ?? []) as Row[];
-  } catch {
-    indexRows = [];
-  }
-  if (!indexRows.length) indexRows = manifestSessions(input.season, input.round) as Row[];
+  const indexRows: Row[] = listAnalyticsSessions(input.season, input.round).map(({ sessionId, ...entry }) => ({
+    session_id: sessionId,
+    ...entry,
+  }));
 
   const availableSessions = sessionList(indexRows, input.season, input.round);
   const selectedCode = availableSessions.includes(input.session)
@@ -250,10 +219,8 @@ export async function fetchTelemetryComparison(input: {
 
   const left = driverA < driverB ? driverA : driverB;
   const right = driverA < driverB ? driverB : driverA;
-  let sb: ReturnType<typeof serverClient>;
-  try {
-    sb = serverClient();
-  } catch {
+  const asset = await loadAnalyticsSession(sessionId);
+  if (!asset) {
     const traceResult = await loadTraces(sessionId, driverA, driverB);
     const traceQuality = Math.min(...traceResult.traces.map((trace) => trace?.quality ?? 0));
     const hasBothTraces = traceResult.traces.every(Boolean);
@@ -270,7 +237,7 @@ export async function fetchTelemetryComparison(input: {
         confidence: null,
         traceQuality: traceQuality || null,
         label: hasBothTraces ? "Representative traces available" : "Telemetry unavailable",
-        weakestAssumption: "Aggregate comparison tables are not configured in this runtime.",
+        weakestAssumption: "Aggregate comparison asset is unavailable.",
       },
       overview: null,
       track: null,
@@ -279,25 +246,12 @@ export async function fetchTelemetryComparison(input: {
       straights: [],
       note:
         traceResult.payload?.honestyNote ??
-        "Precomputed representative telemetry trace. Aggregate comparison rows are unavailable.",
+        "Precomputed representative telemetry trace. Aggregate comparison asset is unavailable.",
       proxyNote: ENERGY_PROXY_NOTE,
     };
   }
-  const queryPair = (table: string, limit = DETAIL_CAP * 2) =>
-    sb.from(table).select("*").eq("session_id", sessionId).eq("driver_a", left).eq("driver_b", right).limit(limit);
-  const [overviewResult, segmentResult, brakingResult, throttleResult, straightResult, energyResult, trackResult, traceResult] =
-    await Promise.all([
-      queryPair("analytics_driver_comparison", 1),
-      queryPair("analytics_segment_comparison", 240),
-      queryPair("analytics_braking_comparison", 240),
-      queryPair("analytics_throttle_comparison", 240),
-      queryPair("analytics_straight_comparison", 120),
-      queryPair("analytics_energy_proxy_comparison", 120),
-      sb.from("analytics_track_summary").select("*").eq("session_id", sessionId).limit(1),
-      loadTraces(sessionId, driverA, driverB),
-    ]);
-
-  const overviewRow = ((overviewResult.data ?? []) as Row[]).find((row) => pairMatches(row, left, right)) ?? null;
+  const traceResult = await loadTraces(sessionId, driverA, driverB);
+  const overviewRow = comparisonRows(asset.overview, left, right)[0] ?? null;
   const sameOrder = overviewRow ? requestedOrder(overviewRow, driverA) : driverA === left;
   const invert = !sameOrder;
   const overview: TelemetryOverview | null = overviewRow
@@ -315,9 +269,9 @@ export async function fetchTelemetryComparison(input: {
       }
     : null;
 
-  const brakingBySegment = new Map(((brakingResult.data ?? []) as Row[]).map((row) => [String(row["segment_id"]), row]));
-  const throttleBySegment = new Map(((throttleResult.data ?? []) as Row[]).map((row) => [String(row["segment_id"]), row]));
-  const segmentRows = ((segmentResult.data ?? []) as Row[]).filter((row) => pairMatches(row, left, right)).slice(0, DETAIL_CAP);
+  const brakingBySegment = new Map(comparisonRows(asset.braking, left, right).map((row) => [String(row["segment_id"]), row]));
+  const throttleBySegment = new Map(comparisonRows(asset.throttle, left, right).map((row) => [String(row["segment_id"]), row]));
+  const segmentRows = comparisonRows(asset.segments, left, right).slice(0, DETAIL_CAP);
   const segments: TelemetrySegment[] = segmentRows.map((row, index) => {
     const rowSameOrder = requestedOrder(row, driverA);
     const rowInvert = !rowSameOrder;
@@ -365,9 +319,8 @@ export async function fetchTelemetryComparison(input: {
     };
   });
 
-  const energyBySegment = new Map(((energyResult.data ?? []) as Row[]).map((row) => [String(row["segment_id"]), row]));
-  const straights: TelemetryStraight[] = ((straightResult.data ?? []) as Row[])
-    .filter((row) => pairMatches(row, left, right))
+  const energyBySegment = new Map(comparisonRows(asset.energy_proxy, left, right).map((row) => [String(row["segment_id"]), row]));
+  const straights: TelemetryStraight[] = comparisonRows(asset.straights, left, right)
     .slice(0, DETAIL_CAP)
     .map((row, index) => {
       const rowSameOrder = requestedOrder(row, driverA);
@@ -390,7 +343,7 @@ export async function fetchTelemetryComparison(input: {
       };
     });
 
-  const trackRow = ((trackResult.data ?? []) as Row[])[0];
+  const trackRow = asset.track_summary[0];
   const track: TelemetryTrackSummary | null = trackRow
     ? {
         archetype: String(trackRow["track_archetype"] ?? selected?.["track_archetype"] ?? "mixed"),
@@ -417,7 +370,7 @@ export async function fetchTelemetryComparison(input: {
     availableSessions,
     session: {
       ...baseSession,
-      generatedAt: traceResult.payload?.generatedAt ?? baseSession.generatedAt,
+      generatedAt: traceResult.payload?.generatedAt ?? textOrNull(asset.session["generated_at"]) ?? baseSession.generatedAt,
       source: traceResult.payload?.source ?? baseSession.source,
     },
     drivers: { a: driverA, b: driverB },

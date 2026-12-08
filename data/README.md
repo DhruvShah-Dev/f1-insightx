@@ -67,6 +67,15 @@ Canonical outputs are the validated base for telemetry features, race-week layer
 - `data/predictions`: deterministic prediction snapshots, strategy-modeling baselines, Picks challenges, and pit-stop result inputs.
 - `data/telemetry_features`: corner, braking, throttle, straight-line, energy-proxy, and lap-summary features.
 - `data/analytics`: telemetry comparison views, indexed session shards, track summaries, and trace manifests.
+
+The five large pairwise telemetry comparison tables are served from versioned,
+compressed session assets in `data/analytics/indexed/sessions`. The session
+manifest and its referenced shards must be committed with each analytics
+release. `python data/validate_analytics_runtime_assets.py` checks coverage
+against the generated CSV views. The Supabase loader skips those five tables;
+do not restore them during a routine refresh. After a verified deployment,
+`python data/retire_analytics_tables.py --apply --production-verified` creates
+an ignored local backup and truncates their old database copies.
 - `data/race_analysis`: completed-race reports and derived post-race intelligence views.
 - `data/race_week`: current weekend context, circuit metadata, readiness views, storylines, weather risk, and strategy signals.
 - `data/strategy_lab`: deterministic race-strategy scenario inputs and outputs.
@@ -156,6 +165,7 @@ python validate_openf1_quality.py
 python validate_canonical_sessions.py
 python validate_telemetry_features.py
 python validate_analytics_views.py
+python data/validate_analytics_runtime_assets.py
 python validate_analytics_telemetry_traces.py
 python validate_race_analysis_views.py
 python validate_race_evidence.py

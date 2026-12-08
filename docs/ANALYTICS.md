@@ -62,4 +62,7 @@ python validate_analytics_views.py
 python validate_analytics_telemetry_traces.py
 ```
 
-Large generated CSVs and session shards are ignored by default. If a deployment needs bundled data, generate them as part of the deployment artifact process rather than committing raw telemetry or cache files.
+Large generated CSVs remain local. The compressed, session-scoped comparison shards
+and their manifest are versioned runtime assets; commit them with each enriched
+analytics release after `python data/validate_analytics_runtime_assets.py` passes.
+Do not commit raw telemetry or cache files.
