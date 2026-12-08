@@ -30,6 +30,8 @@ RELEASE_REPORTS = {
 }
 MAX_RUNTIME_TRACE_BYTES = 64 * 1024
 TRACE_ROOT = Path("data/analytics/indexed/traces")
+ANALYTICS_ROOT = Path("data/analytics/indexed")
+MAX_RUNTIME_SESSION_BYTES = 1024 * 1024
 
 
 def compact_runtime_trace(path: str) -> bool:
@@ -40,6 +42,20 @@ def compact_runtime_trace(path: str) -> bool:
     files = {row.get("file") for row in manifest.get("sessions", {}).values() if isinstance(row, dict)}
     target = Path(path)
     return target.name in files and target.is_file() and target.stat().st_size <= MAX_RUNTIME_TRACE_BYTES
+
+
+def runtime_analytics_asset(path: str) -> bool:
+    manifest_path = ANALYTICS_ROOT / "analytics_session_manifest.json"
+    if not manifest_path.is_file():
+        return False
+    if path == manifest_path.as_posix():
+        return manifest_path.stat().st_size <= 128 * 1024
+    if not path.startswith(f"{ANALYTICS_ROOT.as_posix()}/sessions/"):
+        return False
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    files = {row.get("file") for row in manifest.get("sessions", {}).values() if isinstance(row, dict)}
+    target = Path(path)
+    return target.name in files and target.is_file() and target.stat().st_size <= MAX_RUNTIME_SESSION_BYTES
 
 
 def new_files() -> list[str]:
@@ -66,6 +82,7 @@ def main() -> None:
         path
         for path in added
         if path not in RELEASE_REPORTS and not path.endswith(".gitkeep") and not compact_runtime_trace(path)
+        and not runtime_analytics_asset(path)
         and any(matches(path, pattern) for pattern in BLOCKED_PATTERNS)
     )
 

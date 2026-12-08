@@ -70,7 +70,9 @@ jobs:
         run: |
           git config user.name "f1-insightx-automation"
           git config user.email "automation@users.noreply.github.com"
-          git add -- src/data/season.ts src/data/race-week-qualifying.ts data/season_state.json data/reports/*.json
+          git add -- src/data/season.ts src/data/race-week-qualifying.ts data/season_state.json data/reports/*.json data/analytics/indexed/analytics_session_manifest.json
+          git add -A -- data/analytics/indexed/sessions
+          python check_generated_artifacts.py
           if ! git diff --cached --quiet; then
             git commit -m "Refresh ${RACE_ID} ${STAGE} product snapshot"
             git push origin HEAD:main

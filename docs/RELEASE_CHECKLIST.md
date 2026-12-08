@@ -129,6 +129,7 @@ affected builders. If the release changes Compare traces:
 
 ```bash
 python validate_analytics_telemetry_traces.py
+python data/validate_analytics_runtime_assets.py
 ```
 
 If deployment includes Analysis:

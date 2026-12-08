@@ -32,8 +32,6 @@ data/quarantine/
 data/telemetry_features/
 data/analytics/*.csv
 !data/analytics/analytics_segment_map.csv
-data/analytics/indexed/sessions/*.json.gz
-data/analytics/indexed/analytics_session_manifest.json
 data/race_analysis/*.csv
 data/reports/openf1_cleaning_quality.json
 data/reports/canonical_sessions_quality.json

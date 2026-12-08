@@ -206,6 +206,11 @@ def main() -> None:
 
     manifest_path = INDEX_DIR / "analytics_session_manifest.json"
     manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+    if manifest["sessions"]:
+        referenced = {entry["file"] for entry in manifest["sessions"].values()}
+        for old_file in SESSION_DIR.glob("*.json.gz"):
+            if old_file.name not in referenced:
+                old_file.unlink()
 
     report = {
         "sessions": len(manifest["sessions"]),

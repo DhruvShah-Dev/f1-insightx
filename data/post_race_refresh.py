@@ -139,6 +139,7 @@ def validate_enriched(race: dict[str, str]) -> None:
         "validate_canonical_sessions.py",
         "validate_telemetry_features.py",
         "validate_analytics_views.py",
+        "data/validate_analytics_runtime_assets.py",
         "validate_analytics_telemetry_traces.py",
         "validate_race_analysis_views.py",
         "validate_season_state.py",
