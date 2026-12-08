@@ -170,16 +170,24 @@ def select_representative_position_lap(position: pd.DataFrame) -> list[tuple[flo
         return None
 
     group_sizes = clean.groupby(["driver", "lap_number"], sort=False).size().sort_values(ascending=False)
+    fallback = None
     for (driver, lap_number), count in group_sizes.items():
         if int(count) < MIN_RAW_POINTS:
             continue
 
         lap = clean[(clean["driver"] == driver) & (clean["lap_number"] == lap_number)]
         coordinates = [(float(x), float(y)) for x, y in lap.loc[:, ["X", "Y"]].to_numpy().tolist()]
-        if len(coordinates) >= MIN_RAW_POINTS:
+        if len(coordinates) < MIN_RAW_POINTS:
+            continue
+        if fallback is None:
+            fallback = coordinates
+        xs, ys = zip(*coordinates)
+        diagonal = math.hypot(max(xs) - min(xs), max(ys) - min(ys))
+        closure = math.dist(coordinates[0], coordinates[-1]) / max(diagonal, 1.0)
+        if closure <= 0.04:
             return coordinates
 
-    return None
+    return fallback
 
 
 def build_circuit_artifact(

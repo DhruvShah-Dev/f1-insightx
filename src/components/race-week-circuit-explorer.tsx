@@ -36,6 +36,6 @@ export function RaceWeekCircuitExplorer({ current, currentPath, season, selected
         {!entries.some((entry) => entry.id === current.id) ? <option value={current.id}>{current.name}</option> : null}
       </select></div>
     </div>
-    <RaceWeekTrack path={path} reference={reference} name={name} lengthKm={id === current.id ? current.lengthKm : null} />
+    <RaceWeekTrack path={path} reference={reference} circuitId={id} name={name} lengthKm={id === current.id ? current.lengthKm : null} />
   </div>;
 }
