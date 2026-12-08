@@ -2,7 +2,7 @@ import { queryOptions, useSuspenseQuery } from "@tanstack/react-query";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { SiteShell } from "@/components/site-shell";
-import { RaceWeekTrack } from "@/components/race-week-track";
+import { RaceWeekCircuitExplorer } from "@/components/race-week-circuit-explorer";
 import { fmtLapMs, fmtLapS } from "@/lib/format";
 import { getRaceWeek } from "@/lib/f1.functions";
 import { pageSeo } from "@/lib/seo";
@@ -17,6 +17,10 @@ const raceWeekQuery = queryOptions({
 });
 
 export const Route = createFileRoute("/raceweek")({
+  validateSearch: (search: Record<string, unknown>): { circuit?: string } => {
+    const circuit = search["circuit"];
+    return typeof circuit === "string" ? { circuit } : {};
+  },
   loader: ({ context }) => context.queryClient.ensureQueryData(raceWeekQuery),
   head: () => pageSeo({
     title: "F1 Race Week: Track, Schedule and Predictions | F1 InsightX",
@@ -52,26 +56,40 @@ function countdown(target: string, now: number) {
 
 function RaceWeek() {
   const { data } = useSuspenseQuery(raceWeekQuery);
+  const { circuit } = Route.useSearch();
+  const navigate = Route.useNavigate();
   const now = useClock();
   if (!data) return <SiteShell fullWidth><p role="alert">Race week data is unavailable.</p></SiteShell>;
+
+  const explorer = <RaceWeekCircuitExplorer
+    current={data.circuit}
+    currentPath={data.trackPath}
+    season={data.season}
+    selectedId={circuit}
+    onSelect={(circuitId) => void navigate({ search: { circuit: circuitId } })}
+  />;
 
   if (data.seasonComplete) return <SiteShell fullWidth><main className="rw-page">
     <header className="rw-heading">
       <div><p className="rw-overline">Season {data.season} / Complete</p><h1>Season complete</h1><p className="rw-subtitle">{data.raceName} closed the {data.season} championship.</p></div>
       <div className="rw-countdown"><span>Final round</span><strong>Round {data.round}</strong><small>{timeInZone(data.scheduledAt, data.venueTimeZone)}</small></div>
     </header>
+    <section className="rw-section" aria-labelledby="track-title">
+      <div className="rw-section-heading"><div><p className="rw-overline">01 / Circuit archive</p><h2 id="track-title">Track explorer</h2></div><p>Recorded circuit outlines and sourced race facts from the completed season.</p></div>
+      {explorer}
+    </section>
     <section className="rw-section" aria-labelledby="final-race-title">
-      <div className="rw-section-heading"><div><p className="rw-overline">01 / Final race</p><h2 id="final-race-title">{data.raceName}</h2></div><p>Results and race analysis are available for the final round.</p></div>
+      <div className="rw-section-heading"><div><p className="rw-overline">02 / Final race</p><h2 id="final-race-title">{data.raceName}</h2></div><p>Results and race analysis are available for the final round.</p></div>
       <p>{data.circuit.name} · {data.circuit.location ?? data.circuit.country}</p>
       {data.lastCompleted?.slug ? <Link className="rw-analysis-link" to="/analysis/$slug" params={{ slug: data.lastCompleted.slug }}>Read the final race report ↗</Link> : null}
     </section>
     <section className="rw-section" aria-labelledby="final-standings-title">
-      <div className="rw-section-heading"><div><p className="rw-overline">02 / Championship</p><h2 id="final-standings-title">Final standings</h2></div><p>Confirmed points after round {data.round}.</p></div>
+      <div className="rw-section-heading"><div><p className="rw-overline">03 / Championship</p><h2 id="final-standings-title">Final standings</h2></div><p>Confirmed points after round {data.round}.</p></div>
       {data.championship.slice(0, 3).map((driver) => <p key={driver.code}>P{driver.position} · {driver.name} · {driver.points} points</p>)}
       <Link className="rw-analysis-link" to="/championship">View the full championship ↗</Link>
     </section>
     <section className="rw-section" aria-labelledby="season-reports-title">
-      <div className="rw-section-heading"><div><p className="rw-overline">03 / Season archive</p><h2 id="season-reports-title">Every race, in focus</h2></div><p>Browse reports from the completed season.</p></div>
+      <div className="rw-section-heading"><div><p className="rw-overline">04 / Season archive</p><h2 id="season-reports-title">Every race, in focus</h2></div><p>Browse reports from the completed season.</p></div>
       <Link className="rw-analysis-link" to="/analysis">Explore all race reports ↗</Link>
     </section>
   </main></SiteShell>;
@@ -106,8 +124,8 @@ function RaceWeek() {
     </header>
 
     <section className="rw-section" aria-labelledby="track-title">
-      <div className="rw-section-heading"><div><p className="rw-overline">01 / The circuit</p><h2 id="track-title">Track layout</h2></div><p>Official circuit facts with source-backed markers.</p></div>
-      <RaceWeekTrack path={data.trackPath} reference={data.trackReference} name={data.circuit.name} lengthKm={data.circuit.lengthKm} />
+      <div className="rw-section-heading"><div><p className="rw-overline">01 / The circuit</p><h2 id="track-title">Track explorer</h2></div><p>Recorded layout and sourced circuit facts for this weekend and past rounds.</p></div>
+      {explorer}
     </section>
 
     <section className="rw-section" aria-labelledby="schedule-title">

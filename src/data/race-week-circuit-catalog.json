@@ -1,0 +1,173 @@
+{
+  "season": 2026,
+  "circuits": [
+    {
+      "id": "albert_park",
+      "round": 1,
+      "raceName": "Australian Grand Prix",
+      "name": "Albert Park Grand Prix Circuit",
+      "location": "Melbourne",
+      "country": "Australia"
+    },
+    {
+      "id": "shanghai",
+      "round": 2,
+      "raceName": "Chinese Grand Prix",
+      "name": "Shanghai International Circuit",
+      "location": "Shanghai",
+      "country": "China"
+    },
+    {
+      "id": "suzuka",
+      "round": 3,
+      "raceName": "Japanese Grand Prix",
+      "name": "Suzuka Circuit",
+      "location": "Suzuka",
+      "country": "Japan"
+    },
+    {
+      "id": "miami",
+      "round": 4,
+      "raceName": "Miami Grand Prix",
+      "name": "Miami International Autodrome",
+      "location": "Miami",
+      "country": "USA"
+    },
+    {
+      "id": "villeneuve",
+      "round": 5,
+      "raceName": "Canadian Grand Prix",
+      "name": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "country": "Canada"
+    },
+    {
+      "id": "monaco",
+      "round": 6,
+      "raceName": "Monaco Grand Prix",
+      "name": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "country": "Monaco"
+    },
+    {
+      "id": "catalunya",
+      "round": 7,
+      "raceName": "Barcelona Grand Prix",
+      "name": "Circuit de Barcelona-Catalunya",
+      "location": "Barcelona",
+      "country": "Spain"
+    },
+    {
+      "id": "red_bull_ring",
+      "round": 8,
+      "raceName": "Austrian Grand Prix",
+      "name": "Red Bull Ring",
+      "location": "Spielberg",
+      "country": "Austria"
+    },
+    {
+      "id": "silverstone",
+      "round": 9,
+      "raceName": "British Grand Prix",
+      "name": "Silverstone Circuit",
+      "location": "Silverstone",
+      "country": "UK"
+    },
+    {
+      "id": "spa",
+      "round": 10,
+      "raceName": "Belgian Grand Prix",
+      "name": "Circuit de Spa-Francorchamps",
+      "location": "Spa",
+      "country": "Belgium"
+    },
+    {
+      "id": "hungaroring",
+      "round": 11,
+      "raceName": "Hungarian Grand Prix",
+      "name": "Hungaroring",
+      "location": "Budapest",
+      "country": "Hungary"
+    },
+    {
+      "id": "zandvoort",
+      "round": 12,
+      "raceName": "Dutch Grand Prix",
+      "name": "Circuit Park Zandvoort",
+      "location": "Zandvoort",
+      "country": "Netherlands"
+    },
+    {
+      "id": "monza",
+      "round": 13,
+      "raceName": "Italian Grand Prix",
+      "name": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "country": "Italy"
+    },
+    {
+      "id": "baku",
+      "round": 15,
+      "raceName": "Azerbaijan Grand Prix",
+      "name": "Baku City Circuit",
+      "location": "Baku",
+      "country": "Azerbaijan"
+    },
+    {
+      "id": "marina_bay",
+      "round": 17,
+      "raceName": "Singapore Grand Prix",
+      "name": "Marina Bay Street Circuit",
+      "location": "Marina Bay",
+      "country": "Singapore"
+    },
+    {
+      "id": "americas",
+      "round": 18,
+      "raceName": "United States Grand Prix",
+      "name": "Circuit of the Americas",
+      "location": "Austin",
+      "country": "USA"
+    },
+    {
+      "id": "rodriguez",
+      "round": 19,
+      "raceName": "Mexico City Grand Prix",
+      "name": "Autódromo Hermanos Rodríguez",
+      "location": "Mexico City",
+      "country": "Mexico"
+    },
+    {
+      "id": "interlagos",
+      "round": 20,
+      "raceName": "Brazilian Grand Prix",
+      "name": "Autódromo José Carlos Pace",
+      "location": "São Paulo",
+      "country": "Brazil"
+    },
+    {
+      "id": "vegas",
+      "round": 21,
+      "raceName": "Las Vegas Grand Prix",
+      "name": "Las Vegas Strip Street Circuit",
+      "location": "Las Vegas",
+      "country": "USA"
+    },
+    {
+      "id": "losail",
+      "round": 22,
+      "raceName": "Qatar Grand Prix",
+      "name": "Lusail International Circuit",
+      "location": "Lusail",
+      "country": "Qatar"
+    },
+    {
+      "id": "yas_marina",
+      "round": 23,
+      "raceName": "Abu Dhabi Grand Prix",
+      "name": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "country": "UAE"
+    }
+  ]
+}
