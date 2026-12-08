@@ -50,7 +50,7 @@ function legacyView(panel: string | undefined, channel: string | undefined): Com
 
 function portrait(code: string) {
   const asset = code.toUpperCase() === "MAX" ? "ver" : code.toLowerCase();
-  return `/assets/drivers/2026/headshots/${asset}.png`;
+  return `/assets/drivers/2026/full-body/front/${asset}.png`;
 }
 
 function parseRange(value: string | undefined): [number, number] {
