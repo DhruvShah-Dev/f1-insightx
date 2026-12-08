@@ -16,30 +16,37 @@ dist-ssr
 .nitro
 *.local
 
-# Rebuildable ML pipeline outputs
+# Local Codex working context
+.codex/
+
+# Rebuildable pipeline outputs
 data/ml/generated/
-
-# OpenF1 source archives and staging are local pipeline inputs, not release
-# artifacts. Existing tracked snapshots remain tracked; new downloads stay out
-# of git, including partitioned car telemetry and GPS files.
-data/raw/openf1/
-data/staged/openf1/
-data/raw/reference/seasons/*/qualifying/*.json
-data/raw/reference/seasons/*/results/*.json
-
-# Reproducible OpenF1 v2 build products. Durable copies live in the pipeline
-# archive; Git contains the builders, policy, schemas, and tests.
+data/raw/**
+!data/raw/.gitkeep
+data/staged/**
+!data/staged/.gitkeep
+data/canonical_fastf1/*.csv
+data/canonical_sessions/*.csv
 data/staged/sessions/
 data/quarantine/
-data/canonical_sessions/
+data/telemetry_features/
+data/analytics/*.csv
+!data/analytics/analytics_segment_map.csv
 data/analytics/indexed/sessions/*.json.gz
+data/analytics/indexed/analytics_session_manifest.json
+data/race_analysis/*.csv
 data/reports/openf1_cleaning_quality.json
 data/reports/canonical_sessions_quality.json
+*.parquet
+*.feather
+*.arrow
 
 # Local browser QA artifacts
 .chrome-qa/
 .tmp-vs-chrome/
 picks-check.png
+docs/*-qa.png
+docs/assets/screenshots/
 
 # Wrangler / Cloudflare
 .wrangler/

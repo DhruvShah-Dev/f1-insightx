@@ -27,11 +27,13 @@ Required environment variables:
 
 ## Generated Data Expectations
 
-The app is designed to consume compact product views. Raw OpenF1 and FastF1
-archives, staged data, cache files, and telemetry parquet should never be
-deployed as browser assets.
+The app consumes Supabase product views and a compact bundled fallback. Keep
+the statically imported manifests, quality reports, segment map, and
+representative trace assets in Git. Raw archives, staged data, canonical
+tables, bulk analytics/analysis CSVs, and telemetry parquet stay local.
 
-If Compare, strategy-modeling, Race Week, or Analysis needs bundled CSV/JSON artifacts in production, generate them before packaging:
+For a full offline data rebuild, run the relevant builders before validation
+and Supabase loading:
 
 ```bash
 python build_canonical_sessions.py --start-season 2020 --end-season 2026
@@ -54,7 +56,9 @@ python validate_season_state.py
 python check_generated_artifacts.py
 ```
 
-For normal GitHub syncs, keep large generated outputs ignored and publish them through an explicit artifact process if deployment needs them.
+For a data release, validate the rebuilt tables and load them into Supabase
+before publishing new coverage. `data/season_state.json` is the source of truth
+for the current release claim.
 
 ## Runtime Boundaries
 
@@ -84,16 +88,12 @@ The endpoint performs one anon-key read against `public.races` and does not touc
 ```bash
 npm run lint
 npm run build
-python validate_canonical_fastf1.py
-python validate_telemetry_features.py
-python validate_analytics_views.py
-python validate_analytics_telemetry_traces.py
-python build_product_manifest.py
-python validate_product_manifest.py
-python validate_season_state.py
 python check_generated_artifacts.py
-python -m pytest tests/test_analytics_views.py tests/test_telemetry_features.py
 ```
+
+For a data publication, also run the affected validators from
+[the data guide](../data/README.md), then validate the product manifest and
+season state before loading Supabase.
 
 ## Privacy Baseline
 

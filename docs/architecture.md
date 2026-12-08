@@ -6,7 +6,7 @@ F1 InsightX is a server-first TanStack Start product backed by offline OpenF1 an
 
 - **Race Week**: current event command center with schedule, circuit metadata, conditions, and race-week order.
 - **Compare**: driver-vs-driver telemetry workstation using indexed session shards, real circuit geometry, representative traces, approximate segments, and proxy-safe energy labels.
-- **Picks**: public race-week prediction board backed by the current next-race product view.
+- **Picks**: season-round prediction board with lock status and completed-round scoring.
 - **Analysis**: completed-race intelligence reports built from observed results and offline product views.
 - **Account/Profile**: Supabase auth, profile settings, privacy, and account-management routes.
 
@@ -50,4 +50,4 @@ Jolpica reference + OpenF1 session archive + legacy FastF1 evidence
 
 ## Deployment Shape
 
-The web app targets Vercel from the repository root. Supabase provides auth/profile persistence and optional database-backed product/reference reads. Large Compare, Analysis, canonical, telemetry, and ML-generated artifacts are ignored by Git and must be generated or attached through a deliberate deployment artifact process.
+The web app deploys from the repository root. Supabase provides auth/profile persistence and optional public product reads. Small manifests, the segment map, and representative trace assets remain tracked for the build. Raw, staged, canonical, telemetry-feature, and bulk analytics/analysis tables remain local or are published through a separate data process.

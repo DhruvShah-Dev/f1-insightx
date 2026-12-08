@@ -22,6 +22,7 @@
   deployments; a local build can pass while an untracked import fails on GitHub.
 - Check `data/season_state.json` and validation reports for current product
   freshness. Dated documents and screenshots are historical snapshots.
+- Read `.codex/context.md` when present for local working context; keep it ignored.
 - Before shipping web changes, run `npm run lint` and `npm run build`. Validate
   affected data views before publishing them. Preserve the user's uncommitted
   work and do not rewrite Lovable-connected Git history.

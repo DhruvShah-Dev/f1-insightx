@@ -17,7 +17,7 @@ F1 InsightX uses an offline data pipeline. The application runtime consumes comp
 ## OpenF1 and canonical sessions
 
 ```bash
-python data/run_openf1_pipeline.py --season 2026 --round 20 --sessions FP1 FP2 FP3 Q R --only-missing
+python data/run_openf1_pipeline.py --season 2026 --round 23 --sessions FP1 FP2 FP3 Q R --only-missing
 python build_canonical_sessions.py --start-season 2020 --end-season 2026
 python validate_canonical_sessions.py
 ```
@@ -124,4 +124,8 @@ separate [download coverage](../data/reports/openf1_telemetry_2026_download.json
 
 ## Git Policy
 
-Commit pipeline code, validators, tests, and docs. Do not commit raw/staged FastF1 archives, parquet telemetry, canonical CSVs, telemetry feature CSVs, large analytics CSVs, or indexed shards unless a release explicitly requires bundled data artifacts.
+Commit pipeline code, validators, tests, docs, compact build imports, and
+intentional release snapshots. Keep raw/staged archives, parquet telemetry,
+canonical CSVs, telemetry-feature CSVs, bulk analytics indexes, and
+race-analysis CSVs outside Git. The current ignore policy is in
+[`.gitignore`](../.gitignore).

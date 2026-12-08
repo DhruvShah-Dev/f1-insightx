@@ -1,10 +1,6 @@
 # Data Platform
 
-This directory contains the F1 InsightX data platform: immutable source snapshots, provider-neutral cleaned sessions, canonical session tables, deterministic feature layers, product-facing views, and SQL loaders.
-
-Treat this as the operating backbone of a real race-intelligence startup. The app should earn user trust by showing only data that is current enough, validated enough, and explainable enough for the product surface using it.
-
-The repository includes validated release snapshots alongside code, validators, SQL, and docs. Cache files and bulk historical archives remain local; regenerate release snapshots through the pipeline before publishing a new race.
+This directory contains source ingestion, canonical session builders, validators, product views, and SQL loaders. The repository tracks compact release inputs required by the app; raw archives and bulk generated tables stay local.
 
 ## Product Data Principles
 
@@ -39,9 +35,8 @@ builders, validators, and release steps run.
 - `data/raw/openf1`: snapshotted OpenF1 meetings, sessions, and selected session endpoints from 2023 onward.
 - `data/raw/fastf1`: read-only legacy evidence; no new production writes.
 
-New OpenF1 raw downloads are Git-ignored and can be restored from the pipeline
-archive or fetched again. Older raw snapshots already tracked by Git remain
-tracked. Raw files should not be used directly by the web app.
+Raw downloads are Git-ignored and can be restored from the pipeline archive or
+fetched again. The web app does not read them directly.
 
 ### 2. Staged source consolidation
 
@@ -51,8 +46,7 @@ tracked. Raw files should not be used directly by the web app.
 - `data/quarantine/openf1`: rejected rows with reason, endpoint, source path, and timestamp.
 
 Staged outputs are reproducible feature-engineering inputs and stay out of browser runtime code.
-New OpenF1 staged downloads are Git-ignored; previously tracked snapshots stay
-tracked until a deliberate migration removes them from Git.
+Staged outputs are Git-ignored and retained locally for pipeline rebuilds.
 
 Small generated files imported by the app at build time are release artifacts,
 not bulk archives. In particular, `data/reports/position_story_backfill.json`
@@ -84,7 +78,7 @@ Core refresh order from the repo root:
 
 ```bash
 python data/fetch_reference_data.py --start-season 2025 --end-season 2026
-python data/run_openf1_pipeline.py --season 2026 --round 20 --sessions FP1 FP2 FP3 Q R --only-missing
+python data/run_openf1_pipeline.py --season 2026 --round 23 --sessions FP1 FP2 FP3 Q R --only-missing
 python data/normalize_results.py
 python data/build_product_views.py
 python build_canonical_sessions.py --start-season 2020 --end-season 2026
@@ -138,7 +132,7 @@ profile contract consistent when the schema is refreshed.
 
 Run the relevant commands above in order when the full local data estate is
 available. The root `package.json` does not define a `data:refresh` script.
-The `--round 20` command above is an example; select the completed round you
+The `--round 23` command above is an example; select the completed round you
 are refreshing.
 
 For a one-time, resumable 2026 source archive backfill, run these in order

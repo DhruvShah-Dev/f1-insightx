@@ -1,6 +1,6 @@
 # Production Checks
 
-Generated: 2026-06-18
+Updated: 2026-12-08
 
 This is the canonical pre-production audit matrix for F1 InsightX. It complements `docs/RELEASE_CHECKLIST.md` and `SECURITY_ISSUES.md`.
 
@@ -13,7 +13,7 @@ Production must not be promoted if any P0 gate fails. Known exceptions must be w
 | Clean install               | P0                                    | `npm ci` completes from the committed lockfile.                                                                                                                       | Block production.                                                            |
 | Web lint                    | P0                                    | `npm run lint` exits 0 from the repository root.                                                                                                                      | Block production.                                                            |
 | Production build            | P0                                    | `npm run build` exits 0 from the repository root.                                                                                                                     | Block production.                                                            |
-| Production dependency audit | P0 for high/critical, P1 for moderate | `npm run audit:prod` has no high/critical vulnerabilities. Moderate findings are documented in `docs/manual-audit-tasks.md` when an upstream-safe fix is unavailable. | Block high/critical; document accepted moderate risk.                        |
+| Production dependency audit | P0 for high/critical, P1 for moderate | `npm audit --omit=dev --audit-level=high` has no high/critical vulnerabilities. Moderate findings are documented in `docs/manual-audit-tasks.md` when an upstream-safe fix is unavailable. | Block high/critical; document accepted moderate risk.                        |
 | Generated artifact guard    | P0                                    | `python check_generated_artifacts.py` passes.                                                                                                                         | Block production unless deploy intentionally provides artifacts outside Git. |
 | Product manifest            | P0                                    | `python validate_product_manifest.py` passes.                                                                                                                         | Block production.                                                            |
 | Season state                | P0                                    | `python validate_season_state.py` passes and current/next race facts are manually confirmed.                                                                          | Block production.                                                            |
@@ -44,7 +44,7 @@ Run these from the repository root unless noted.
 | Node install       | `npm ci`                                         | Installs exactly from `package-lock.json`.                       | Run in a clean checkout before final production signoff.                                                          |
 | Web lint           | `npm run lint`                                   | Exit 0, no ESLint errors.                                        | Runs against the active root TanStack Start app.                                                                  |
 | Build              | `npm run build`                                  | Root TanStack Start production build succeeds.                   | Must be tested without relying on untracked local artifacts.                                                      |
-| Production audit   | `npm run audit:prod`                             | No high/critical findings.                                       | Accepted moderate framework/PostCSS advisories must stay documented in `docs/manual-audit-tasks.md`.              |
+| Production audit   | `npm audit --omit=dev --audit-level=high`        | No high/critical findings.                                       | Document any accepted moderate findings in `docs/manual-audit-tasks.md`.                                           |
 | Python deps        | `python -m pip install -r data/requirements.txt` | Installs successfully in a clean Python environment.             | Prefer CI or virtualenv evidence.                                                                                 |
 | Python tests       | `python -m pytest tests`                         | All tests pass.                                                  | Covers analytics data views, telemetry features, ML datasets, OpenF1 quality, Picks, Analysis, and timing deltas. |
 | Artifact guard     | `python check_generated_artifacts.py`            | No invalid generated artifacts are staged for Git.               | Blocks accidental large/raw artifact commits.                                                                     |
@@ -108,7 +108,7 @@ Manual assertions:
 
 ## Security Checks
 
-- Dependency audit: run `npm run audit:prod`; high/critical findings block production.
+- Dependency audit: run `npm audit --omit=dev --audit-level=high`; high/critical findings block production.
 - Known advisory handling: review `docs/manual-audit-tasks.md`; any accepted moderate framework or PostCSS advisory must have a written rationale and review date.
 - Secrets: confirm no `.env.local`, service-role key, database URL, OAuth secret, or Upstash token is tracked or logged.
 - Environment boundaries: `SUPABASE_SERVICE_ROLE_KEY` and `DATABASE_URL` must remain server/workflow-only.

@@ -8,10 +8,10 @@ The legacy `apps/web` Next.js app is not part of the active root build. Do not a
 
 ## Current Race Workflows
 
-- `raceweek.tsx` (`/raceweek`) shows the next weekend's circuit profile, schedule, weather, and qualifying and race projections.
+- `raceweek.tsx` (`/raceweek`) shows circuit, schedule, weather, and projections when a future weekend is available.
 - `analysis.index.tsx` (`/analysis`) shows the 2026 season index, a selectable featured race, search, completed/all/upcoming filters, and links to completed reports.
 - `analysis.$slug.tsx` (`/analysis/:slug`) shows the selected race's result table, qualifying-to-grid Stakes scene, opening position story, and deeper pace, pit, timeline, and circuit views when data supports them. Qualifying and sprint sessions appear when available.
-- `vs.tsx` (`/vs`) compares two drivers across sessions, including sector and telemetry views when the selected session has data.
+- `vs.tsx` (`/vs`) compares two drivers across available sessions with gear, straight, corner, pit-stop, and race-dominance views.
 - `championship.tsx` (`/championship`) shows driver and constructor standings and sortable season metrics.
 - `picks.tsx` (`/picks`) loads the picks board and renders `src/components/picks-experience.tsx` inside `src/components/picks-shell.tsx`. Signed-in users can select drivers until the round locks. Cards are stored per user in browser local storage; completed-round points are calculated from stored results in that browser.
 - `account.tsx` (`/account`) handles Google sign-in, profile details, and account controls.

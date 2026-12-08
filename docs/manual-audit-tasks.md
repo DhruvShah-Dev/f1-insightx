@@ -1,29 +1,12 @@
-# Manual Audit Tasks
+﻿# Manual Audit Tasks
 
-Generated: 2026-06-27
+Updated: 2026-12-08
 
-These tasks require upstream releases, production credentials, deployed-preview evidence, or live calendar/source confirmation. They were removed from the local remediation issue list only when they could not be completed safely from the repository alone.
+These checks need deployed access or source confirmation before a production data release.
 
-## Upstream Dependency Advisory
-
-- Monitor `next` for a safe non-downgrade fix for the transitive PostCSS advisory `GHSA-qx2v-qp2m-jg93`.
-- Current local evidence: `npm audit --omit=dev` still reports the known moderate advisory and suggests an unsafe downgrade to `next@9.3.3`.
-- Release gate: `npm run audit:prod` now fails on high/critical production advisories while this documented moderate advisory remains accepted.
-
-## Production Environment Checks
-
-- Configure `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` in production before enabling sensitive account/auth/mutation routes.
-- Confirm `/api/health/supabase` returns `ok: true` and `source: "supabase"` on the deployed production or preview environment.
-- Confirm `SUPABASE_SERVICE_ROLE_KEY` and `DATABASE_URL` are available only to server/workflow contexts and are not exposed to client bundles or logs.
-- Review CSP report-only telemetry on a deployed preview before changing `Content-Security-Policy-Report-Only` to enforced `Content-Security-Policy`.
-
-## Data Freshness And Coverage
-
-- Manually confirm latest completed race, next race, and current race-week facts against the official F1 calendar before production promotion.
-- Refresh `season_state` before a current-state release if `python validate_product_manifest.py` continues to report staleness.
-- Rebuild strategy-modeling product data for the upcoming/current race when it is expected to support active Race Week or Picks surfaces.
-
-## Manual Preview QA
-
-- Run deployed-preview QA for auth sign-in/sign-out, protected account/profile flows, account export, username checks/suggestions, and CSP report-only behavior.
-- Verify Race Week, Home, Compare, Analysis, Championship, Picks, privacy, terms, and cookies pages across desktop and mobile viewports.
+- Confirm `/api/health/supabase` returns `ok: true` from the production domain.
+- Confirm service-role and database credentials are server/workflow-only and absent from client bundles and logs.
+- Verify Google sign-in, sign-out, profile controls, account export, and account deletion on a deployed preview.
+- Compare `data/season_state.json` with the official calendar and published results. The current snapshot ends at Abu Dhabi, Round 23, with no next 2026 race.
+- Verify Home, Race Week, Analysis, Vs, Picks, Championship, and legal pages on desktop and mobile after deployment.
+- Review any moderate dependency advisories from `npm audit --omit=dev --audit-level=high` before promotion.

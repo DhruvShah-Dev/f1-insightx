@@ -44,23 +44,19 @@ is intentionally revived.
 
 ## Release Readiness Checklist
 
-Before syncing to GitHub:
+Before shipping web changes:
 
 ```bash
 git status --short
 npx tsc --noEmit
 npm run lint
 npm run build
-python validate_canonical_fastf1.py
-python validate_telemetry_features.py
-python validate_analytics_views.py
-python build_product_manifest.py
-python validate_product_manifest.py
 python check_generated_artifacts.py
-python -m pytest tests/test_analytics_views.py tests/test_telemetry_features.py
 ```
 
-Review generated data before staging. Large generated CSVs and indexes should normally be regenerated, not committed.
+For a data release, run the affected validators in [the data guide](../data/README.md)
+and check the product manifest and season state. Raw and bulk generated data
+remain local; confirm compact files required by static imports are staged.
 
 For the active app's environment variables, start with [`.env.example`](../.env.example).
 For current data coverage and refresh commands, see the [data platform guide](../data/README.md).

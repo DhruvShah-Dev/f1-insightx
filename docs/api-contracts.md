@@ -46,7 +46,7 @@ All public F1 functions live in `src/lib/f1.functions.ts`. They delegate to
 | `getHeadToHead`      | `{ slug, a, b }`              | two-driver comparison payload                                                  |
 | `getLapTrace`        | `{ raceAnalysisId, drivers }` | bounded lap trace rows for one or two drivers                                  |
 | `getTelemetryComparison` | `{ slug, session, a, b }` | session-scoped driver telemetry comparison or explicit availability state      |
-| `getPicksBoard`      | optional `{ season }`         | current picks challenge and leaderboard state                                  |
+| `getPicksBoard`      | optional `{ season }`         | season challenges, entrants, results, and active round                           |
 
 ## Contract Rules
 
