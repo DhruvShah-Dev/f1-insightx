@@ -1,11 +1,12 @@
-import { queryOptions, useSuspenseQuery } from "@tanstack/react-query";
+import { queryOptions, useQuery, useSuspenseQuery } from "@tanstack/react-query";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { ArrowRight, Calendar, Search, Trophy } from "iconoir-react/regular";
 import { SiteShell } from "@/components/site-shell";
+import { LeadRibbon } from "@/components/race-story/lead-ribbon";
 import { team } from "@/data/teams";
 import { fmtDate } from "@/lib/format";
-import { getWeekendIndex } from "@/lib/f1.functions";
+import { getRaceStory, getWeekendIndex } from "@/lib/f1.functions";
 import { pageSeo } from "@/lib/seo";
 import "@/analysis.css";
 
@@ -53,6 +54,13 @@ function AnalysisIndex() {
     return !term || `${race.name} ${race.circuit} ${race.winnerName ?? ""} ${race.winnerCode ?? ""}`.toLowerCase().includes(term);
   });
   const reportList = [...filtered].reverse();
+  const selectedSlug = selected?.hasRace ? selected.slug : null;
+  const { data: story } = useQuery({
+    queryKey: ["race-story", selectedSlug],
+    queryFn: () => getRaceStory({ data: { slug: selectedSlug! } }),
+    staleTime: 5 * 60_000,
+    enabled: Boolean(selectedSlug),
+  });
   const winnerTeam = team(selected?.winnerTeam);
 
   return <SiteShell fullWidth><main className="analysis-page"><div className="analysis-wrap">
@@ -74,7 +82,8 @@ function AnalysisIndex() {
               <span className="analysis-team-name">{winnerTeam.name}</span>
               {selected.podium.length > 1 && <div className="analysis-podium">{selected.podium.slice(1, 3).map((code, index) => <div key={`${code}-${index}`}><span>0{index + 2}</span><DriverPhoto code={code} /><strong>{code}</strong></div>)}</div>}
             </> : <p className="analysis-awaiting">Report pending</p>}</div>
-            {selected.hasRace && selected.slug && <Link className="analysis-primary-link" to="/analysis/$slug" params={{ slug: selected.slug }}>Open report <ArrowRight width={18} height={18} /></Link>}
+            {story && <div className="analysis-story"><p>{story.headline}</p><LeadRibbon story={story} /></div>}
+            {selected.hasRace && selected.slug && <Link className="analysis-primary-link" to="/analysis/$slug" params={{ slug: selected.slug }}>{story ? "Read the race story" : "Open report"} <ArrowRight width={18} height={18} /></Link>}
           </div>
         </> : <p className="analysis-empty">No races available.</p>}
       </section>

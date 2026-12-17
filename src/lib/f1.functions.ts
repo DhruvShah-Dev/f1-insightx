@@ -40,6 +40,7 @@ import {
 import { shouldUseSupabaseProductData } from "./env.server";
 import { TELEMETRY_SESSIONS } from "./telemetry-comparison";
 import type { TelemetryComparison } from "./telemetry-comparison";
+import type { RaceStoryData } from "./race-story";
 
 export type {
   ConstructorStanding,
@@ -266,3 +267,15 @@ export const getMethodDashboardLiveCounts = createServerFn({ method: "GET" })
       .parse(input),
   )
   .handler(({ data }) => fetchMethodDashboardLiveCounts(data.tables));
+
+// Stories are committed build outputs (data/build_race_story.py), one file per race.
+const raceStories = import.meta.glob<RaceStoryData>("../data/race-story/*.json", {
+  import: "default",
+});
+
+export const getRaceStory = createServerFn({ method: "GET" })
+  .validator((input) => z.object({ slug: z.string().min(1) }).parse(input))
+  .handler(async ({ data }): Promise<RaceStoryData | null> => {
+    const load = raceStories[`../data/race-story/${data.slug}.json`];
+    return load ? load() : null;
+  });

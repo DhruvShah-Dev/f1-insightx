@@ -99,3 +99,5 @@
   .analysis-picker-list button { grid-template-columns: 35px minmax(0, 1fr) 18px; }
 }
 @media (prefers-reduced-motion: reduce) { .analysis-page * { scroll-behavior: auto !important; transition-duration: 0s !important; } }
+.analysis-story { margin: 18px 0; }
+.analysis-story > p { margin: 0 0 14px; font: 400 20px/1.3 Georgia, serif; }

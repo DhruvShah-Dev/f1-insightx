@@ -1,0 +1,14 @@
+.lead-ribbon-head { display: flex; justify-content: space-between; margin-bottom: 7px; color: #aaa99f; font-size: 10px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
+.lead-ribbon ol { display: flex; gap: 2px; margin: 0; padding: 0; list-style: none; }
+.lead-ribbon li { flex-basis: 0; min-width: 30px; }
+.lead-ribbon li > button, .lead-ribbon li > span { display: flex; flex-direction: column; align-items: start; width: 100%; min-height: 44px; padding: 0; border: 0; background: transparent; color: #fffffc; text-align: left; white-space: nowrap; }
+.lead-ribbon li > button { cursor: pointer; }
+.lead-ribbon li i { display: block; width: 100%; height: 8px; margin-bottom: 6px; border-radius: 2px; transition: height .15s, margin .15s; }
+.lead-ribbon li > button:hover i, .lead-ribbon li > button:focus-visible i { height: 12px; margin-bottom: 2px; }
+.lead-ribbon li strong { font-size: 11px; font-weight: 700; }
+.lead-ribbon li small { color: #aaa99f; font-size: 10px; font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) {
+  .lead-ribbon li { min-width: 24px; }
+  .lead-ribbon li strong { font-size: 9px; }
+  .lead-ribbon li small { display: none; }
+}

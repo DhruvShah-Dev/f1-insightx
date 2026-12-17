@@ -88,9 +88,11 @@ function SignalPlot({ label, unit, a, b, focus, max, value, onFocus, stepped = f
   </svg></div>;
 }
 
-export function DecisiveLapStory({ evidence, drivers, selectedCode, compareCode, onLap, loading }: {
+export function DecisiveLapStory({ evidence, drivers, selectedCode, compareCode, onLap, loading, embedded = false }: {
   evidence: DecisiveLapEvidence; drivers: Driver[]; selectedCode: string | null; compareCode: string | null;
-  onLap: (lap: number) => void; loading: boolean;
+  onLap?: (lap: number) => void; loading: boolean;
+  /** Inside a race story the chapter already chose the lap, so numbering and the picker are dropped. */
+  embedded?: boolean;
 }) {
   const [mobileView, setMobileView] = useState<"track" | "speed" | "controls">("track");
   const [focus, setFocus] = useState(0.5);
@@ -114,10 +116,10 @@ export function DecisiveLapStory({ evidence, drivers, selectedCode, compareCode,
   </div>;
   const sectorRows = [["Lap", "lapTimeS"], ["Sector 1", "sector1S"], ["Sector 2", "sector2S"], ["Sector 3", "sector3S"]] as const;
   return <section id="decisive-lap" className="decisive-story" aria-labelledby="decisive-title">
-    <header className="decisive-heading"><div><p>04 / The decisive lap · Close-up</p><h2 id="decisive-title">Where did their laps diverge?</h2></div><p>Compare recorded car and GPS samples on a featured lap. The selection highlights evidence; it does not prove what decided the result.</p></header>
+    <header className="decisive-heading"><div><p>{embedded ? `Lap ${evidence.selectedLap ?? ""} · Close-up` : "04 / The decisive lap · Close-up"}</p><h2 id="decisive-title">Where did their laps diverge?</h2></div><p>Compare recorded car and GPS samples on a featured lap. The selection highlights evidence; it does not prove what decided the result.</p></header>
     {loading ? <p className="decisive-empty" role="status">Loading featured-lap evidence…</p> : !feature ? <p className="decisive-empty">Featured-lap traces are unavailable for this report. The race-shape scene and official result remain available.</p> : <>
-      <div className="decisive-lap-picker" role="group" aria-label="Featured lap">{evidence.featuredLaps.map((item) => <button key={item.lap} type="button" aria-pressed={item.lap === evidence.selectedLap} onClick={() => onLap(item.lap)}>Lap {item.lap}<span>{item.rank === 1 ? "Featured" : "Alternative"}</span></button>)}</div>
-      <div className="decisive-feature"><strong>{feature.title}</strong><span>{feature.reason} · {feature.evidenceType.replaceAll("_", " ")} · {feature.carDriverCount}/{feature.driverCount} car traces, {feature.gpsDriverCount}/{feature.driverCount} GPS traces</span></div>
+      {embedded ? null : <div className="decisive-lap-picker" role="group" aria-label="Featured lap">{evidence.featuredLaps.map((item) => <button key={item.lap} type="button" aria-pressed={item.lap === evidence.selectedLap} onClick={() => onLap?.(item.lap)}>Lap {item.lap}<span>{item.rank === 1 ? "Featured" : "Alternative"}</span></button>)}</div>}
+      <div className="decisive-feature"><strong>{feature.title}</strong><span>{embedded ? "" : `${feature.reason} · ${feature.evidenceType.replaceAll("_", " ")} · `}{feature.carDriverCount}/{feature.driverCount} car traces, {feature.gpsDriverCount}/{feature.driverCount} GPS traces</span></div>
       <div className="decisive-mobile-tabs" role="group" aria-label="Featured lap view">{(["track", "speed", "controls"] as const).map((view) => <button key={view} type="button" aria-pressed={mobileView === view} onClick={() => setMobileView(view)}>{view === "track" ? "Track" : view === "speed" ? "Speed" : "Controls"}</button>)}</div>
       <div className="decisive-layout"><div className="decisive-track-panel" data-mobile-active={mobileView === "track"}><h3>Track-relative GPS path</h3><TrackPlot a={a!.gps} b={b!.gps} focus={focus} /><p>Coordinates show circuit shape, not geographic location. A and B paths use their own samples.</p></div><div className="decisive-chart-panel"><div className="decisive-speed-panel" data-mobile-active={mobileView === "speed"}>{signal("speed")}</div><div className="decisive-controls-panel" data-mobile-active={mobileView === "controls"}>{signal("controls")}</div></div></div>
       <div className="decisive-focus"><label htmlFor="decisive-focus-point">Focus <strong>{Math.round(focus * 100)}%</strong></label><input id="decisive-focus-point" type="range" min="0" max="100" value={Math.round(focus * 100)} onChange={(event) => setFocus(Number(event.target.value) / 100)} aria-label="Focus point on selected lap" /><span>Approximate path progress</span></div>
