@@ -128,6 +128,7 @@ export type TelemetryComparison = {
 };
 
 export const COMPARISON_VIEWS = [
+  "overview",
   "gear",
   "straight",
   "pits",
@@ -142,6 +143,7 @@ export const COMPARISON_VIEW_META: {
   short: string;
   raceOnly?: boolean;
 }[] = [
+  { id: "overview", label: "Overview", short: "Overview" },
   { id: "gear", label: "Gear Diff", short: "Gear" },
   { id: "straight", label: "Speed Difference", short: "Speed" },
   { id: "pits", label: "Pit Stops", short: "Pits", raceOnly: true },

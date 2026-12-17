@@ -607,7 +607,7 @@
 .vs-session-rail button[aria-pressed="true"] { border-bottom-color: var(--foreground); background: color-mix(in srgb, var(--foreground) 6%, transparent); color: var(--foreground); }
 .vs-session-rail button:disabled { opacity: .25; }
 
-.vs-view-rail { display: grid; grid-template-columns: repeat(6, minmax(128px, 1fr)); overflow-x: auto; scrollbar-width: thin; }
+.vs-view-rail { display: grid; grid-template-columns: repeat(5, minmax(128px, 1fr)); overflow-x: auto; scrollbar-width: thin; }
 .vs-view-rail button { position: relative; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 9px; min-height: 61px; padding: 10px 14px; border: 0; border-right: 1px solid var(--border); border-bottom: 3px solid transparent; background: transparent; color: var(--muted-foreground); text-align: left; white-space: nowrap; }
 .vs-view-rail button:last-child { border-right: 0; }
 .vs-view-rail button[aria-current="page"] { border-bottom-color: var(--foreground); background: color-mix(in srgb, var(--foreground) 6%, transparent); color: var(--foreground); }

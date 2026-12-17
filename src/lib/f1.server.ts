@@ -1986,7 +1986,7 @@ export async function fetchHeadToHead(slug: string, codeA: string, codeB: string
 async function fetchSectorBests(sb: SB, raceId: string, codeA: string, codeB: string) {
   const empty: Record<string, [number | null, number | null][]> = {};
   try {
-    const [{ byCode }, sessions] = await Promise.all([
+    const [{ byId }, sessions] = await Promise.all([
       driverIndex(sb),
       sb
         .from("sessions")
@@ -1994,9 +1994,11 @@ async function fetchSectorBests(sb: SB, raceId: string, codeA: string, codeB: st
         .eq("race_id", raceId)
         .in("session_code", ["Q", "SQ", "S", "R"]),
     ]);
-    const ids = [byCode.get(codeA)?.id, byCode.get(codeB)?.id];
+    // A driver can have more than one id row for the same code, so match them all.
+    const idsFor = (code: string) => [...byId.values()].filter((d) => d.code === code).map((d) => d.id);
+    const sides = [idsFor(codeA), idsFor(codeB)];
     const sessionRows = (sessions.data ?? []) as Row[];
-    if (ids.some((id) => !id) || !sessionRows.length) return empty;
+    if (sides.some((ids) => !ids.length) || !sessionRows.length) return empty;
     const sessionById = new Map(
       sessionRows.map((row) => [String(row["id"]), String(row["session_code"])]),
     );
@@ -2004,13 +2006,13 @@ async function fetchSectorBests(sb: SB, raceId: string, codeA: string, codeB: st
       .from("session_laps")
       .select("session_id, driver_id, sector_1_s, sector_2_s, sector_3_s, is_accurate, deleted")
       .in("session_id", [...sessionById.keys()])
-      .in("driver_id", ids as string[])
+      .in("driver_id", sides.flat())
       .limit(2500);
     if (error) return empty;
     for (const row of (data ?? []) as Row[]) {
       if (row["deleted"] === true || row["is_accurate"] === false) continue;
       const session = sessionById.get(String(row["session_id"]));
-      const side = ids.indexOf(String(row["driver_id"]));
+      const side = sides.findIndex((ids) => ids.includes(String(row["driver_id"])));
       if (!session || side < 0) continue;
       const sectors: [number | null, number | null][] = empty[session] ?? [
         [null, null],

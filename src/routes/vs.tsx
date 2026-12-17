@@ -4,6 +4,7 @@ import { queryOptions, useQuery, useSuspenseQuery } from "@tanstack/react-query"
 import { ArrowLeftRight, ChevronDown } from "lucide-react";
 import { z } from "zod";
 import { DriverComparisonBroadcast } from "@/components/driver-comparison-broadcast";
+import { DriverOverview } from "@/components/driver-overview";
 import { SiteShell } from "@/components/site-shell";
 import { SkeletonPanel } from "@/components/skeleton-block";
 import { duelColors, team } from "@/data/teams";
@@ -32,7 +33,7 @@ export const Route = createFileRoute("/vs")({
   loader: ({ context }) => context.queryClient.ensureQueryData(indexQuery),
   head: () => pageSeo({
     title: "F1 Driver Comparison: Telemetry and Race Dominance | F1 InsightX",
-    description: "Compare Formula 1 drivers through gear choice, speed traces, pit stops and lap-by-lap dominance.",
+    description: "Compare Formula 1 drivers on qualifying, race pace, sectors, gear choice, speed, pit stops and lap-by-lap dominance.",
     path: "/vs",
   }),
   errorComponent: ({ error }) => <SiteShell fullWidth><p role="alert" className="text-sm text-destructive">Driver comparison unavailable: {error instanceof Error ? error.message : String(error)}</p></SiteShell>,
@@ -43,7 +44,7 @@ function legacyView(panel: string | undefined, channel: string | undefined): Com
   if (panel === "race") return "dominance";
   if (panel === "telemetry" && channel === "gear") return "gear";
   if (panel === "telemetry" && channel === "speed") return "straight";
-  return "dominance";
+  return "overview";
 }
 
 function portrait(code: string) {
@@ -119,6 +120,8 @@ function Vs() {
   const telemetrySessions = telemetry.data?.availableSessions ?? [];
   const range = parseRange(search.range);
   const pending = initial.isPending || h2h.isPending;
+  // Overview and pit stops are built from results and laps, not telemetry traces.
+  const usesTelemetry = activeView !== "overview" && activeView !== "pits";
 
   const selectView = (view: ComparisonView) => {
     const nextRaceOnly = view === "pits" || view === "dominance";
@@ -144,7 +147,7 @@ function Vs() {
         </div>
 
         <div className="vs-analysis-nav sticky top-0 z-20">
-          <div className="vs-session-rail" role="group" aria-label="Telemetry session"><span>Session</span>{TELEMETRY_SESSIONS.map((session) => { const available = telemetrySessions.includes(session); return <button key={session} type="button" disabled={telemetry.data ? !available : false} aria-pressed={requestedSession === session} title={available ? session : `${session} unavailable`} onClick={() => selectSession(session)}>{session}</button>; })}</div>
+          {activeView === "overview" ? null : <div className="vs-session-rail" role="group" aria-label="Telemetry session"><span>Session</span>{TELEMETRY_SESSIONS.map((session) => { const available = telemetrySessions.includes(session); return <button key={session} type="button" disabled={telemetry.data ? !available : false} aria-pressed={requestedSession === session} title={available ? session : `${session} unavailable`} onClick={() => selectSession(session)}>{session}</button>; })}</div>}
           <nav className="vs-view-rail" aria-label="Driver comparison views">{COMPARISON_VIEW_META.map((item, index) => <button key={item.id} type="button" aria-current={activeView === item.id ? "page" : undefined} onClick={() => selectView(item.id)}><i>{String(index + 1).padStart(2, "0")}</i><span>{item.label}</span>{item.raceOnly ? <small>Race</small> : null}</button>)}</nav>
         </div>
 
@@ -152,8 +155,9 @@ function Vs() {
 
         {pending ? <div className="vs-loading"><SkeletonPanel rows={6} label="Loading driver comparison" /></div>
           : !data ? <div className="bc-empty"><span>Data status</span><h2>No stored comparison</h2><p>Select another race weekend or driver pairing.</p></div>
-          : telemetry.isError && activeView !== "pits" ? <div className="bc-empty" role="alert"><span>Telemetry status</span><h2>Prepared telemetry unavailable</h2><p>{telemetry.error instanceof Error ? telemetry.error.message : "The telemetry comparison could not be loaded."}</p></div>
-          : telemetry.isPending && !telemetry.data && activeView !== "pits" ? <div className="vs-loading"><SkeletonPanel rows={6} label="Loading telemetry evidence" /></div>
+          : telemetry.isError && usesTelemetry ? <div className="bc-empty" role="alert"><span>Telemetry status</span><h2>Prepared telemetry unavailable</h2><p>{telemetry.error instanceof Error ? telemetry.error.message : "The telemetry comparison could not be loaded."}</p></div>
+          : telemetry.isPending && !telemetry.data && usesTelemetry ? <div className="vs-loading"><SkeletonPanel rows={6} label="Loading telemetry evidence" /></div>
+          : activeView === "overview" ? <DriverOverview h2h={data} codeA={codeA} codeB={codeB} colorA={colors.colorA} colorB={colors.colorB} />
           : <DriverComparisonBroadcast view={activeView} telemetry={telemetry.data ?? null} h2h={data} codeA={codeA} codeB={codeB} colorA={colors.colorA} colorB={colors.colorB} lap={search.lap ?? null} point={search.point ?? null} range={range} onLapChange={(lap) => setSearch({ lap: lap ?? undefined })} onPointChange={(point) => setSearch({ point: point ?? undefined })} onRangeChange={(next) => setSearch({ range: next[0] === 0 && next[1] === 1 ? undefined : `${Math.round(next[0] * 100)}-${Math.round(next[1] * 100)}`, point: undefined })} />}
       </main>
     </SiteShell>
