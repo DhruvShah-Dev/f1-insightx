@@ -45,7 +45,7 @@ export const Route = createFileRoute("/")({
 });
 
 const portrait = (code: string, full = false) =>
-  `/assets/drivers/2026/${full ? "full-body/front" : "headshots"}/${code.toLowerCase()}.png`;
+  `/assets/drivers/2026/${full ? "full-body/front" : "headshots"}/${code.toLowerCase()}.${full ? "webp" : "png"}`;
 
 function Home() {
   const reports = useSuspenseQuery(reportsQuery).data.reports;

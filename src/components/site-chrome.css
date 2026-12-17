@@ -2,11 +2,11 @@
 .ix-page-shell { min-height: 100vh; background: #101116; color: #f2f0e9; }
 .ix-theme-home { --ix-accent: #c7f36b; --ix-art: url('/images/race-control-hero.png'); }
 .ix-theme-raceweek { --ix-accent: #a6d9d2; --ix-art: url('/images/raceweek-pitlane-italy.png'); }
-.ix-theme-analysis { --ix-accent: #c3b1a3; --ix-art: url('/assets/drivers/2026/full-body/front/ham.png'); }
-.ix-theme-vs { --ix-accent: #bbb6df; --ix-art: url('/assets/drivers/2026/full-body/front/ver.png'); }
-.ix-theme-picks { --ix-accent: #bbb6df; --ix-art: url('/assets/drivers/2026/full-body/front/pia.png'); }
+.ix-theme-analysis { --ix-accent: #c3b1a3; --ix-art: url('/assets/drivers/2026/full-body/front/ham.webp'); }
+.ix-theme-vs { --ix-accent: #bbb6df; --ix-art: url('/assets/drivers/2026/full-body/front/ver.webp'); }
+.ix-theme-picks { --ix-accent: #bbb6df; --ix-art: url('/assets/drivers/2026/full-body/front/pia.webp'); }
 .ix-theme-championship { --ix-accent: #91d5c3; --ix-art: url('/assets/teams/logos/2026/white-svg/mercedes.svg'); }
-.ix-theme-account { --ix-accent: #c9f27a; --ix-art: url('/assets/drivers/2026/full-body/front/bot.png'); }
+.ix-theme-account { --ix-accent: #c9f27a; --ix-art: url('/assets/drivers/2026/full-body/front/bot.webp'); }
 .ix-theme-method { --ix-accent: #9ebdc4; --ix-art: url('/images/race-control-hero.png'); }
 .ix-theme-legal { --ix-accent: #c7f36b; --ix-art: none; }
 

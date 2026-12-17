@@ -28,8 +28,6 @@ Runtime behavior is controlled by root environment variables, framework config, 
 | Public app config     | `NEXT_PUBLIC_APP_URL`, `NEXT_PUBLIC_PRIVACY_CONTACT_EMAIL`                                  |
 | Supabase browser auth | `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY`                                         |
 | Supabase server/admin | `SUPABASE_SERVICE_ROLE_KEY`                                                                 |
-| Rate limiting         | `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`                                        |
-| Strategy Lab access   | `STRATEGY_LAB_ACCESS_TOKEN`, `STRATEGY_LAB_ALLOWED_EMAILS`, `STRATEGY_LAB_ALLOWED_USER_IDS` |
 | Data sources          | `JOLPICA_BASE_URL`, `OPENF1_BASE_URL`, `DATABASE_URL`, `F1_INSIGHTX_PUBLIC_DATA_SOURCE`     |
 
 Keep service-role keys, database URLs, OAuth secrets, and Upstash tokens server-side only.

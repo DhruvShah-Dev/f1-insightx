@@ -1,3 +1,4 @@
+import { testing2027 } from "@/data/home-honours-2026";
 import { queryOptions, useSuspenseQuery } from "@tanstack/react-query";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
@@ -73,6 +74,11 @@ function RaceWeek() {
     <header className="rw-heading">
       <div><p className="rw-overline">Season {data.season}</p><h1>Season complete</h1></div>
     </header>
+    <section className="rw-section" aria-labelledby="testing-title">
+      <div className="rw-section-heading"><div><p className="rw-overline">Next up</p><h2 id="testing-title">Pre-season testing</h2></div></div>
+      <p>{testing2027.dates} · {testing2027.venue}, {testing2027.location}</p>
+      <a className="rw-analysis-link" href={testing2027.source} target="_blank" rel="noreferrer">Official schedule ↗</a>
+    </section>
     <section className="rw-section" aria-labelledby="track-title">
       <div className="rw-section-heading"><div><p className="rw-overline">01 / Circuit archive</p><h2 id="track-title">Track explorer</h2></div></div>
       {explorer}

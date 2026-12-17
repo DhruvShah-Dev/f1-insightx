@@ -30,7 +30,7 @@ type WeekendIndex = NonNullable<Awaited<ReturnType<typeof getWeekendIndex>>>;
 type Weekend = WeekendIndex["weekends"][number];
 type View = "completed" | "all" | "upcoming";
 const portrait = (code?: string | null, full = false) => code
-  ? `/assets/drivers/2026/${full ? "full-body/front" : "headshots"}/${code.toUpperCase() === "MAX" ? "ver" : code.toLowerCase()}.png`
+  ? `/assets/drivers/2026/${full ? "full-body/front" : "headshots"}/${code.toUpperCase() === "MAX" ? "ver" : code.toLowerCase()}.${full ? "webp" : "png"}`
   : null;
 
 function DriverPhoto({ code, name, large = false }: { code?: string | null; name?: string | null; large?: boolean }) {

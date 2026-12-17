@@ -60,7 +60,7 @@ const segmentMap = new Map(
 );
 const traceAssets = import.meta.glob<string>(
   "../../data/analytics/indexed/traces/*.json.gz",
-  { eager: true, query: "?inline", import: "default" },
+  { query: "?inline", import: "default" },
 );
 const SESSION_PRIORITY: Record<TelemetrySessionCode, number> = {
   R: 7,
@@ -109,9 +109,10 @@ function favorableDriver(value: unknown, sameOrder: boolean, driverA: string, dr
 
 async function decodeTraceAsset(file: string): Promise<TracePayload | null> {
   const entry = Object.entries(traceAssets).find(([path]) => path.endsWith(`/${file}`));
-  const source = entry?.[1];
-  if (!source) return null;
+  const load = entry?.[1];
+  if (!load) return null;
   try {
+    const source = await load();
     const base64 = source.includes(",") ? source.slice(source.indexOf(",") + 1) : source;
     const binary = atob(base64);
     const bytes = Uint8Array.from(binary, (character) => character.charCodeAt(0));

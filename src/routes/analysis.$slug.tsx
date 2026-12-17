@@ -119,7 +119,7 @@ const portraitAliases: Record<string, string> = { MAX: "ver", LIN: "arv" };
 const portrait = (code?: string | null, full = false) => {
   if (!code) return null;
   const assetCode = portraitAliases[code.toUpperCase()] ?? code.toLowerCase();
-  return `/assets/drivers/2026/${full ? "full-body/front" : "headshots"}/${assetCode}.png`;
+  return `/assets/drivers/2026/${full ? "full-body/front" : "headshots"}/${assetCode}.${full ? "webp" : "png"}`;
 };
 
 function ReportDriverPhoto({ code, name, large = false }: { code?: string | null; name?: string | null; large?: boolean }) {

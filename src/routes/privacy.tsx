@@ -8,12 +8,12 @@ export const Route = createFileRoute("/privacy")({
 });
 
 function Privacy() {
-  return <LegalPage title="Privacy Policy" updated="October 8, 2026">
+  return <LegalPage title="Privacy Policy" updated="December 17, 2026">
     <p>F1 InsightX is a personal project operated from the United States. This policy explains how the site handles personal information when you visit, sign in, or use picks.</p>
     <h2>Information collected</h2>
     <ul>
       <li>When you sign in with Google, the authentication service receives your account identifier, email address and basic profile information supplied by Google.</li>
-      <li>The site stores your username, avatar selection and account dates in a profile. It may store submitted picks in the account database. The current picks interface stores picks in your browser under a key tied to your account ID.</li>
+      <li>The site stores your username, avatar selection and account dates in a profile. Picks you make while signed in are stored in the account database, with a copy in your browser under a key tied to your account ID. Scored picks appear on a public leaderboard with your points and number of races, under your username if you chose one and otherwise under an anonymous ID.</li>
       <li>Hosting and security services may process IP addresses, device and request information, and error logs to deliver and protect the site.</li>
     </ul>
     <h2>Why information is used</h2>
@@ -21,9 +21,9 @@ function Privacy() {
     <h2>Who receives information</h2>
     <p>Google provides sign-in; Supabase provides authentication and account storage; the hosting and site-platform providers deliver the website and may process technical logs. Each provider processes information under its own terms and applicable agreements. We do not sell personal information. Provider systems may process information in countries outside your own, including the United States.</p>
     <h2>How long information is kept</h2>
-    <p>We keep account and profile information while your account is active, and remove the active account record when you delete it, subject to legal requirements and provider backup retention. Picks saved in your browser remain there until you clear them, clear browser storage, or delete the account from that browser. Platform logs follow the applicable provider's retention settings.</p>
+    <p>We keep account and profile information while your account is active, and remove the active account record when you delete it, subject to legal requirements and provider backup retention. The browser copy of your picks remains until you clear them, clear browser storage, or delete the account from that browser. Platform logs follow the applicable provider's retention settings.</p>
     <h2>Your choices and rights</h2>
-    <p>From your <Link to="/account">account</Link>, you can download your account data or permanently delete your account and picks on the current browser. You can also ask for access, correction, deletion, or other rights available where you live. We may need to verify your identity before acting. If you use several devices, clear browser-only picks on each device. You may also complain to your local data protection authority where that right applies.</p>
+    <p>From your <Link to="/account">account</Link>, you can download your account data or permanently delete your account and picks on the current browser. You can also ask for access, correction, deletion, or other rights available where you live. We may need to verify your identity before acting. If you use several devices, clear the browser copy of your picks on each device. You may also complain to your local data protection authority where that right applies.</p>
     <h2>Children</h2>
     <p>Accounts are intended for people aged 16 or older. Do not create an account if you are younger. If we learn that an underage user created one, we will review and remove the account as required by law.</p>
     <h2>Browser storage and changes</h2>

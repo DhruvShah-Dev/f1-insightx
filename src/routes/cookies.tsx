@@ -8,12 +8,12 @@ export const Route = createFileRoute("/cookies")({
 });
 
 function Cookies() {
-  return <LegalPage title="Cookie and Storage Notice" updated="October 8, 2026">
+  return <LegalPage title="Cookie and Storage Notice" updated="December 17, 2026">
     <p>This notice covers cookies and similar browser storage. It describes the storage used by the current F1 InsightX app. A browser or hosting provider may also set security or delivery cookies.</p>
     <h2>Storage used by the app</h2>
     <ul>
       <li><strong>Supabase authentication:</strong> when you sign in, the app stores a session in local storage so you stay signed in. It is removed when you sign out or delete your account, subject to the browser's behavior.</li>
-      <li><strong>Prediction picks:</strong> the app stores picks in local storage under a key tied to your account ID. This lets the current picks interface remember them on that device. You can clear them in the picks interface or delete your account.</li>
+      <li><strong>Prediction picks:</strong> picks are saved to your account, and a copy is kept in local storage under a key tied to your account ID so they still show if saving fails. You can clear them in the picks interface or delete your account.</li>
       <li><strong>Sidebar preference:</strong> a sidebar component can save its open/closed state in a first-party cookie for seven days when that component is used.</li>
     </ul>
     <h2>Analytics and advertising</h2>

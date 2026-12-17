@@ -60,7 +60,7 @@ def build() -> dict[str, list[dict[str, object]]]:
         if row["season"] == "2026" and row["race_analysis_id"] not in analyzed
     }
     candidates: dict[str, dict[int, dict[str, datetime]]] = defaultdict(lambda: defaultdict(dict))
-    for row in read_csv(DATA / "canonical_fastf1" / "laps_canonical.csv"):
+    for row in read_csv(DATA / "canonical_sessions" / "laps_canonical.csv"):
         if row["season"] != "2026" or row["session_code"] != "R":
             continue
         race = races.get(int(row["round"]))

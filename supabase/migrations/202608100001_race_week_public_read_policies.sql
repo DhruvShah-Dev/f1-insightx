@@ -16,12 +16,14 @@
 -- already displays publicly, matching the existing policy on reference tables
 -- such as `driver_standings` and `race_results`.
 
+DROP POLICY IF EXISTS "Public can read weather risk summary" ON public.weather_risk_summary;
 CREATE POLICY "Public can read weather risk summary"
   ON public.weather_risk_summary
   FOR SELECT
   TO anon, authenticated
   USING (true);
 
+DROP POLICY IF EXISTS "Public can read session pace summary" ON public.session_pace_summary;
 CREATE POLICY "Public can read session pace summary"
   ON public.session_pace_summary
   FOR SELECT

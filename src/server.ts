@@ -49,7 +49,7 @@ const securityHeaders: Record<string, string> = {
   "X-Content-Type-Options": "nosniff",
   "Referrer-Policy": "strict-origin-when-cross-origin",
   "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
-  "Content-Security-Policy-Report-Only":
+  "Content-Security-Policy":
     "frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'",
 };
 

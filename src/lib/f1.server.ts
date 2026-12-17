@@ -555,8 +555,9 @@ export async function fetchWeekendIndex(season: number) {
     sb
       .from("race_analysis_summary")
       .select("race_analysis_id, podium, dominant_strategy, race_shape, primary_story"),
-    sb.from("sprint_results").select("race_id").limit(1000),
-    sb.from("qualifying_results").select("race_id").limit(1000),
+    // Filter by season: across all seasons these pass the 1000-row cap.
+    sb.from("sprint_results").select("race_id").like("race_id", `${season}-%`).limit(1000),
+    sb.from("qualifying_results").select("race_id").like("race_id", `${season}-%`).limit(1000),
     sb
       .from("race_results")
       .select("race_id, driver_id, constructor_id, finish_position")
@@ -1753,6 +1754,20 @@ async function fetchPositionLaps(sb: SB, slug: string, code: string): Promise<Po
       phase: str(r["phase"]),
     });
   }
+  // Races missing from the timeline table have a bundled position-feed backfill.
+  if (!keyed.size) {
+    for (const row of localRacePositionStory(slug)) {
+      if (row.code !== code) continue;
+      keyed.set(row.lap, {
+        lap: row.lap,
+        position: row.position,
+        deltaFromStart: null,
+        deltaFromPrevious: null,
+        status: row.status,
+        phase: null,
+      });
+    }
+  }
   return [...keyed.values()].sort((a, b) => a.lap - b.lap);
 }
 
@@ -2400,6 +2415,21 @@ export type PickChallenge = {
 const posOf = (rows: Row[], position: number) =>
   rows.find((r) => Number(r["finish_position"] ?? r["position"] ?? 0) === position);
 
+function earliestISO(...values: (string | null)[]) {
+  const times = values.flatMap((value) => (value ? [Date.parse(value)] : [])).filter(Number.isFinite);
+  return times.length ? new Date(Math.min(...times)).toISOString() : null;
+}
+
+export async function fetchPickLeaderboard(season: number) {
+  const { data, error } = await serverClient().rpc("pick_leaderboard", { target_season: season });
+  if (error) throw error;
+  return ((data ?? []) as Row[]).map((row) => ({
+    name: String(row["display_name"]),
+    races: Number(row["races_entered"]),
+    points: Number(row["total_points"]),
+  }));
+}
+
 export async function fetchPicksBoard(season: number) {
   const sb = serverClient();
   const [idx, { data: ch }, { data: races }, { data: standings }, { data: cons }] =
@@ -2455,7 +2485,7 @@ export async function fetchPicksBoard(season: number) {
   const raceById = new Map<string, Row>();
   for (const r of (races ?? []) as Row[]) raceById.set(String(r["id"]), r);
 
-  const [{ data: qr }, { data: rr }, { data: sr }, { data: pit }] = await Promise.all([
+  const [{ data: qr }, { data: rr }, { data: sr }, { data: pit }, { data: locks }] = await Promise.all([
     sb
       .from("qualifying_results")
       .select("race_id, driver_id, position")
@@ -2477,6 +2507,12 @@ export async function fetchPicksBoard(season: number) {
       .select("race_id, driver_id, pit_duration_s")
       .eq("season", season)
       .limit(500),
+    sb
+      .from("sessions")
+      .select("race_id, scheduled_at")
+      .like("race_id", `${season}-%`)
+      .in("session_code", ["SQ", "Q"])
+      .limit(200),
   ]);
 
   const challenges: PickChallenge[] = ((ch ?? []) as Row[]).map((c) => {
@@ -2535,7 +2571,13 @@ export async function fetchPicksBoard(season: number) {
       circuitId,
       circuit: prettyCircuit(circuitId),
       hasSprint: race ? Boolean(race["sprint_weekend"]) || sRows.length > 0 : sRows.length > 0,
-      lockAtISO: str(c["qualifying_lock_at"]),
+      // Mirrors public.pick_lock_at: the first qualifying session, if it is earlier.
+      lockAtISO: earliestISO(
+        str(c["qualifying_lock_at"]),
+        ...((locks ?? []) as Row[])
+          .filter((r) => String(r["race_id"]) === raceId)
+          .map((r) => str(r["scheduled_at"])),
+      ),
       scheduledAtISO: race ? str(race["scheduled_at"]) : null,
       randomPositions: randoms,
       results,
@@ -2865,9 +2907,11 @@ export async function fetchMethodDashboard(): Promise<MethodDashboardData> {
 export async function fetchMethodDashboardLiveCounts(
   tables: Array<{ table: string; expectedRows: number }>,
 ): Promise<MethodDashboardLiveCount[]> {
+  // Anonymous callers may only count the tables the dashboard lists.
+  const listed = new Set<string>(methodDashboardInventory.map((source) => source.table));
   const unique = new Map<string, number>();
   for (const row of tables) {
-    if (!unique.has(row.table)) unique.set(row.table, row.expectedRows);
+    if (listed.has(row.table) && !unique.has(row.table)) unique.set(row.table, row.expectedRows);
   }
 
   return Promise.all(

@@ -49,7 +49,7 @@ type MetricKey = "wins" | "podiums" | "sprintPoints" | "positionsGained" | "star
 const number = new Intl.NumberFormat("en-US");
 const fmt = (value: number | null | undefined) => value == null ? "—" : number.format(Math.round(value));
 const portrait = (code: string) => `/assets/drivers/2026/headshots/${code.toLowerCase()}.png`;
-const fullPortrait = (code: string) => `/assets/drivers/2026/full-body/front/${code.toLowerCase()}.png`;
+const fullPortrait = (code: string) => `/assets/drivers/2026/full-body/front/${code.toLowerCase()}.webp`;
 
 const metrics: { key: MetricKey; label: string; icon: typeof Trophy }[] = [
   { key: "wins", label: "Wins", icon: Trophy },

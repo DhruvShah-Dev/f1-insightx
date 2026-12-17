@@ -225,7 +225,7 @@ export function DriverOverview({ h2h, codeA, codeB, colorA, colorB }: Props) {
       <div className="bc-running-order">
         <div className="bc-section-label">
           <span>Race running order</span>
-          <small>Position by lap</small>
+          <small>Order on the road by lap · can differ from the classified result</small>
         </div>
         <PositionBattleChart
           a={{ code: codeA, color: colorA }}

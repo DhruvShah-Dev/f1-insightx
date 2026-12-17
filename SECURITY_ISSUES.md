@@ -18,6 +18,7 @@ No local-remediable security issues are currently tracked in this file. Manual f
 
 - No tracked `.env.local` secrets were found during this pass.
 - No `dangerouslySetInnerHTML`, direct `innerHTML`, `eval`, or `new Function` usage was found under `src`.
-- Sensitive account/profile routes already use authentication, same-origin checks, and rate limiting.
+- Account export and deletion verify the Supabase access token; server functions use same-origin (CSRF) checks.
+- The app has no rate limiting of its own. Configure it at the hosting layer (see `docs/manual-audit-tasks.md`).
 - Supabase profile access is backed by RLS-oriented SQL migrations.
 - The Python subprocess calls found use argument arrays and do not use `shell=True`.

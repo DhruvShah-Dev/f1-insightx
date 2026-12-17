@@ -4950,55 +4950,61 @@ export type Database = {
       }
       user_race_picks: {
         Row: {
-          fastest_lap_driver_id: string
-          fastest_pit_stop_driver_id: string
+          fastest_lap_driver_id: string | null
+          fastest_pit_stop_driver_id: string | null
+          sprint_pole_driver_id: string | null
+          sprint_winner_driver_id: string | null
           id: string
-          qualifying_p1_driver_id: string
-          qualifying_p2_driver_id: string
-          qualifying_p3_driver_id: string
+          qualifying_p1_driver_id: string | null
+          qualifying_p2_driver_id: string | null
+          qualifying_p3_driver_id: string | null
           race_id: string
-          race_p1_driver_id: string
-          race_p2_driver_id: string
-          race_p3_driver_id: string
-          random_position_1_driver_id: string
-          random_position_2_driver_id: string
-          random_position_3_driver_id: string
+          race_p1_driver_id: string | null
+          race_p2_driver_id: string | null
+          race_p3_driver_id: string | null
+          random_position_1_driver_id: string | null
+          random_position_2_driver_id: string | null
+          random_position_3_driver_id: string | null
           submitted_at: string
           updated_at: string
           user_id: string
         }
         Insert: {
-          fastest_lap_driver_id: string
-          fastest_pit_stop_driver_id: string
+          fastest_lap_driver_id?: string | null
+          fastest_pit_stop_driver_id?: string | null
+          sprint_pole_driver_id?: string | null
+          sprint_winner_driver_id?: string | null
           id: string
-          qualifying_p1_driver_id: string
-          qualifying_p2_driver_id: string
-          qualifying_p3_driver_id: string
+          qualifying_p1_driver_id?: string | null
+          qualifying_p2_driver_id?: string | null
+          qualifying_p3_driver_id?: string | null
           race_id: string
-          race_p1_driver_id: string
-          race_p2_driver_id: string
-          race_p3_driver_id: string
-          random_position_1_driver_id: string
-          random_position_2_driver_id: string
-          random_position_3_driver_id: string
+          race_p1_driver_id?: string | null
+          race_p2_driver_id?: string | null
+          race_p3_driver_id?: string | null
+          random_position_1_driver_id?: string | null
+          random_position_2_driver_id?: string | null
+          random_position_3_driver_id?: string | null
           submitted_at?: string
           updated_at?: string
           user_id: string
         }
         Update: {
-          fastest_lap_driver_id?: string
-          fastest_pit_stop_driver_id?: string
+          fastest_lap_driver_id?: string | null
+          fastest_pit_stop_driver_id?: string | null
+          sprint_pole_driver_id?: string | null
+          sprint_winner_driver_id?: string | null
           id?: string
-          qualifying_p1_driver_id?: string
-          qualifying_p2_driver_id?: string
-          qualifying_p3_driver_id?: string
+          qualifying_p1_driver_id?: string | null
+          qualifying_p2_driver_id?: string | null
+          qualifying_p3_driver_id?: string | null
           race_id?: string
-          race_p1_driver_id?: string
-          race_p2_driver_id?: string
-          race_p3_driver_id?: string
-          random_position_1_driver_id?: string
-          random_position_2_driver_id?: string
-          random_position_3_driver_id?: string
+          race_p1_driver_id?: string | null
+          race_p2_driver_id?: string | null
+          race_p3_driver_id?: string | null
+          random_position_1_driver_id?: string | null
+          random_position_2_driver_id?: string | null
+          random_position_3_driver_id?: string | null
           submitted_at?: string
           updated_at?: string
           user_id?: string
@@ -6005,6 +6011,14 @@ export type Database = {
       }
     }
     Functions: {
+      pick_leaderboard: {
+        Args: { target_season: number }
+        Returns: {
+          display_name: string
+          races_entered: number
+          total_points: number
+        }[]
+      }
       score_position_pick: {
         Args: {
           actual_position: number

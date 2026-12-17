@@ -68,7 +68,7 @@ export function AccountDashboard({
           </div>
           <Link to="/championship" className="account-season-link">View championship <ArrowUpRight aria-hidden="true" /></Link>
         </div>
-        <div className="account-season-visual" aria-hidden="true"><span className="account-season-orbit" /><img className="account-season-driver" src={`/assets/drivers/2026/full-body/front/${leader.code.toLowerCase()}.png`} alt="" /><img className="account-season-team" src={`/assets/teams/logos/2026/white-svg/${leader.team}.svg`} alt="" /></div>
+        <div className="account-season-visual" aria-hidden="true"><span className="account-season-orbit" /><img className="account-season-driver" src={`/assets/drivers/2026/full-body/front/${leader.code.toLowerCase()}.webp`} alt="" /><img className="account-season-team" src={`/assets/teams/logos/2026/white-svg/${leader.team}.svg`} alt="" /></div>
       </section>
     </div>
 

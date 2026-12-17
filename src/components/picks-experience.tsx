@@ -1,19 +1,25 @@
 import { Link } from "@tanstack/react-router";
 import type { Session } from "@supabase/supabase-js";
+import { useQuery } from "@tanstack/react-query";
 import { Calendar, DashFlag, FastArrowRight, Timer } from "iconoir-react/regular";
-import { useEffect, useMemo, useState, type CSSProperties } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { PicksShell } from "@/components/picks-shell";
 import { SiteShell } from "@/components/site-shell";
 import { team } from "@/data/teams";
 import { supabase } from "@/integrations/supabase/client";
 import { fmtDateTime } from "@/lib/format";
-import { getPicksBoard, type PickChallenge, type PickEntrant } from "@/lib/f1.functions";
+import {
+  getPickLeaderboard,
+  getPicksBoard,
+  type PickChallenge,
+  type PickEntrant,
+} from "@/lib/f1.functions";
+import { loadCards, saveCard, type Card, type Cards } from "@/lib/picks-sync";
 
 type Board = Awaited<ReturnType<typeof getPicksBoard>>;
 type Group = "Race" | "Qualifying" | "Sprint" | "Positions" | "Speed";
 type Slot = { id: string; group: Group; label: string; compact: string };
-type Card = Record<string, string>;
-type Cards = Record<string, Card>;
+type SaveState = "idle" | "saving" | "saved" | "device-only";
 
 const storageKey = (id: string) => `f1ix.picks.v1.${id}`;
 const groups: Group[] = ["Race", "Qualifying", "Sprint", "Positions", "Speed"];
@@ -23,16 +29,16 @@ function slotsFor(challenge: PickChallenge): Slot[] {
     { id: "r1", group: "Race", label: "Race winner", compact: "P1" },
     { id: "r2", group: "Race", label: "Second place", compact: "P2" },
     { id: "r3", group: "Race", label: "Third place", compact: "P3" },
-    { id: "q1", group: "Qualifying", label: "Pole position", compact: "P1" },
-    { id: "q2", group: "Qualifying", label: "Qualifying second", compact: "P2" },
-    { id: "q3", group: "Qualifying", label: "Qualifying third", compact: "P3" },
+    { id: "q1", group: "Qualifying", label: "Pole position", compact: "Q1" },
+    { id: "q2", group: "Qualifying", label: "Qualifying second", compact: "Q2" },
+    { id: "q3", group: "Qualifying", label: "Qualifying third", compact: "Q3" },
     ...(challenge.hasSprint
       ? [
           { id: "sq1", group: "Sprint" as const, label: "Sprint pole", compact: "Pole" },
           { id: "s1", group: "Sprint" as const, label: "Sprint winner", compact: "Winner" },
         ]
       : []),
-    ...challenge.randomPositions.map((position) => ({
+    ...[...challenge.randomPositions].sort((a, b) => a - b).map((position) => ({
       id: `random-${position}`,
       group: "Positions" as const,
       label: `P${position} finisher`,
@@ -93,6 +99,14 @@ export function PicksExperience({ data }: { data: Board }) {
   const [authReady, setAuthReady] = useState(false);
   const [cards, setCards] = useState<Cards>({});
   const [hydrated, setHydrated] = useState(false);
+  const [saveState, setSaveState] = useState<SaveState>("idle");
+  // Writes run one after another so an older card can never overwrite a newer one.
+  const saveQueue = useRef(Promise.resolve());
+  const leaderboard = useQuery({
+    queryKey: ["pick-leaderboard"],
+    queryFn: () => getPickLeaderboard(),
+    staleTime: 5 * 60_000,
+  });
   const [raceId, setRaceId] = useState(data.activeRaceId ?? "");
   const [slotId, setSlotId] = useState("r1");
   const [filter, setFilter] = useState<"all" | "top">("all");
@@ -117,22 +131,53 @@ export function PicksExperience({ data }: { data: Board }) {
     return () => auth.subscription.unsubscribe();
   }, []);
 
+  const userId = session?.user.id;
+
   useEffect(() => {
     if (!authReady) return;
+    let cancelled = false;
+    let local: Cards = {};
     try {
-      const raw = session?.user ? localStorage.getItem(storageKey(session.user.id)) : null;
-      setCards(raw ? (JSON.parse(raw) as Cards) : {});
+      const raw = userId ? localStorage.getItem(storageKey(userId)) : null;
+      local = raw ? (JSON.parse(raw) as Cards) : {};
     } catch {
-      setCards({});
+      local = {};
     }
-    setHydrated(true);
-  }, [authReady, session?.user]);
+    setCards(local);
+    setSaveState("idle");
+    if (!userId) {
+      setHydrated(true);
+      return;
+    }
+    setHydrated(false);
+    void loadCards(userId, data.challenges)
+      .then(async (remote) => {
+        if (cancelled) return;
+        // The account copy wins; unlocked cards that only exist here are uploaded.
+        setCards({ ...local, ...remote });
+        const pending = data.challenges.filter(
+          (entry) =>
+            !remote[entry.raceId] && local[entry.raceId] && !entry.results &&
+            !(entry.lockAtISO && Date.now() >= Date.parse(entry.lockAtISO)),
+        );
+        for (const entry of pending) await saveCard(userId, entry, local[entry.raceId]!);
+      })
+      .catch(() => {
+        if (!cancelled) setSaveState("device-only");
+      })
+      .finally(() => {
+        if (!cancelled) setHydrated(true);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [authReady, userId, data.challenges]);
 
   const challenge = data.challenges.find((entry) => entry.raceId === raceId)
     ?? data.challenges.find((entry) => entry.raceId === data.activeRaceId)
     ?? data.challenges.at(-1);
   const ledger = useMemo(() => data.challenges
-    .filter((entry) => entry.results && cards[entry.raceId])
+    .filter((entry) => entry.results && Object.keys(cards[entry.raceId] ?? {}).length > 0)
     .map((entry) => ({
       race: entry,
       points: slotsFor(entry).reduce((sum, slot) => sum + pointsFor(entry, slot.id, cards[entry.raceId]?.[slot.id]), 0),
@@ -147,17 +192,25 @@ export function PicksExperience({ data }: { data: Board }) {
   const filled = slots.filter((slot) => card[slot.id]).length;
   const locked = challenge.lockAtISO ? Date.now() >= Date.parse(challenge.lockAtISO) : false;
   const scored = Boolean(challenge.results);
-  const editable = Boolean(session?.user) && !locked && !scored;
+  const editable = Boolean(session?.user) && hydrated && !locked && !scored;
   const entrants = data.entrants.filter((driver) => driver.code.toUpperCase() !== "TSU" && !/tsunoda/i.test(driver.name));
   const selected = entrants.find((driver) => driver.driverId === card[active.id]);
-  const visibleDrivers = filter === "top" ? entrants.filter((driver) => driver.standingPosition <= 10) : entrants;
+  const selectableEntrants = entrants.filter((driver) => driver.driverId !== "ryo_hirakawa" && driver.driverId !== "ocon");
+  const visibleDrivers = filter === "top" ? selectableEntrants.filter((driver) => driver.standingPosition <= 10) : selectableEntrants;
   const racePoints = slots.reduce((sum, slot) => sum + pointsFor(challenge, slot.id, card[slot.id]), 0);
   const seasonPoints = ledger.reduce((sum, item) => sum + item.points, 0);
 
   function save(next: Cards) {
-    if (!session?.user) return;
+    if (!userId) return;
     setCards(next);
-    try { localStorage.setItem(storageKey(session.user.id), JSON.stringify(next)); } catch { /* storage unavailable */ }
+    try { localStorage.setItem(storageKey(userId), JSON.stringify(next)); } catch { /* storage unavailable */ }
+    const target = challenge!;
+    const nextCard = next[target.raceId] ?? {};
+    setSaveState("saving");
+    saveQueue.current = saveQueue.current
+      .then(() => saveCard(userId, target, nextCard))
+      .then(() => setSaveState("saved"))
+      .catch(() => setSaveState("device-only"));
   }
 
   function choose(driverId: string) {
@@ -170,9 +223,7 @@ export function PicksExperience({ data }: { data: Board }) {
 
   function clear() {
     if (!editable) return;
-    const next = { ...cards };
-    delete next[challenge!.raceId];
-    save(next);
+    save({ ...cards, [challenge!.raceId]: {} });
     setSlotId("r1");
   }
 
@@ -250,7 +301,7 @@ export function PicksExperience({ data }: { data: Board }) {
                 <button type="button" className={filter === "top" ? "is-active" : ""} onClick={() => setFilter("top")}>Top 10</button>
               </div>
             </div>
-            {!editable && <div className="picks-notice">{!hydrated ? "Loading picks…" : !session ? <><Link to="/account">Sign in</Link> to save your picks.</> : scored ? "This round is scored." : "Picks are locked."}</div>}
+            {!editable && <div className="picks-notice">{!hydrated ? "Loading picks…" : scored ? "This round is scored." : locked ? "Picks are locked." : <><Link to="/account">Sign in</Link> to save your picks.</>}</div>}
             <div className="picks-drivers">
               {visibleDrivers.map((driver) => {
                 const identity = team(driver.team);
@@ -284,11 +335,28 @@ export function PicksExperience({ data }: { data: Board }) {
               })}
             </div>
             <div className="picks-summary__bottom">
-              <span>{editable ? "Saved automatically" : scored ? "Final score" : locked ? "Locked" : "Sign in to play"}</span>
+              <span aria-live="polite">
+                {editable
+                  ? saveState === "saving" ? "Saving…"
+                    : saveState === "device-only" ? "Saved on this device only"
+                    : saveState === "saved" ? "Saved to your account"
+                    : "Saves automatically"
+                  : scored ? "Final score" : locked ? "Locked" : "Sign in to play"}
+              </span>
               {editable && filled > 0 && <button type="button" onClick={clear}>Clear</button>}
             </div>
           </aside>
         </div>
+
+        {Boolean(leaderboard.data?.length) && <section className="picks-results picks-board" aria-labelledby="picks-board-title">
+          <div className="picks-section-line"><h2 id="picks-board-title">Leaderboard</h2><span>{data.season}</span></div>
+          <ol>
+            {leaderboard.data!.map((entry, index) => <li key={`${entry.name}-${index}`}>
+              <span>{String(index + 1).padStart(2, "0")}</span><strong>{entry.name}</strong>
+              <small>{entry.races} {entry.races === 1 ? "race" : "races"}</small><em>{entry.points} pts</em>
+            </li>)}
+          </ol>
+        </section>}
 
         {ledger.length > 0 && <section className="picks-results">
           <div className="picks-section-line"><h2>Previous rounds</h2><span>{ledger.length}</span></div>

@@ -24,6 +24,7 @@ import { Route as AnalysisIndexRouteImport } from './routes/analysis.index'
 import { Route as AnalysisSlugRouteImport } from './routes/analysis.$slug'
 import { Route as ApiDataReleaseRouteImport } from './routes/api.data-release'
 import { Route as MethodDashboardRouteImport } from './routes/method_.dashboard'
+import { Route as ApiHealthSupabaseRouteImport } from './routes/api.health.supabase'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -100,6 +101,11 @@ const MethodDashboardRoute = MethodDashboardRouteImport.update({
   path: '/method/dashboard',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiHealthSupabaseRoute = ApiHealthSupabaseRouteImport.update({
+  id: '/api/health/supabase',
+  path: '/api/health/supabase',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -117,6 +123,7 @@ export interface FileRoutesByFullPath {
   '/api/data-release': typeof ApiDataReleaseRoute
   '/method/dashboard': typeof MethodDashboardRoute
   '/analysis/': typeof AnalysisIndexRoute
+  '/api/health/supabase': typeof ApiHealthSupabaseRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -134,6 +141,7 @@ export interface FileRoutesByTo {
   '/api/data-release': typeof ApiDataReleaseRoute
   '/method/dashboard': typeof MethodDashboardRoute
   '/analysis': typeof AnalysisIndexRoute
+  '/api/health/supabase': typeof ApiHealthSupabaseRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -152,6 +160,7 @@ export interface FileRoutesById {
   '/api/data-release': typeof ApiDataReleaseRoute
   '/method_/dashboard': typeof MethodDashboardRoute
   '/analysis/': typeof AnalysisIndexRoute
+  '/api/health/supabase': typeof ApiHealthSupabaseRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -171,6 +180,7 @@ export interface FileRouteTypes {
     | '/api/data-release'
     | '/method/dashboard'
     | '/analysis/'
+    | '/api/health/supabase'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -188,6 +198,7 @@ export interface FileRouteTypes {
     | '/api/data-release'
     | '/method/dashboard'
     | '/analysis'
+    | '/api/health/supabase'
   id:
     | '__root__'
     | '/'
@@ -205,6 +216,7 @@ export interface FileRouteTypes {
     | '/api/data-release'
     | '/method_/dashboard'
     | '/analysis/'
+    | '/api/health/supabase'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -223,6 +235,7 @@ export interface RootRouteChildren {
   ApiDataReleaseRoute: typeof ApiDataReleaseRoute
   MethodDashboardRoute: typeof MethodDashboardRoute
   AnalysisIndexRoute: typeof AnalysisIndexRoute
+  ApiHealthSupabaseRoute: typeof ApiHealthSupabaseRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -332,6 +345,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MethodDashboardRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/health/supabase': {
+      id: '/api/health/supabase'
+      path: '/api/health/supabase'
+      fullPath: '/api/health/supabase'
+      preLoaderRoute: typeof ApiHealthSupabaseRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -351,6 +371,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiDataReleaseRoute: ApiDataReleaseRoute,
   MethodDashboardRoute: MethodDashboardRoute,
   AnalysisIndexRoute: AnalysisIndexRoute,
+  ApiHealthSupabaseRoute: ApiHealthSupabaseRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

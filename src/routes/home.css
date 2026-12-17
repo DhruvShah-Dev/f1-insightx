@@ -224,7 +224,8 @@
 .hx-medal-name { display: flex; flex-direction: column; min-width: 0; position: relative; z-index: 2; }
 .hx-medal-name strong { font-size: clamp(15px, 1.7vw, 23px); font-weight: 800; letter-spacing: -.045em; line-height: 1.04; text-transform: uppercase; }
 .hx-medal-name small { margin-top: 5px; font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
-.hx-medal-portrait { position: absolute; z-index: 1; bottom: 0; right: 115px; width: 112px; height: 108px; object-fit: contain; object-position: bottom; filter: drop-shadow(0 0 8px rgba(16,24,32,.22)); }
+.hx-medal:has(.hx-medal-portrait) { grid-template-columns: 52px minmax(0, 1fr) auto auto; }
+.hx-medal-portrait { align-self: end; width: 96px; height: 108px; object-fit: contain; object-position: bottom; filter: drop-shadow(0 0 8px rgba(16,24,32,.22)); }
 .hx-medal-points { position: relative; z-index: 2; justify-self: end; padding-left: 14px; border-left: 1px solid rgba(16,24,32,.43); font: 800 clamp(20px, 2vw, 28px)/1 "Outfit", sans-serif; letter-spacing: -.05em; white-space: nowrap; }
 .hx-medal-points small { font-size: 11px; font-weight: 700; letter-spacing: 0; }
 .hx-medal-logo { grid-column: 2; grid-row: 1; width: 52px; height: 42px; object-fit: contain; filter: brightness(0); }
@@ -272,7 +273,6 @@
   .hx-testing { grid-template-columns: 1fr; gap: 25px; }
   .hx-testing-link { grid-column: auto; }
   .hx-podium-grid { grid-template-columns: 1fr; gap: 38px; }
-  .hx-medal-portrait { right: 115px; opacity: 1; }
   .hx-discover { grid-template-columns: 1fr; }
   .hx-discover-link { min-height: 75px; }
   .hx-discover-link + .hx-discover-link { border-left: 0; padding-left: 0; }
@@ -289,7 +289,8 @@
   .hx-medal { grid-template-columns: 39px minmax(0, 1fr) auto; gap: 9px; min-height: 95px; padding: 0 12px; }
   .hx-medal-rank { padding-right: 9px; font-size: 30px; }
   .hx-medal-name strong { font-size: 15px; }
-  .hx-medal-portrait { right: 70px; height: 87px; width: 85px; opacity: .38; }
+  .hx-medal:has(.hx-medal-portrait) { grid-template-columns: 39px minmax(0, 1fr) auto auto; }
+  .hx-medal-portrait { height: 87px; width: 58px; }
   .hx-medal-points { padding-left: 8px; font-size: 19px; }
   .hx-medal-points small { font-size: 9px; }
   .hx-medal-logo { width: 30px; height: 30px; }

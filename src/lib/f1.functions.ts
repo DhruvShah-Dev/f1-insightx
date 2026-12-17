@@ -5,6 +5,7 @@ import {
   fetchHeadToHead,
   fetchMethodDashboard,
   fetchMethodDashboardLiveCounts,
+  fetchPickLeaderboard,
   fetchPicksBoard,
   fetchLapTrace,
   fetchRaceReport,
@@ -242,6 +243,13 @@ export const getPicksBoard = createServerFn({ method: "GET" })
       () => fallbackPicksBoard(data.season ?? SEASON),
     ),
   );
+
+export const getPickLeaderboard = createServerFn({ method: "GET" }).handler(() =>
+  withFallback(
+    () => fetchPickLeaderboard(SEASON),
+    () => [],
+  ),
+);
 
 export const getMethodDashboard = createServerFn({ method: "GET" }).handler(() =>
   fetchMethodDashboard(),

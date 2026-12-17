@@ -376,7 +376,7 @@ function SignInScreen({
         <span className="account-login-year" aria-hidden="true">{String(seasonState.season).slice(-2)}</span>
         <img
           className="account-login-driver"
-          src={`/assets/drivers/2026/full-body/front/${featuredDriver?.code.toLowerCase() ?? "bot"}.png`}
+          src={`/assets/drivers/2026/full-body/front/${featuredDriver?.code.toLowerCase() ?? "bot"}.webp`}
           alt=""
           aria-hidden="true"
         />

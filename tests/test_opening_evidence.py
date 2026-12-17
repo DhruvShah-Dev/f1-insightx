@@ -14,7 +14,9 @@ def test_opening_view_covers_sprint_and_sparse_races_without_filling_gaps():
         rows = list(csv.DictReader(handle))
     by_race = {race: [row for row in rows if row["race_analysis_id"] == race]
                for race in {row["race_analysis_id"] for row in rows}}
-    assert len(by_race) == 20
+    with (DATA / "race_analysis" / "race_analysis_index.csv").open(encoding="utf-8", newline="") as handle:
+        indexed = {row["race_analysis_id"] for row in csv.DictReader(handle)}
+    assert set(by_race) == indexed
     assert by_race["2026-02-shanghai"]  # sprint weekend, Grand Prix race feed
     assert len({row["driver"] for row in by_race["2026-16-sepang"]}) < 22  # sparse provider coverage stays sparse
 

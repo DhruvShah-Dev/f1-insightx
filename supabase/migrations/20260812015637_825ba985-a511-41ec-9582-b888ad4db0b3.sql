@@ -1,4 +1,5 @@
-create or replace view public.v_driver_season_telemetry as
+drop view if exists public.v_driver_season_telemetry;
+create view public.v_driver_season_telemetry as
 with idx as (
   select race_analysis_id, season::int as season, round::int as round from public.race_analysis_index
 ),

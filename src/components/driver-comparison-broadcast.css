@@ -201,3 +201,8 @@
 .bc-sectors th, .bc-sectors td { padding: 10px 6px; border-bottom: 1px solid var(--bc-line); text-align: left; vertical-align: top; }
 .bc-sectors tbody th { font-size: 12px; }
 .bc-sectors td strong, .bc-sectors td small { display: block; }
+
+@media (max-width: 600px) {
+  .bc-running-order svg { overflow: visible; }
+  .bc-running-order svg text { font-size: 17px; }
+}
