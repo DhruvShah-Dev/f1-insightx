@@ -124,7 +124,7 @@ export function buildDominance({
       row?.lapTimeS != null && base != null ? Number((row.lapTimeS - base).toFixed(3)) : null;
     let cause: string | null = null;
     if (spike != null && spike > 1.2) {
-      if (pit) cause = `Pit stop L${lap}${pit.lossS != null ? ` · ${pit.lossS.toFixed(1)}s stationary+lane` : ""}`;
+      if (pit) cause = `Pit stop L${lap}${pit.lossS != null ? ` · est. ${pit.lossS.toFixed(1)}s lost` : ""}`;
       else if (outLap) cause = "Out lap on new tyres";
       else if (neutral) cause = titleCase(neutral) || "Neutralised";
       else if (label && /traffic/i.test(label))

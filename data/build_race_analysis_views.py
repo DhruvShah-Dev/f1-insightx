@@ -373,6 +373,42 @@ def pit_laps_by_driver(stint_rows: list[dict[str, Any]]) -> dict[str, list[int]]
     return result
 
 
+def estimate_pit_losses(laps: pd.DataFrame, pit_laps: dict[str, list[int]]) -> dict[tuple[str, int], float]:
+    """Time lost on the in-lap and out-lap against the field on those same laps.
+
+    Comparing lap by lap keeps safety-car running out of the estimate, and each
+    driver's usual gap to the field is removed. Stops without both laps, or
+    under a red flag, get no estimate.
+    """
+    timed = laps.dropna(subset=["lap_number", "lap_time_s"])
+    if timed.empty:
+        return {}
+    affected = {(driver, lap) for driver, stops in pit_laps.items() for stop in stops for lap in (stop, stop + 1)}
+    in_pit_cycle = pd.Series(
+        [(driver, int(lap)) in affected for driver, lap in zip(timed["driver"], timed["lap_number"])], index=timed.index
+    )
+    running = timed[~in_pit_cycle]
+    reference = running.groupby("lap_number")["lap_time_s"].median()
+    if reference.empty:
+        return {}
+    red_flag_limit = 2 * reference.median()
+    gaps = running["lap_time_s"] - running["lap_number"].map(reference)
+    pace_offset = gaps.groupby(running["driver"]).median()
+    times = {(driver, int(lap)): value for driver, lap, value in zip(timed["driver"], timed["lap_number"], timed["lap_time_s"])}
+    losses: dict[tuple[str, int], float] = {}
+    for driver, stops in pit_laps.items():
+        for stop in stops:
+            cycle = (stop, stop + 1)
+            if any((driver, lap) not in times or lap not in reference.index for lap in cycle):
+                continue
+            if any(max(times[(driver, lap)], reference[lap]) > red_flag_limit for lap in cycle):
+                continue
+            loss = sum(times[(driver, lap)] - reference[lap] - pace_offset.get(driver, 0.0) for lap in cycle)
+            if loss > 0:
+                losses[(driver, stop)] = float(loss)
+    return losses
+
+
 def build_pit_strategy(race_id: str, race_laps: pd.DataFrame, stint_rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
     rows: list[dict[str, Any]] = []
     frame = pd.DataFrame(stint_rows)
@@ -382,11 +418,10 @@ def build_pit_strategy(race_id: str, race_laps: pd.DataFrame, stint_rows: list[d
     laps["lap_number"] = pd.to_numeric(laps["lap_number"], errors="coerce")
     laps["position"] = pd.to_numeric(laps["position"], errors="coerce")
     laps["lap_time_s"] = pd.to_numeric(laps["lap_time_s"], errors="coerce")
+    losses = estimate_pit_losses(laps, pit_laps_by_driver(stint_rows))
     for driver, group in frame.groupby("driver", sort=True):
         ordered = group.sort_values("stint_number")
         driver_laps = laps[laps["driver"] == driver].sort_values("lap_number")
-        valid_driver_times = driver_laps["lap_time_s"].dropna()
-        median_lap = to_num(valid_driver_times.median()) if not valid_driver_times.empty else None
         for idx in range(1, len(ordered)):
             previous = ordered.iloc[idx - 1]
             current = ordered.iloc[idx]
@@ -396,13 +431,7 @@ def build_pit_strategy(race_id: str, race_laps: pd.DataFrame, stint_rows: list[d
             position_before = to_int(before["position"].iloc[0]) if not before.empty else None
             position_after = to_int(after["position"].iloc[0]) if not after.empty else None
             net_change = (position_before - position_after) if position_before is not None and position_after is not None else None
-            pit_lap_time = to_num(before["lap_time_s"].iloc[0]) if not before.empty else None
-            out_lap_time = to_num(after["lap_time_s"].iloc[0]) if not after.empty else None
-            pit_loss = None
-            traffic_proxy = None
-            if median_lap is not None and pit_lap_time is not None and out_lap_time is not None:
-                pit_loss = max(0.0, pit_lap_time + out_lap_time - (2 * median_lap))
-                traffic_proxy = max(0.0, out_lap_time - median_lap)
+            pit_loss = losses.get((safe_text(driver), pit_lap))
             if net_change is None:
                 label = "pit-cycle unknown"
                 effect = "Pit-cycle effect is unavailable."
@@ -431,7 +460,7 @@ def build_pit_strategy(race_id: str, race_laps: pd.DataFrame, stint_rows: list[d
                     "estimated_pit_loss_s": round(pit_loss, 3) if pit_loss is not None else "",
                     "undercut_overcut_label": label,
                     "rejoin_risk": "high" if position_after and position_after > 10 else "medium" if position_after and position_after > 5 else "low",
-                    "traffic_penalty_proxy_s": round(traffic_proxy, 3) if traffic_proxy is not None else "",
+                    "traffic_penalty_proxy_s": "",  # lap times alone cannot separate traffic from the stop
                     "strategy_effect": effect,
                     "confidence": clamp01(0.62 if net_change is not None else 0.38),
                     "weakest_assumption": "Pit-cycle position is a lap-position proxy; no gap feed is available.",

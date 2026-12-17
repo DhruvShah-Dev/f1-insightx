@@ -1,11 +1,9 @@
 import { useMemo, useState, type KeyboardEvent, type PointerEvent } from "react";
 import { RotateCcw } from "lucide-react";
 import { buildDominance } from "@/components/dominance";
-import { CornerMap } from "@/components/corner-profile";
 import type { getHeadToHead, TrackPath } from "@/lib/f1.functions";
 import { fmtLapS, fmtNum, titleCase } from "@/lib/format";
 import {
-  approximateSegmentRange,
   buildGearDiffPoints,
   buildSpeedDominanceZones,
   type ComparisonView,
@@ -13,7 +11,6 @@ import {
   type SpeedDominanceZone,
   type TelemetryComparison,
   type TelemetryPoint,
-  type TelemetrySegment,
 } from "@/lib/telemetry-comparison";
 import "./driver-comparison-broadcast.css";
 
@@ -27,11 +24,9 @@ type BroadcastProps = {
   codeB: string;
   colorA: string;
   colorB: string;
-  segment: string | null;
   lap: number | null;
   point: number | null;
   range: [number, number];
-  onSegmentChange: (segment: string | null) => void;
   onLapChange: (lap: number | null) => void;
   onPointChange: (point: number | null) => void;
   onRangeChange: (range: [number, number]) => void;
@@ -67,6 +62,14 @@ function ViewHeading({ eyebrow, title, detail }: { eyebrow: string; title: strin
       <span>{detail}</span>
     </header>
   );
+}
+
+function LapNote({ telemetry, codeA, codeB }: { telemetry: TelemetryComparison | null; codeA: string; codeB: string }) {
+  const laps = [codeA, codeB].map((code, side) => {
+    const trace = telemetry?.traces[side];
+    return [`${code} ${trace?.lapNumber == null ? "lap n/a" : `L${trace.lapNumber}`}`, titleCase(trace?.compound)].filter(Boolean).join(" · ");
+  });
+  return <p className="bc-method-note">Fastest clean lap of the session: {laps.join("  vs  ")}</p>;
 }
 
 function RangeControl({ range, onChange }: { range: [number, number]; onChange: (range: [number, number]) => void }) {
@@ -153,7 +156,7 @@ function GearDiffView(props: BroadcastProps) {
   const { telemetry, codeA, codeB, colorA, colorB, point, range, onPointChange, onRangeChange } = props;
   const rows = useMemo(() => buildGearDiffPoints(telemetry?.traces[0] ?? null, telemetry?.traces[1] ?? null), [telemetry]);
   const [hover, setHover] = useState<number | null>(null);
-  if (!telemetry || !rows.length) return <EmptyEvidence title="Gear comparison unavailable" detail="Both representative telemetry traces need a recorded gear channel." />;
+  if (!telemetry || !rows.length) return <EmptyEvidence title="Gear comparison unavailable" detail="Both fastest-lap telemetry traces need a recorded gear channel." />;
   const active = Math.max(0, Math.min(rows.length - 1, point ?? hover ?? Math.floor(rows.length / 2)));
   const selected = rows[active]!;
   const maxAbs = Math.ceil(Math.max(2, ...rows.map((row) => Math.abs(row.diff ?? 0))));
@@ -163,6 +166,7 @@ function GearDiffView(props: BroadcastProps) {
   return (
     <section className="bc-view bc-enter">
       <ViewHeading eyebrow={`${telemetry.session.code} · transmission`} title="Gear difference" detail={`${codeA} gear minus ${codeB} gear · zero means the same selected gear`} />
+      <LapNote telemetry={telemetry} codeA={codeA} codeB={codeB} />
       <div className="bc-chart-scroll">
         <svg viewBox="0 0 1000 410" className="bc-main-chart" role="group" aria-label="Gear difference over lap distance">
           <title>Selected gear difference over normalized lap distance</title>
@@ -225,33 +229,26 @@ function speedDeltaPath(pointsA: TelemetryPoint[], pointsB: TelemetryPoint[], ra
 }
 
 function StraightSpeedView(props: BroadcastProps) {
-  const { telemetry, codeA, codeB, colorA, colorB, point, range, segment, onPointChange, onRangeChange, onSegmentChange } = props;
+  const { telemetry, codeA, codeB, colorA, colorB, point, range, onPointChange, onRangeChange } = props;
   const [hover, setHover] = useState<number | null>(null);
   const traceA = telemetry?.traces[0] ?? null;
   const traceB = telemetry?.traces[1] ?? null;
   const zones = useMemo(() => buildSpeedDominanceZones(traceA, traceB), [traceA, traceB]);
-  if (!telemetry || !traceA || !traceB || !zones.length) return <EmptyEvidence title="Straight-line comparison unavailable" detail="Both representative speed traces are required for this view." />;
+  if (!telemetry || !traceA || !traceB || !zones.length) return <EmptyEvidence title="Speed comparison unavailable" detail="Both fastest-lap speed traces are required for this view." />;
   const active = Math.max(0, Math.min(zones.length - 1, point ?? hover ?? Math.floor(zones.length / 2)));
   const zone = zones[active]!;
   const a = pointAt(traceA, active);
   const b = pointAt(traceB, active);
   const maxAbs = Math.max(5, ...zones.map((item) => Math.abs(item.deltaKph ?? 0)));
   const x = 60 + ((zone.midpoint - range[0]) / Math.max(0.001, range[1] - range[0])) * 880;
-  const selectedStraight = telemetry.straights.find((row) => row.segmentId === segment) ?? telemetry.straights[0] ?? null;
   const distance = Math.max(traceA.distanceM ?? 0, traceB.distanceM ?? 0);
   return (
     <section className="bc-view bc-enter">
-      <ViewHeading eyebrow={`${telemetry.session.code} · velocity`} title="Straight-line speed" detail={`${codeA} speed minus ${codeB} speed · shaded zones are approximate straights`} />
+      <ViewHeading eyebrow={`${telemetry.session.code} · velocity`} title="Speed difference" detail={`${codeA} speed minus ${codeB} speed · across the lap distance`} />
+      <LapNote telemetry={telemetry} codeA={codeA} codeB={codeB} />
       <div className="bc-chart-scroll">
         <svg viewBox="0 0 1000 350" className="bc-main-chart" role="group" aria-label="Speed difference over lap distance">
-          <title>Straight-line speed difference over lap distance</title>
-          {telemetry.straights.map((row, index) => {
-            const band = approximateSegmentRange(row.segmentId, index, telemetry.straights.length);
-            const start = Math.max(range[0], band.start);
-            const end = Math.min(range[1], band.end);
-            if (end <= start) return null;
-            return <rect key={row.segmentId} x={60 + ((start - range[0]) / (range[1] - range[0])) * 880} y="28" width={((end - start) / (range[1] - range[0])) * 880} height="270" className={row.segmentId === selectedStraight?.segmentId ? "bc-straight-band is-active" : "bc-straight-band"} />;
-          })}
+          <title>Speed difference over lap distance</title>
           {[-maxAbs, 0, maxAbs].map((tick) => {
             const y = 170 - (tick / maxAbs) * 115;
             return <g key={tick}><line x1="60" x2="940" y1={y} y2={y} className={tick === 0 ? "bc-zero" : "bc-grid"} /><text x="48" y={y + 4} textAnchor="end" className="bc-axis">{signed(tick, 0)}</text></g>;
@@ -268,77 +265,11 @@ function StraightSpeedView(props: BroadcastProps) {
       </div>
       <div className="bc-inspector" aria-live="polite">
         <div className="bc-focus-value"><span>Distance</span><strong>{distance ? `${fmtNum(zone.midpoint * distance, 0)} m` : `${fmtNum(zone.midpoint * 100, 1)}%`}</strong><small>{zone.leader === "neutral" ? "Within 1 km/h neutral threshold" : `${zone.leader === "a" ? codeA : codeB} quicker here`}</small></div>
-        <DriverValue code={codeA} color={colorA} value={`${fmtNum(a?.speed, 1)} km/h`} detail={`${gear(a?.gear)} · DRS ${a?.drs ? "open" : "closed"}`} />
-        <DriverValue code={codeB} color={colorB} value={`${fmtNum(b?.speed, 1)} km/h`} detail={`${gear(b?.gear)} · DRS ${b?.drs ? "open" : "closed"}`} />
-        <div className="bc-delta-value"><span>Speed delta</span><strong>{signed(zone.deltaKph, 1, " km/h")}</strong><small>Representative-lap sample</small></div>
+        <DriverValue code={codeA} color={colorA} value={`${fmtNum(a?.speed, 1)} km/h`} detail={gear(a?.gear)} />
+        <DriverValue code={codeB} color={colorB} value={`${fmtNum(b?.speed, 1)} km/h`} detail={gear(b?.gear)} />
+        <div className="bc-delta-value"><span>Speed delta</span><strong>{signed(zone.deltaKph, 1, " km/h")}</strong><small>Fastest-lap sample</small></div>
       </div>
       <RangeControl range={range} onChange={onRangeChange} />
-      {telemetry.straights.length ? <div className="bc-zone-list" aria-label="Approximate straight comparisons">{telemetry.straights.map((row) => <button key={row.segmentId} type="button" aria-pressed={selectedStraight?.segmentId === row.segmentId} onClick={() => onSegmentChange(row.segmentId)}><span>{row.label}</span><strong>{signed(row.terminalSpeedDeltaKph, 1, " km/h")}</strong><small>terminal · entry {signed(row.entrySpeedDeltaKph, 1)} · accel {signed(row.accelerationDelta, 2)} · DRS use {signed(row.drsActiveDeltaPct, 1, "%")}</small></button>)}</div> : null}
-      <p className="bc-method-note">Straight zones are approximate telemetry-derived regions. DRS state is shown as context, not as a causal attribution.</p>
-    </section>
-  );
-}
-
-function cornerNumber(row: TelemetrySegment) {
-  const match = `${row.label} ${row.segmentId}`.match(/(\d+)/);
-  return match ? Number(match[1]) : null;
-}
-
-function CornerAnalysisView(props: BroadcastProps) {
-  const { telemetry, h2h, codeA, codeB, colorA, colorB, segment, onSegmentChange } = props;
-  if (!telemetry?.segments.length) return <EmptyEvidence title="Corner analysis unavailable" detail="No prepared corner comparison rows exist for this driver pair and session." />;
-  const selected = telemetry.segments.find((row) => row.segmentId === segment) ?? telemetry.segments[0]!;
-  const highlight = cornerNumber(selected);
-  return (
-    <section className="bc-view bc-enter">
-      <ViewHeading eyebrow={`${telemetry.session.code} · corner phase`} title="Corner analysis" detail="Select a telemetry-derived corner zone to compare braking, minimum speed and traction" />
-      <div className="bc-corner-layout">
-        <div className="bc-circuit-panel"><CornerMap path={h2h.trackPath} className="bc-circuit-map" highlightCorner={highlight} /><p>Approximate corner alignment · not official circuit boundaries</p></div>
-        <div className="bc-corner-detail">
-          <div className="bc-corner-title"><div><span>Selected zone</span><h3>{selected.label}</h3></div><strong style={{ color: selected.fasterDriver === codeB ? colorB : colorA }}>{selected.fasterDriver ?? "EVEN"}</strong></div>
-          <div className="bc-phase-table">
-            {[
-              ["Entry", selected.entrySpeedA, selected.entrySpeedB, selected.entryDeltaKph, selected.entryGearA, selected.entryGearB],
-              ["Apex", selected.apexSpeedA, selected.apexSpeedB, selected.apexDeltaKph, selected.apexGearA, selected.apexGearB],
-              ["Exit", selected.exitSpeedA, selected.exitSpeedB, selected.exitDeltaKph, selected.exitGearA, selected.exitGearB],
-            ].map(([label, a, b, delta, ga, gb]) => <div key={String(label)}><span>{label}</span><strong style={{ color: colorA }}>{fmtNum(a as number | null, 1)} <small>{gear(ga as number | null)}</small></strong><i>{signed(delta as number | null, 1)}</i><strong style={{ color: colorB }}>{fmtNum(b as number | null, 1)} <small>{gear(gb as number | null)}</small></strong></div>)}
-          </div>
-          <div className="bc-engineering-readout">
-            <div><span>Brake point</span><strong>{signed(selected.brakingStartDeltaM, 1, " m")}</strong></div>
-            <div><span>Brake duration</span><strong>{signed(selected.brakingDurationDeltaS, 2, " s")}</strong></div>
-            <div><span>Throttle pickup</span><strong>{signed(selected.throttlePickupDeltaM, 1, " m")}</strong></div>
-            <div><span>Traction delta</span><strong>{signed(selected.tractionDelta, 2)}</strong></div>
-          </div>
-          <p className="bc-confidence">Confidence {selected.confidence == null ? "—" : `${fmtNum(selected.confidence * 100, 0)}%`} · positive deltas favor {codeA}</p>
-        </div>
-      </div>
-      <div className="bc-corner-rail" aria-label="Corner zones">{telemetry.segments.map((row) => <button key={row.segmentId} type="button" aria-pressed={row.segmentId === selected.segmentId} onClick={() => onSegmentChange(row.segmentId)}><span>{row.label}</span><small>{row.fasterDriver ?? "even"}</small></button>)}</div>
-    </section>
-  );
-}
-
-function Dumbbell({ a, b, colorA, colorB, min, max }: { a: number | null; b: number | null; colorA: string; colorB: string; min: number; max: number }) {
-  if (a == null || b == null) return <span className="bc-no-value">No paired value</span>;
-  const pct = (value: number) => ((value - min) / Math.max(1, max - min)) * 100;
-  return <div className="bc-dumbbell"><span className="bc-dumbbell-line" style={{ left: `${Math.min(pct(a), pct(b))}%`, width: `${Math.abs(pct(a) - pct(b))}%` }} /><span className="bc-dumbbell-dot" style={{ left: `${pct(a)}%`, background: colorA }} /><span className="bc-dumbbell-dot" style={{ left: `${pct(b)}%`, background: colorB }} /></div>;
-}
-
-function EntryExitView(props: BroadcastProps) {
-  const { telemetry, codeA, codeB, colorA, colorB, segment, onSegmentChange } = props;
-  if (!telemetry?.segments.length) return <EmptyEvidence title="Entry and exit speeds unavailable" detail="Paired absolute corner speeds were not prepared for this session." />;
-  const values = telemetry.segments.flatMap((row) => [row.entrySpeedA, row.entrySpeedB, row.exitSpeedA, row.exitSpeedB]).filter((value): value is number => value != null);
-  const min = Math.floor(Math.min(...values, 0) / 10) * 10;
-  const max = Math.ceil(Math.max(...values, 1) / 10) * 10;
-  const selected = telemetry.segments.find((row) => row.segmentId === segment) ?? telemetry.segments[0]!;
-  return (
-    <section className="bc-view bc-enter">
-      <ViewHeading eyebrow={`${telemetry.session.code} · corner velocity`} title="Entry / exit speed" detail="Shared scale across every corner · exact values remain visible beside each mark" />
-      <div className="bc-dumbbell-legend"><span style={{ color: colorA }}>● {codeA}</span><span style={{ color: colorB }}>● {codeB}</span><small>{min}–{max} km/h shared scale</small></div>
-      <div className="bc-entry-grid">
-        <div className="bc-entry-head"><span>Corner</span><span>Entry</span><span>Exit</span></div>
-        {telemetry.segments.map((row) => <button key={row.segmentId} type="button" aria-pressed={selected.segmentId === row.segmentId} onClick={() => onSegmentChange(row.segmentId)}><span className="bc-entry-name">{row.label}</span><span className="bc-dumbbell-cell"><Dumbbell a={row.entrySpeedA} b={row.entrySpeedB} colorA={colorA} colorB={colorB} min={min} max={max} /><small>{fmtNum(row.entrySpeedA, 1)} / {fmtNum(row.entrySpeedB, 1)} · {signed(row.entryDeltaKph, 1)}</small></span><span className="bc-dumbbell-cell"><Dumbbell a={row.exitSpeedA} b={row.exitSpeedB} colorA={colorA} colorB={colorB} min={min} max={max} /><small>{fmtNum(row.exitSpeedA, 1)} / {fmtNum(row.exitSpeedB, 1)} · {signed(row.exitDeltaKph, 1)}</small></span></button>)}
-      </div>
-      <div className="bc-inspector bc-inspector-compact"><div className="bc-focus-value"><span>Selected corner</span><strong>{selected.label}</strong><small>Positive delta favors {codeA}</small></div><DriverValue code={codeA} color={colorA} value={`${fmtNum(selected.entrySpeedA, 1)} → ${fmtNum(selected.exitSpeedA, 1)}`} detail={`${gear(selected.entryGearA)} entry · ${gear(selected.exitGearA)} exit`} /><DriverValue code={codeB} color={colorB} value={`${fmtNum(selected.entrySpeedB, 1)} → ${fmtNum(selected.exitSpeedB, 1)}`} detail={`${gear(selected.entryGearB)} entry · ${gear(selected.exitGearB)} exit`} /></div>
     </section>
   );
 }
@@ -351,19 +282,25 @@ function PitStopsView(props: BroadcastProps) {
     { code: codeB, color: colorB, pits: h2h.pits[1] ?? [], stints: h2h.stints[1] ?? [] },
   ];
   const selectedStops = sides.flatMap((side) => side.pits.filter((pit) => pit.lap === lap).map((pit) => ({ ...pit, code: side.code, color: side.color })));
-  const sum = (rows: (number | null)[]) => { const values = rows.filter((value): value is number => value != null); return values.length ? values.reduce((a, b) => a + b, 0) : null; };
+  const lossText = (value: number | null) => (value == null ? "no loss estimate" : `est. ${fmtNum(value, 1)}s lost`);
+  const totalLoss = (pits: H2H["pits"][number]) => {
+    const known = pits.flatMap((pit) => (pit.lossS == null ? [] : [pit.lossS]));
+    if (!known.length) return "No pit-loss estimate";
+    const covered = known.length < pits.length ? ` (${known.length} of ${pits.length} stops)` : "";
+    return `Est. ${fmtNum(known.reduce((total, value) => total + value, 0), 1)}s lost${covered}`;
+  };
   if (!h2h.pits[0]?.length && !h2h.pits[1]?.length) return <EmptyEvidence title="No recorded pit stops" detail="This race has no stored pit-stop events for the selected drivers." />;
   return (
     <section className="bc-view bc-enter">
-      <ViewHeading eyebrow="Race · strategy execution" title="Pit stops" detail="Stint sequence, lane loss and position swing on a shared race-lap axis" />
+      <ViewHeading eyebrow="Race · strategy execution" title="Pit stops" detail="Stint and stop sequence on a shared race-lap axis" />
       <div className="bc-pit-timeline">
         <div className="bc-lap-axis"><span>L1</span><span>L{Math.round(maxLap / 2)}</span><span>L{maxLap}</span></div>
         {sides.map((side) => <div className="bc-pit-lane" key={side.code}><strong style={{ color: side.color }}>{side.code}</strong><div className="bc-stint-track">{side.stints.map((stint) => { const startLap = stint.startLap ?? 1; const endLap = stint.endLap ?? startLap; return <span key={stint.stint} className={`bc-compound bc-${String(stint.compound ?? "unknown").toLowerCase()}`} style={{ left: `${((startLap - 1) / maxLap) * 100}%`, width: `${((endLap - startLap + 1) / maxLap) * 100}%` }}><i>{titleCase(stint.compound)?.slice(0, 1) || "?"}</i></span>; })}{side.pits.map((pit) => <button key={`${pit.stop}-${pit.lap}`} type="button" style={{ left: `${(((pit.lap ?? 1) - 1) / maxLap) * 100}%`, borderColor: side.color }} aria-label={`${side.code} pit stop on lap ${pit.lap}`} aria-pressed={lap === pit.lap} onClick={() => onLapChange(pit.lap ?? null)}><span>L{pit.lap ?? "—"}</span></button>)}</div></div>)}
       </div>
-      <div className="bc-pit-summary">{sides.map((side) => <div key={side.code}><span style={{ color: side.color }}>{side.code}</span><strong>{side.pits.length} stop{side.pits.length === 1 ? "" : "s"}</strong><small>Total modelled loss {fmtNum(sum(side.pits.map((pit) => pit.lossS)), 2)}s · net positions {signed(sum(side.pits.map((pit) => pit.net)), 0)}</small></div>)}</div>
-      <div className="bc-pit-ledger">{sides.flatMap((side) => side.pits.map((pit) => <button key={`${side.code}-${pit.stop}-${pit.lap}`} type="button" aria-pressed={lap === pit.lap} onClick={() => onLapChange(pit.lap ?? null)}><span style={{ color: side.color }}>{side.code} · STOP {pit.stop}</span><strong>L{pit.lap ?? "—"} · {[pit.from, pit.to].filter(Boolean).join(" → ") || "compound n/a"}</strong><small>{pit.lossS == null ? "Loss not modelled" : `${fmtNum(pit.lossS, 2)}s modelled loss`} · P{pit.posBefore ?? "?"} → P{pit.posAfter ?? "?"} · net {signed(pit.net, 0)}{pit.trafficPenaltyS != null ? ` · traffic proxy ${fmtNum(pit.trafficPenaltyS, 2)}s` : ""}</small></button>))}</div>
-      <div className="bc-inspector bc-inspector-compact"><div className="bc-focus-value"><span>Selected race lap</span><strong>{lap ? `L${lap}` : "Select a stop"}</strong><small>Race-only evidence</small></div>{selectedStops.length ? selectedStops.map((pit) => <DriverValue key={`${pit.code}-${pit.stop}`} code={pit.code} color={pit.color} value={`${fmtNum(pit.lossS, 2)} s`} detail={`${pit.from ?? "?"} → ${pit.to ?? "?"} · P${pit.posBefore ?? "?"} → P${pit.posAfter ?? "?"}`} />) : <div className="bc-delta-value"><span>Stop detail</span><strong>—</strong><small>Select a marker or ledger row</small></div>}</div>
-      <p className="bc-method-note">Pit-loss and traffic values are shown only where stored; traffic penalty remains a proxy.</p>
+      <div className="bc-pit-summary">{sides.map((side) => <div key={side.code}><span style={{ color: side.color }}>{side.code}</span><strong>{side.pits.length} stop{side.pits.length === 1 ? "" : "s"}</strong><small>{side.stints.map((stint) => titleCase(stint.compound) || "n/a").join(" → ")}</small><small>{totalLoss(side.pits)}</small></div>)}</div>
+      <div className="bc-pit-ledger">{sides.flatMap((side) => side.pits.map((pit) => <button key={`${side.code}-${pit.stop}-${pit.lap}`} type="button" aria-pressed={lap === pit.lap} onClick={() => onLapChange(pit.lap ?? null)}><span style={{ color: side.color }}>{side.code} · STOP {pit.stop}</span><strong>L{pit.lap ?? "—"} · {[pit.from, pit.to].filter(Boolean).join(" → ") || "compound n/a"}</strong><small>{lossText(pit.lossS)}{pit.posBefore != null && pit.posAfter != null ? ` · P${pit.posBefore} → P${pit.posAfter} · net ${signed(pit.net, 0)}` : ""}</small></button>))}</div>
+      <div className="bc-inspector bc-inspector-compact"><div className="bc-focus-value"><span>Selected race lap</span><strong>{lap ? `L${lap}` : "Select a stop"}</strong><small>Race-only evidence</small></div>{selectedStops.length ? selectedStops.map((pit) => <DriverValue key={`${pit.code}-${pit.stop}`} code={pit.code} color={pit.color} value={pit.lossS == null ? "—" : `${fmtNum(pit.lossS, 1)} s`} detail={[`Stop ${pit.stop}`, lossText(pit.lossS), `${pit.from ?? "?"} → ${pit.to ?? "?"}`, pit.posBefore != null && pit.posAfter != null ? `P${pit.posBefore} → P${pit.posAfter}` : null].filter(Boolean).join(" · ")} />) : <div className="bc-delta-value"><span>Stop detail</span><strong>—</strong><small>Select a marker or ledger row</small></div>}</div>
+      <p className="bc-method-note">Pit loss is estimated from the in-lap and out-lap against the field on the same laps. It is not an official pit-lane time.</p>
     </section>
   );
 }
@@ -382,7 +319,7 @@ function parseTrack(path: TrackPath | null) {
 function DominanceCircuit({ path, zones, colorA, colorB, selected, onSelect }: { path: TrackPath | null; zones: SpeedDominanceZone[]; colorA: string; colorB: string; selected: number | null; onSelect: (index: number) => void }) {
   const points = useMemo(() => parseTrack(path), [path]);
   if (!points.length || !zones.length) return <div className="bc-track-empty">Circuit dominance map unavailable</div>;
-  return <svg viewBox="0 0 100 100" className="bc-dominance-map" role="group" aria-label="Approximate track dominance by representative-lap speed"><title>Track dominance by telemetry distance</title><g transform={`rotate(${path?.rotation ?? 0} 50 50)`}>{points.slice(0, -1).map((point, index) => { const next = points[index + 1]!; const zoneIndex = Math.min(zones.length - 1, Math.floor((index / Math.max(1, points.length - 2)) * zones.length)); const zone = zones[zoneIndex]!; const color = zone.leader === "a" ? colorA : zone.leader === "b" ? colorB : "#596170"; return <line key={index} x1={point.x} y1={point.y} x2={next.x} y2={next.y} stroke={color} strokeWidth={selected === zoneIndex ? 5.2 : 3.4} strokeLinecap="round" tabIndex={0} role="button" aria-label={`Track sample ${zoneIndex + 1}, ${zone.leader === "neutral" ? "neutral" : `${zone.leader === "a" ? "driver one" : "driver two"} quicker`}`} onClick={() => onSelect(zoneIndex)} onKeyDown={(event) => { if (event.key === "Enter" || event.key === " ") onSelect(zoneIndex); }} />; })}</g></svg>;
+  return <svg viewBox="0 0 100 100" className="bc-dominance-map" role="group" aria-label="Approximate track dominance by fastest-lap speed"><title>Track dominance by telemetry distance</title><g transform={`rotate(${path?.rotation ?? 0} 50 50)`}>{points.slice(0, -1).map((point, index) => { const next = points[index + 1]!; const zoneIndex = Math.min(zones.length - 1, Math.floor((index / Math.max(1, points.length - 2)) * zones.length)); const zone = zones[zoneIndex]!; const color = zone.leader === "a" ? colorA : zone.leader === "b" ? colorB : "#596170"; return <line key={index} x1={point.x} y1={point.y} x2={next.x} y2={next.y} stroke={color} strokeWidth={selected === zoneIndex ? 5.2 : 3.4} strokeLinecap="round" tabIndex={0} role="button" aria-label={`Track sample ${zoneIndex + 1}, ${zone.leader === "neutral" ? "neutral" : `${zone.leader === "a" ? "driver one" : "driver two"} quicker`}`} onClick={() => onSelect(zoneIndex)} onKeyDown={(event) => { if (event.key === "Enter" || event.key === " ") onSelect(zoneIndex); }} />; })}</g></svg>;
 }
 
 function DominanceView(props: BroadcastProps) {
@@ -392,10 +329,11 @@ function DominanceView(props: BroadcastProps) {
   const selectedLap = laps.find((row) => row.lap === lap) ?? laps.find((row) => row.deltaS != null) ?? null;
   const selectedZone = zones[Math.max(0, Math.min(zones.length - 1, point ?? Math.floor(zones.length / 2)))] ?? null;
   const maxLapDelta = Math.max(0.5, ...laps.map((row) => Math.min(4, Math.abs(row.deltaS ?? 0))));
-  if (!zones.length && !laps.length) return <EmptyEvidence title="Dominance unavailable" detail="Neither paired representative traces nor paired race laps are stored for these drivers." />;
+  if (!zones.length && !laps.length) return <EmptyEvidence title="Dominance unavailable" detail="Neither paired fastest-lap traces nor paired race laps are stored for these drivers." />;
   return (
     <section className="bc-view bc-enter">
-      <ViewHeading eyebrow="Race · where and when" title="Dominance" detail="Track regions use representative speed telemetry · race bars compare each completed lap" />
+      <ViewHeading eyebrow="Race · where and when" title="Dominance" detail="Track regions compare fastest-lap speeds · race bars compare each completed lap" />
+      <LapNote telemetry={telemetry} codeA={codeA} codeB={codeB} />
       <div className="bc-dominance-layout">
         <div className="bc-track-dominance"><div className="bc-section-label"><span>Track dominance</span><small>1 km/h neutral threshold</small></div><DominanceCircuit path={h2h.trackPath} zones={zones} colorA={colorA} colorB={colorB} selected={point} onSelect={onPointChange} /><div className="bc-track-legend"><span style={{ color: colorA }}>{codeA} quicker</span><span>Neutral</span><span style={{ color: colorB }}>{codeB} quicker</span></div></div>
         <div className="bc-lap-dominance"><div className="bc-section-label"><span>Lap-by-lap dominance</span><small>Click a lap for context</small></div><div className="bc-lap-zero"><span style={{ color: colorA }}>{codeA}</span><i>0</i><span style={{ color: colorB }}>{codeB}</span></div><div className="bc-lap-bars" style={{ gridTemplateColumns: `repeat(${Math.max(1, laps.length)}, minmax(7px, 1fr))` }}>{laps.map((row) => { const height = Math.max(3, (Math.min(maxLapDelta, Math.abs(row.deltaS ?? 0)) / maxLapDelta) * 92); const aQuick = (row.deltaS ?? 0) < 0; return <button key={row.lap} type="button" aria-label={`Lap ${row.lap}, ${row.deltaS == null ? "no paired time" : `${Math.abs(row.deltaS).toFixed(3)} seconds`}`} aria-pressed={selectedLap?.lap === row.lap} onClick={() => onLapChange(row.lap)} className={row.neutral ? "is-neutral" : ""}><span style={{ height, background: row.deltaS == null ? "#596170" : aQuick ? colorA : colorB, ...(aQuick ? { bottom: "50%" } : { top: "50%" }) }} /><i>{row.a.pit || row.b.pit ? "P" : row.lap % 10 === 0 ? row.lap : ""}</i></button>; })}</div></div>
@@ -415,8 +353,6 @@ function DominanceView(props: BroadcastProps) {
 export function DriverComparisonBroadcast(props: BroadcastProps) {
   if (props.view === "gear") return <GearDiffView {...props} />;
   if (props.view === "straight") return <StraightSpeedView {...props} />;
-  if (props.view === "corners") return <CornerAnalysisView {...props} />;
   if (props.view === "pits") return <PitStopsView {...props} />;
-  if (props.view === "entry-exit") return <EntryExitView {...props} />;
   return <DominanceView {...props} />;
 }

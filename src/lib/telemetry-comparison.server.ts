@@ -77,6 +77,11 @@ const numberOrNull = (value: unknown) => {
   const number = value == null || value === "" ? null : Number(value);
   return number == null || !Number.isFinite(number) ? null : number;
 };
+// Traces are resampled by linear interpolation, which leaves fractional gears.
+const gearOrNull = (value: unknown) => {
+  const number = numberOrNull(value);
+  return number == null ? null : Math.round(number);
+};
 const textOrNull = (value: unknown) => (value == null || value === "" ? null : String(value));
 const code = (value: string) => value.trim().toUpperCase();
 
@@ -130,7 +135,7 @@ async function loadTraces(sessionId: string, driverA: string, driverB: string) {
         x: Math.max(0, Math.min(1, Number(point.x) || 0)),
         speed: numberOrNull(point.speed),
         rpm: numberOrNull(point.rpm),
-        gear: numberOrNull(point.gear),
+        gear: gearOrNull(point.gear),
         throttle: numberOrNull(point.throttle),
         brake: numberOrNull(point.brake),
         drs: numberOrNull(point.drs),

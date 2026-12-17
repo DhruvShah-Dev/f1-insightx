@@ -17,8 +17,7 @@ const searchSchema = z.object({
   a: z.string().optional(),
   b: z.string().optional(),
   session: z.enum(TELEMETRY_SESSIONS).optional(),
-  view: z.enum(COMPARISON_VIEWS).optional(),
-  segment: z.string().optional(),
+  view: z.enum(COMPARISON_VIEWS).optional().catch(undefined),
   lap: z.coerce.number().int().positive().optional(),
   point: z.coerce.number().int().min(0).max(95).optional(),
   range: z.string().regex(/^\d{1,3}-\d{1,3}$/).optional(),
@@ -33,7 +32,7 @@ export const Route = createFileRoute("/vs")({
   loader: ({ context }) => context.queryClient.ensureQueryData(indexQuery),
   head: () => pageSeo({
     title: "F1 Driver Comparison: Telemetry and Race Dominance | F1 InsightX",
-    description: "Compare Formula 1 drivers through gear choice, straight-line speed, corner phases, pit stops and lap-by-lap dominance.",
+    description: "Compare Formula 1 drivers through gear choice, speed traces, pit stops and lap-by-lap dominance.",
     path: "/vs",
   }),
   errorComponent: ({ error }) => <SiteShell fullWidth><p role="alert" className="text-sm text-destructive">Driver comparison unavailable: {error instanceof Error ? error.message : String(error)}</p></SiteShell>,
@@ -41,7 +40,6 @@ export const Route = createFileRoute("/vs")({
 });
 
 function legacyView(panel: string | undefined, channel: string | undefined): ComparisonView {
-  if (panel === "segments") return "corners";
   if (panel === "race") return "dominance";
   if (panel === "telemetry" && channel === "gear") return "gear";
   if (panel === "telemetry" && channel === "speed") return "straight";
@@ -63,7 +61,7 @@ function parseRange(value: string | undefined): [number, number] {
 type SearchPatch = {
   slug?: string | undefined; a?: string | undefined; b?: string | undefined;
   session?: TelemetrySessionCode | undefined; view?: ComparisonView | undefined;
-  segment?: string | undefined; lap?: number | undefined; point?: number | undefined;
+  lap?: number | undefined; point?: number | undefined;
   range?: string | undefined; panel?: undefined; channel?: undefined;
 };
 
@@ -124,10 +122,10 @@ function Vs() {
 
   const selectView = (view: ComparisonView) => {
     const nextRaceOnly = view === "pits" || view === "dominance";
-    setSearch({ view, session: nextRaceOnly ? "R" : requestedSession, segment: undefined, lap: undefined, point: undefined, range: undefined, panel: undefined, channel: undefined });
+    setSearch({ view, session: nextRaceOnly ? "R" : requestedSession, lap: undefined, point: undefined, range: undefined, panel: undefined, channel: undefined });
   };
   const selectSession = (session: TelemetrySessionCode) => {
-    setSearch({ session, view: raceOnly && session !== "R" ? "gear" : activeView, segment: undefined, lap: undefined, point: undefined, range: undefined, panel: undefined, channel: undefined });
+    setSearch({ session, view: raceOnly && session !== "R" ? "gear" : activeView, lap: undefined, point: undefined, range: undefined, panel: undefined, channel: undefined });
   };
 
   return (
@@ -136,13 +134,13 @@ function Vs() {
         <header className="vs-matchup">
           <div className="vs-matchup-meta"><span>Driver comparison · R{selectedWeekend?.round ?? "—"}</span><strong>{data?.name ?? selectedWeekend?.name ?? "Race weekend"}</strong><small>{data?.circuit ?? selectedWeekend?.circuit ?? "Circuit unavailable"}</small></div>
           <div className="vs-matchup-driver vs-matchup-driver-a">{codeA ? <img src={portrait(codeA)} alt="" onError={(event) => { event.currentTarget.style.display = "none"; }} /> : null}<div><span style={{ color: colors.colorA }}>{codeA}</span><strong>{entrantA?.name ?? codeA}</strong><small>{identityA.name}</small></div></div>
-          <button className="vs-swap" type="button" onClick={() => setSearch({ a: codeB, b: codeA, point: undefined, segment: undefined, lap: undefined })} aria-label="Swap drivers"><ArrowLeftRight size={18} /><span>Swap</span></button>
+          <button className="vs-swap" type="button" onClick={() => setSearch({ a: codeB, b: codeA, point: undefined, lap: undefined })} aria-label="Swap drivers"><ArrowLeftRight size={18} /><span>Swap</span></button>
           <div className="vs-matchup-driver vs-matchup-driver-b">{codeB ? <img src={portrait(codeB)} alt="" onError={(event) => { event.currentTarget.style.display = "none"; }} /> : null}<div><span style={{ color: colors.colorB }}>{codeB}</span><strong>{entrantB?.name ?? codeB}</strong><small>{identityB.name}</small></div></div>
         </header>
 
         <div className="vs-selector-row" role="group" aria-label="Comparison selection">
-          <label><span>Weekend</span><div><select value={selectedWeekend?.slug ?? ""} onChange={(event) => setSearch({ slug: event.target.value, a: undefined, b: undefined, point: undefined, segment: undefined, lap: undefined })}>{weekends.map((weekend) => <option key={weekend.slug} value={weekend.slug ?? ""}>R{weekend.round} · {weekend.name}{weekend.resultsOnly ? " · results" : ""}</option>)}</select><ChevronDown size={14} /></div></label>
-          {[{ key: "a" as const, label: "Driver 01", value: codeA, other: codeB }, { key: "b" as const, label: "Driver 02", value: codeB, other: codeA }].map((selector) => <label key={selector.key}><span>{selector.label}</span><div><select value={selector.value} onChange={(event) => setSearch({ [selector.key]: event.target.value, ...(selector.key === "a" ? { b: codeB } : { a: codeA }), point: undefined, segment: undefined, lap: undefined })}>{entrants.filter((entrant) => entrant.code !== selector.other || entrant.code === selector.value).map((entrant) => <option key={entrant.code} value={entrant.code}>{entrant.code} · {entrant.name} · {team(entrant.team).short}</option>)}</select><ChevronDown size={14} /></div></label>)}
+          <label><span>Weekend</span><div><select value={selectedWeekend?.slug ?? ""} onChange={(event) => setSearch({ slug: event.target.value, a: undefined, b: undefined, point: undefined, lap: undefined })}>{weekends.map((weekend) => <option key={weekend.slug} value={weekend.slug ?? ""}>R{weekend.round} · {weekend.name}{weekend.resultsOnly ? " · results" : ""}</option>)}</select><ChevronDown size={14} /></div></label>
+          {[{ key: "a" as const, label: "Driver 01", value: codeA, other: codeB }, { key: "b" as const, label: "Driver 02", value: codeB, other: codeA }].map((selector) => <label key={selector.key}><span>{selector.label}</span><div><select value={selector.value} onChange={(event) => setSearch({ [selector.key]: event.target.value, ...(selector.key === "a" ? { b: codeB } : { a: codeA }), point: undefined, lap: undefined })}>{entrants.filter((entrant) => entrant.code !== selector.other || entrant.code === selector.value).map((entrant) => <option key={entrant.code} value={entrant.code}>{entrant.code} · {entrant.name} · {team(entrant.team).short}</option>)}</select><ChevronDown size={14} /></div></label>)}
         </div>
 
         <div className="vs-analysis-nav sticky top-0 z-20">
@@ -156,7 +154,7 @@ function Vs() {
           : !data ? <div className="bc-empty"><span>Data status</span><h2>No stored comparison</h2><p>Select another race weekend or driver pairing.</p></div>
           : telemetry.isError && activeView !== "pits" ? <div className="bc-empty" role="alert"><span>Telemetry status</span><h2>Prepared telemetry unavailable</h2><p>{telemetry.error instanceof Error ? telemetry.error.message : "The telemetry comparison could not be loaded."}</p></div>
           : telemetry.isPending && !telemetry.data && activeView !== "pits" ? <div className="vs-loading"><SkeletonPanel rows={6} label="Loading telemetry evidence" /></div>
-          : <DriverComparisonBroadcast view={activeView} telemetry={telemetry.data ?? null} h2h={data} codeA={codeA} codeB={codeB} colorA={colors.colorA} colorB={colors.colorB} segment={search.segment ?? null} lap={search.lap ?? null} point={search.point ?? null} range={range} onSegmentChange={(segment) => setSearch({ segment: segment ?? undefined })} onLapChange={(lap) => setSearch({ lap: lap ?? undefined })} onPointChange={(point) => setSearch({ point: point ?? undefined })} onRangeChange={(next) => setSearch({ range: next[0] === 0 && next[1] === 1 ? undefined : `${Math.round(next[0] * 100)}-${Math.round(next[1] * 100)}`, point: undefined })} />}
+          : <DriverComparisonBroadcast view={activeView} telemetry={telemetry.data ?? null} h2h={data} codeA={codeA} codeB={codeB} colorA={colors.colorA} colorB={colors.colorB} lap={search.lap ?? null} point={search.point ?? null} range={range} onLapChange={(lap) => setSearch({ lap: lap ?? undefined })} onPointChange={(point) => setSearch({ point: point ?? undefined })} onRangeChange={(next) => setSearch({ range: next[0] === 0 && next[1] === 1 ? undefined : `${Math.round(next[0] * 100)}-${Math.round(next[1] * 100)}`, point: undefined })} />}
       </main>
     </SiteShell>
   );
