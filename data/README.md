@@ -85,6 +85,7 @@ do not restore them during a routine refresh. After a verified deployment,
 `python data/retire_analytics_tables.py --apply --production-verified` creates
 an ignored local backup and truncates their old database copies.
 - `data/race_analysis`: completed-race reports and derived post-race intelligence views.
+- `src/data/race-story`: one compact story file per race, read by `/analysis/<race>`. Built by `python data/build_race_story.py` from the local `data/race_analysis` and `data/curated` files, which are not in Git, so the output is committed. Zandvoort and Silverstone are hand-written and asserted; the rest come from `data/race_story_generic.py`. Rounds without a lap-by-lap position feed get no running order. Rerun it after any race-analysis rebuild.
 - `data/race_week`: current weekend context, circuit metadata, readiness views, storylines, weather risk, and strategy signals.
 - `data/strategy_lab`: deterministic race-strategy scenario inputs and outputs.
 - `data/ml`: schema templates for future ML-ready datasets.
@@ -110,6 +111,7 @@ python data/build_analytics_telemetry_traces.py
 python data/build_race_analysis_views.py
 python data/build_race_evidence.py
 python data/build_decisive_lap_evidence.py
+python data/build_race_story.py
 python validate_race_evidence.py
 python validate_decisive_lap_evidence.py
 python data/build_opening_evidence.py
