@@ -325,3 +325,34 @@ export function cornerSummaryForCircuit(circuitId?: string | null) {
     (guide.length ? `${guide.length} turns` : "TBC")
   );
 }
+
+/** Official published turn counts, used when no race-week reference or corner guide exists. */
+const OFFICIAL_TURN_COUNTS: Record<string, number> = {
+  albert_park: 14,
+  shanghai: 16,
+  suzuka: 18,
+  miami: 19,
+  villeneuve: 14,
+  monaco: 19,
+  catalunya: 14,
+  red_bull_ring: 10,
+  silverstone: 18,
+  spa: 19,
+  hungaroring: 14,
+  zandvoort: 14,
+  monza: 11,
+  madring: 22,
+  baku: 20,
+  sepang: 15,
+  marina_bay: 19,
+  americas: 20,
+  rodriguez: 17,
+  interlagos: 15,
+  vegas: 17,
+  losail: 16,
+  yas_marina: 16,
+};
+
+export function officialTurnCountForCircuit(circuitId?: string | null): number | null {
+  return OFFICIAL_TURN_COUNTS[circuitId ?? ""] ?? null;
+}

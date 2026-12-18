@@ -1,7 +1,9 @@
-import { useMemo } from "react";
-import { cornerGuideForCircuit } from "@/data/circuit-corners";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { cornerGuideForCircuit, cornersForCircuit, officialTurnCountForCircuit } from "@/data/circuit-corners";
 import type { TrackReference } from "@/data/race-week-reference";
 import type { TrackPath } from "@/lib/f1.functions";
+import { deriveCorners } from "@/lib/track-corners";
+import "./race-week-track.css";
 
 type Point = { x: number; y: number };
 
@@ -74,6 +76,9 @@ function pathModel(path: TrackPath | null) {
   return {
     viewBox: `${Math.min(...rx) - pad} ${Math.min(...ry) - pad} ${range(rx) + pad * 2} ${range(ry) + pad * 2}`,
     sectors: [sectorPath(0, split1), sectorPath(split1, split2), sectorPath(split2, 1)],
+    points,
+    span: Math.max(range(rx), range(ry)),
+    splits: [split1, split2] as [number, number],
     center,
     rotation,
     start,
@@ -81,35 +86,136 @@ function pathModel(path: TrackPath | null) {
   };
 }
 
+type Marker = { number: number; name: string; named: boolean; sector: 1 | 2 | 3; x: number; y: number };
+
+function sectorOf(fraction: number, splits: [number, number]): 1 | 2 | 3 {
+  return fraction < splits[0] ? 1 : fraction < splits[1] ? 2 : 3;
+}
+
+function buildMarkers(model: NonNullable<ReturnType<typeof pathModel>>, circuitId: string, reference: TrackReference | null): Marker[] {
+  const given = cornersForCircuit(circuitId);
+  if (given.length) {
+    return given.map((corner) => ({ number: corner.number, name: corner.name, named: !/^Turn \d+$/i.test(corner.name), sector: corner.sector, x: corner.x, y: corner.y }));
+  }
+  const guide = cornerGuideForCircuit(circuitId);
+  const count = reference?.turns ?? (guide.length || officialTurnCountForCircuit(circuitId) || 0);
+  const derived = deriveCorners(model.points, count);
+  return derived.map((corner, index) => {
+    const entry = guide.length === count ? guide[index] : undefined;
+    const name = entry?.name ?? `Turn ${index + 1}`;
+    return { number: index + 1, name, named: !!entry && !/^Turn \d+$/i.test(name), sector: sectorOf(corner.fraction, model.splits), x: corner.x, y: corner.y };
+  });
+}
+
 export function RaceWeekTrack({ path, reference, circuitId, name, lengthKm }: { path: TrackPath | null; reference: TrackReference | null; circuitId: string; name: string; lengthKm: number | null }) {
   const model = useMemo(() => pathModel(path), [path]);
-  const namedTurns = cornerGuideForCircuit(circuitId).filter((corner) => !/^Turn \d+$/i.test(corner.name));
+  const markers = useMemo(() => (model ? buildMarkers(model, circuitId, reference) : []), [model, circuitId, reference]);
+  const namedTurns = markers.filter((marker) => marker.named);
+  const [hovered, setHovered] = useState<number | null>(null);
+  const [pinned, setPinned] = useState<number | null>(null);
+  const stageRef = useRef<HTMLDivElement>(null);
+  const markerRefs = useRef(new Map<number, SVGGElement>());
+  const [anchor, setAnchor] = useState<{ x: number; y: number; below: boolean } | null>(null);
+  const activeNumber = hovered ?? pinned;
+  const active = markers.find((marker) => marker.number === activeNumber) ?? null;
+
+  useEffect(() => { setHovered(null); setPinned(null); }, [circuitId]);
+
+  const place = useCallback(() => {
+    const stage = stageRef.current;
+    const el = activeNumber != null ? markerRefs.current.get(activeNumber) : undefined;
+    if (!stage || !el) return setAnchor(null);
+    const s = stage.getBoundingClientRect();
+    const m = el.getBoundingClientRect();
+    const x = Math.min(Math.max(m.left + m.width / 2 - s.left, 96), Math.max(96, s.width - 96));
+    const below = m.top - s.top < 64;
+    setAnchor({ x, y: below ? m.bottom - s.top + 8 : m.top - s.top - 8, below });
+  }, [activeNumber]);
+
+  useLayoutEffect(place, [place]);
+  useEffect(() => {
+    if (activeNumber == null) return;
+    window.addEventListener("resize", place);
+    return () => window.removeEventListener("resize", place);
+  }, [activeNumber, place]);
+  useEffect(() => {
+    if (pinned == null) return;
+    const close = (event: PointerEvent) => {
+      if (!(event.target instanceof Element) || !event.target.closest(".rwt-marker")) setPinned(null);
+    };
+    const esc = (event: KeyboardEvent) => { if (event.key === "Escape") setPinned(null); };
+    document.addEventListener("pointerdown", close);
+    document.addEventListener("keydown", esc);
+    return () => { document.removeEventListener("pointerdown", close); document.removeEventListener("keydown", esc); };
+  }, [pinned]);
+
   const facts = [
     { label: "Lap length", value: reference ? `${reference.lapKm.toFixed(3)} km` : lengthKm != null ? `${lengthKm.toFixed(3)} km` : null },
     { label: "Race laps", value: reference ? String(reference.laps) : path?.raceLaps != null ? String(path.raceLaps) : null },
-    { label: "Turns", value: reference ? String(reference.turns) : null },
+    { label: "Turns", value: reference ? String(reference.turns) : markers.length ? String(markers.length) : null },
   ].filter((fact) => fact.value !== null);
   const checkersId = `rw-checkers-${circuitId}`;
+  const radius = model ? model.span * 0.02 : 0;
+  const toggle = (number: number) => setPinned((current) => (current === number ? null : number));
 
-  return <div className="rw-track-layout">
-    <div className="rw-track-visual">
-      <div className="rw-sector-legend" aria-label="Sectors">{SECTORS.map((sector) => <span key={sector.label}><i style={{ backgroundColor: sector.color }} />{sector.label}</span>)}<span className="rw-flag-legend"><i aria-hidden="true" />Start / finish</span></div>
-      {model && path ? <svg viewBox={model.viewBox} role="img" aria-label={`${name} circuit outline with three sectors and a start finish flag`}>
-        <defs><pattern id={checkersId} width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#10171b" /><path d="M0 0h4v4H0zM4 4h4v4H4z" fill="#fff" /></pattern></defs>
-        <g transform={`rotate(${model.rotation} ${model.center.x} ${model.center.y})`}>
-          <path className="rw-track-shadow" d={path.pathData} />
-          {model.sectors.map((sectorPath, index) => <path key={index} className="rw-track-sector" d={sectorPath} stroke={SECTORS[index]!.color} />)}
-          <g transform={`translate(${model.start.x} ${model.start.y}) rotate(${model.heading})`}>
-            <rect className="rw-finish-strip" x="-5" y="-15" width="10" height="30" fill={`url(#${checkersId})`} />
+  return <div className="rwt-layout">
+    <div className="rwt-visual">
+      <div className="rwt-legend" aria-label="Sectors">{SECTORS.map((sector) => <span key={sector.label}><i style={{ backgroundColor: sector.color }} />{sector.label}</span>)}<span className="rwt-flag-legend"><i aria-hidden="true" />Start / finish</span></div>
+      {model && path ? <div className="rwt-stage" ref={stageRef}>
+        <svg viewBox={model.viewBox} role="group" aria-label={`${name} circuit outline with three sectors, a start finish flag and ${markers.length} numbered corners`}>
+          <defs><pattern id={checkersId} width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#10171b" /><path d="M0 0h4v4H0zM4 4h4v4H4z" fill="#fff" /></pattern></defs>
+          <g transform={`rotate(${model.rotation} ${model.center.x} ${model.center.y})`}>
+            <path className="rwt-shadow" d={path.pathData} />
+            {model.sectors.map((sectorPath, index) => <path key={index} className="rwt-sector" d={sectorPath} stroke={SECTORS[index]!.color} />)}
+            <g transform={`translate(${model.start.x} ${model.start.y}) rotate(${model.heading})`}>
+              <rect className="rwt-finish-strip" x="-5" y="-15" width="10" height="30" fill={`url(#${checkersId})`} />
+            </g>
+            {[...markers].sort((a, b) => Number(a.number === activeNumber) - Number(b.number === activeNumber)).map((marker) => {
+              const on = marker.number === activeNumber;
+              const label = `Turn ${marker.number}${marker.named ? `, ${marker.name}` : ""}, sector ${marker.sector}`;
+              return <g key={marker.number} transform={`translate(${marker.x} ${marker.y}) rotate(${-model.rotation})`}>
+                <g
+                  ref={(el) => { if (el) markerRefs.current.set(marker.number, el); else markerRefs.current.delete(marker.number); }}
+                  className={`rwt-marker${on ? " is-active" : ""}`}
+                  tabIndex={0}
+                  role="button"
+                  aria-label={label}
+                  aria-pressed={pinned === marker.number}
+                  onPointerEnter={() => setHovered(marker.number)}
+                  onPointerLeave={() => setHovered(null)}
+                  onFocus={() => setHovered(marker.number)}
+                  onBlur={() => setHovered(null)}
+                  onClick={() => toggle(marker.number)}
+                  onKeyDown={(event) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); toggle(marker.number); } }}
+                >
+                  <circle className="rwt-pulse" r={radius} stroke={SECTORS[marker.sector - 1]!.color} />
+                  <circle className="rwt-hit" r={radius * 1.6} />
+                  <circle className="rwt-badge" r={radius} stroke={SECTORS[marker.sector - 1]!.color} strokeWidth={radius * 0.28} />
+                  <text className="rwt-num" fontSize={radius * (marker.number > 9 ? 1.0 : 1.2)}>{marker.number}</text>
+                </g>
+              </g>;
+            })}
           </g>
-        </g>
-      </svg> : <p className="rw-empty">Track outline pending verified geometry.</p>}
+        </svg>
+        {active && anchor ? <div className={`rwt-tip${anchor.below ? " is-below" : ""}`} role="tooltip" style={{ left: anchor.x, top: anchor.y }}>
+          <strong>Turn {active.number}</strong>{active.named ? <span>{active.name}</span> : null}
+          <em style={{ color: SECTORS[active.sector - 1]!.color }}>Sector {active.sector}</em>
+        </div> : null}
+      </div> : <p className="rw-empty rwt-empty">Track outline pending verified geometry.</p>}
     </div>
-    <div className="rw-track-detail">
+    <div className="rwt-detail">
       <h3>{name}</h3>
-      {facts.length ? <dl className="rw-track-facts">{facts.map((fact) => <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}</dl> : null}
-      {namedTurns.length ? <details className="rw-turn-guide"><summary>Named turns <span>{namedTurns.length}</span></summary><ol>{namedTurns.map((corner) => <li key={corner.number}><strong>T{corner.number}</strong><span>{corner.name}</span></li>)}</ol></details> : null}
-      {reference ? <p className="rw-source"><a href={reference.sourceUrl} target="_blank" rel="noopener noreferrer">{reference.sourceLabel ?? `${reference.season} circuit reference`} ↗</a> · <a href={reference.distanceSourceUrl} target="_blank" rel="noopener noreferrer">Race distance ↗</a></p> : null}
+      {facts.length ? <dl className="rwt-facts">{facts.map((fact) => <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}</dl> : null}
+      {namedTurns.length ? <details className="rwt-guide"><summary>Named turns <span>{namedTurns.length}</span></summary><ol>{namedTurns.map((corner) => <li
+        key={corner.number}
+        tabIndex={0}
+        className={corner.number === activeNumber ? "is-active" : undefined}
+        onPointerEnter={() => setHovered(corner.number)}
+        onPointerLeave={() => setHovered(null)}
+        onFocus={() => setHovered(corner.number)}
+        onBlur={() => setHovered(null)}
+      ><strong style={{ borderColor: SECTORS[corner.sector - 1]!.color }}>T{corner.number}</strong><span>{corner.name}</span></li>)}</ol></details> : null}
+      {reference ? <p className="rwt-source rw-source"><a href={reference.sourceUrl} target="_blank" rel="noopener noreferrer">{reference.sourceLabel ?? `${reference.season} circuit reference`} ↗</a> · <a href={reference.distanceSourceUrl} target="_blank" rel="noopener noreferrer">Race distance ↗</a></p> : null}
     </div>
   </div>;
 }
