@@ -380,6 +380,14 @@
 .picks-summary__rows button { display: flex; align-items: center; gap: .55rem; width: 100%; min-height: 3.25rem; padding: .45rem .8rem; border-bottom: 1px solid #ffffff1c; text-align: left; transition: background .2s; }
 .picks-summary__rows button:hover, .picks-summary__rows button.is-active { background: #ffffff16; }
 .picks-summary__rows button > span { width: 2.3rem; flex: none; font-size: .7rem; color: #b5b3c7; font-weight: 800; }
+.picks-rules { margin-bottom: 1.4rem; padding: .7rem .9rem; border: 1px solid var(--picks-line); border-radius: .55rem; font-size: .8rem; }
+.picks-rules summary { cursor: pointer; font-weight: 800; }
+.picks-rules ul { margin: .6rem 0 0; padding-left: 1.1rem; display: grid; gap: .35rem; color: #5b5d6e; }
+.picks-summary__pick { flex: 1; min-width: 0; display: grid; }
+.picks-summary__pick > strong { font-size: .73rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 700; }
+.picks-summary__pick > small { font-size: .62rem; color: #b5b3c7; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.picks-summary__rows button.is-near em { color: #ffd166; }
+.picks-summary__rows button.is-miss em { color: #ff8a8a; }
 .picks-summary__rows button > strong { flex: 1; min-width: 0; font-size: .73rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 700; }
 .picks-summary__photo { width: 1.8rem; height: 1.8rem; object-fit: contain; object-position: bottom; background: #ffffff25; border-radius: 50%; }
 .picks-summary__rows em { font-size: .7rem; font-style: normal; color: #c7f36b; }

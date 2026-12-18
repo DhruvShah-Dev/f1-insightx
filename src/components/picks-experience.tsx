@@ -22,6 +22,7 @@ type Slot = { id: string; group: Group; label: string; compact: string };
 type SaveState = "idle" | "saving" | "saved" | "device-only";
 
 const storageKey = (id: string) => `f1ix.picks.v1.${id}`;
+const GUEST_KEY = "guest";
 const groups: Group[] = ["Race", "Qualifying", "Sprint", "Positions", "Speed"];
 
 function slotsFor(challenge: PickChallenge): Slot[] {
@@ -76,6 +77,23 @@ function pointsFor(challenge: PickChallenge, id: string, picked?: string): numbe
   return 0;
 }
 
+function formatCountdown(ms: number): string {
+  const total = Math.max(0, Math.floor(ms / 1000));
+  const days = Math.floor(total / 86400);
+  const hours = Math.floor((total % 86400) / 3600);
+  const minutes = Math.floor((total % 3600) / 60);
+  const seconds = total % 60;
+  if (days > 0) return `${days}d ${hours}h`;
+  if (hours > 0) return `${hours}h ${String(minutes).padStart(2, "0")}m`;
+  return `${minutes}m ${String(seconds).padStart(2, "0")}s`;
+}
+
+function outcomeFor(challenge: PickChallenge, id: string, picked?: string): "hit" | "near" | "miss" | null {
+  if (!picked || !challenge.results) return null;
+  const points = pointsFor(challenge, id, picked);
+  return points >= 3 ? "hit" : points > 0 ? "near" : "miss";
+}
+
 function DriverImage({ driver, className = "" }: { driver: PickEntrant; className?: string }) {
   const imageCode = driver.code.toUpperCase() === "LIN" ? "arv" : driver.code.toLowerCase();
   return (
@@ -110,6 +128,13 @@ export function PicksExperience({ data }: { data: Board }) {
   const [raceId, setRaceId] = useState(data.activeRaceId ?? "");
   const [slotId, setSlotId] = useState("r1");
   const [filter, setFilter] = useState<"all" | "top">("all");
+  const [now, setNow] = useState(() => Date.now());
+
+  useEffect(() => {
+    // Tick every second so lock state and the countdown stay live while the page is open.
+    const timer = window.setInterval(() => setNow(Date.now()), 1000);
+    return () => window.clearInterval(timer);
+  }, []);
 
   useEffect(() => {
     const rail = document.querySelector<HTMLElement>(".picks-rounds__rail");
@@ -136,13 +161,17 @@ export function PicksExperience({ data }: { data: Board }) {
   useEffect(() => {
     if (!authReady) return;
     let cancelled = false;
-    let local: Cards = {};
-    try {
-      const raw = userId ? localStorage.getItem(storageKey(userId)) : null;
-      local = raw ? (JSON.parse(raw) as Cards) : {};
-    } catch {
-      local = {};
-    }
+    const readCards = (key: string): Cards => {
+      try {
+        const raw = localStorage.getItem(storageKey(key));
+        return raw ? (JSON.parse(raw) as Cards) : {};
+      } catch {
+        return {};
+      }
+    };
+    // Picks made while signed out are carried into the account on sign-in.
+    const guest = readCards(GUEST_KEY);
+    const local: Cards = userId ? { ...guest, ...readCards(userId) } : guest;
     setCards(local);
     setSaveState("idle");
     if (!userId) {
@@ -161,6 +190,7 @@ export function PicksExperience({ data }: { data: Board }) {
             !(entry.lockAtISO && Date.now() >= Date.parse(entry.lockAtISO)),
         );
         for (const entry of pending) await saveCard(userId, entry, local[entry.raceId]!);
+        try { localStorage.removeItem(storageKey(GUEST_KEY)); } catch { /* storage unavailable */ }
       })
       .catch(() => {
         if (!cancelled) setSaveState("device-only");
@@ -190,9 +220,11 @@ export function PicksExperience({ data }: { data: Board }) {
   const active = slots.find((slot) => slot.id === slotId) ?? slots[0]!;
   const card = cards[challenge.raceId] ?? {};
   const filled = slots.filter((slot) => card[slot.id]).length;
-  const locked = challenge.lockAtISO ? Date.now() >= Date.parse(challenge.lockAtISO) : false;
+  const lockAt = challenge.lockAtISO ? Date.parse(challenge.lockAtISO) : null;
+  const locked = lockAt !== null ? now >= lockAt : false;
   const scored = Boolean(challenge.results);
-  const editable = Boolean(session?.user) && hydrated && !locked && !scored;
+  const editable = hydrated && !locked && !scored;
+  const guest = !userId;
   const entrants = data.entrants.filter((driver) => driver.code.toUpperCase() !== "TSU" && !/tsunoda/i.test(driver.name));
   const selected = entrants.find((driver) => driver.driverId === card[active.id]);
   const selectableEntrants = entrants.filter((driver) => driver.driverId !== "ryo_hirakawa" && driver.driverId !== "ocon");
@@ -201,9 +233,12 @@ export function PicksExperience({ data }: { data: Board }) {
   const seasonPoints = ledger.reduce((sum, item) => sum + item.points, 0);
 
   function save(next: Cards) {
-    if (!userId) return;
     setCards(next);
-    try { localStorage.setItem(storageKey(userId), JSON.stringify(next)); } catch { /* storage unavailable */ }
+    try { localStorage.setItem(storageKey(userId ?? GUEST_KEY), JSON.stringify(next)); } catch { /* storage unavailable */ }
+    if (!userId) {
+      setSaveState("device-only");
+      return;
+    }
     const target = challenge!;
     const nextCard = next[target.raceId] ?? {};
     setSaveState("saving");
@@ -254,7 +289,7 @@ export function PicksExperience({ data }: { data: Board }) {
                 onClick={() => { setRaceId(item.raceId); setSlotId("r1"); }}>
                 <span>{String(item.round).padStart(2, "0")}</span>
                 <strong>{item.raceName}</strong>
-                <small>{item.results ? "Scored" : item.lockAtISO && Date.now() >= Date.parse(item.lockAtISO) ? "Locked" : "Open"}</small>
+                <small>{item.results ? "Scored" : item.lockAtISO && now >= Date.parse(item.lockAtISO) ? "Locked" : "Open"}</small>
               </button>
             ))}
           </div>
@@ -267,9 +302,18 @@ export function PicksExperience({ data }: { data: Board }) {
           </div>
           <div className="picks-race-head__meta">
             <span><Calendar aria-hidden />{challenge.scheduledAtISO ? fmtDateTime(challenge.scheduledAtISO) : "Date pending"}</span>
-            <span><Timer aria-hidden />{scored ? "Results in" : locked ? "Picks locked" : challenge.lockAtISO ? `Locks ${fmtDateTime(challenge.lockAtISO)}` : "Open"}</span>
+            <span><Timer aria-hidden />{scored ? "Results in" : locked ? "Picks locked" : lockAt !== null ? `Locks in ${formatCountdown(lockAt - now)} · ${fmtDateTime(challenge.lockAtISO!)}` : "Open"}</span>
           </div>
         </div>
+
+        <details className="picks-rules">
+          <summary>How scoring works</summary>
+          <ul>
+            <li><strong>3 pts</strong> for the exact driver in a slot: race and qualifying podium, sprint, finishers, fastest lap and fastest pit stop.</li>
+            <li><strong>1 pt</strong> if a podium or qualifying top-three pick finishes one place either side of the slot you chose.</li>
+            <li>Picks lock at the time shown for each round. Make them signed out and they move to your account when you sign in.</li>
+          </ul>
+        </details>
 
         <div className="picks-workspace">
           <aside className="picks-slots" aria-label="Pick categories">
@@ -301,7 +345,8 @@ export function PicksExperience({ data }: { data: Board }) {
                 <button type="button" className={filter === "top" ? "is-active" : ""} onClick={() => setFilter("top")}>Top 10</button>
               </div>
             </div>
-            {!editable && <div className="picks-notice">{!hydrated ? "Loading picks…" : scored ? "This round is scored." : locked ? "Picks are locked." : <><Link to="/account">Sign in</Link> to save your picks.</>}</div>}
+            {!editable && <div className="picks-notice">{!hydrated ? "Loading picks…" : scored ? "This round is scored." : "Picks are locked."}</div>}
+            {editable && guest && <div className="picks-notice">Picks are kept on this device. <Link to="/account">Sign in</Link> to save them to your account and join the leaderboard.</div>}
             <div className="picks-drivers">
               {visibleDrivers.map((driver) => {
                 const identity = team(driver.team);
@@ -327,10 +372,18 @@ export function PicksExperience({ data }: { data: Board }) {
             <div className="picks-summary__rows">
               {slots.map((slot) => {
                 const driver = entrants.find((entry) => entry.driverId === card[slot.id]);
-                return <button type="button" key={slot.id} onClick={() => setSlotId(slot.id)} className={active.id === slot.id ? "is-active" : ""}>
-                  <span>{slot.compact}</span><strong>{driver?.name ?? "—"}</strong>
+                const outcome = scored ? outcomeFor(challenge, slot.id, card[slot.id]) : null;
+                const actualId = scored ? resultFor(challenge, slot.id) : null;
+                const actual = actualId ? data.entrants.find((entry) => entry.driverId === actualId) : null;
+                return <button type="button" key={slot.id} onClick={() => setSlotId(slot.id)}
+                  className={`${active.id === slot.id ? "is-active" : ""} ${outcome ? `is-${outcome}` : ""}`}>
+                  <span>{slot.compact}</span>
+                  <div className="picks-summary__pick">
+                    <strong>{driver?.name ?? "—"}</strong>
+                    {scored && actualId && outcome !== "hit" && <small>Actual: {actual?.name ?? actualId}</small>}
+                  </div>
                   {driver && <DriverImage driver={driver} className="picks-summary__photo" />}
-                  {scored && <em>{pointsFor(challenge, slot.id, card[slot.id])}</em>}
+                  {scored && <em>{outcome === "hit" ? "✓ 3" : outcome === "near" ? "~ 1" : "0"}</em>}
                 </button>;
               })}
             </div>
@@ -338,10 +391,10 @@ export function PicksExperience({ data }: { data: Board }) {
               <span aria-live="polite">
                 {editable
                   ? saveState === "saving" ? "Saving…"
-                    : saveState === "device-only" ? "Saved on this device only"
+                    : saveState === "device-only" ? (guest ? "Saved on this device · sign in to sync" : "Saved on this device only")
                     : saveState === "saved" ? "Saved to your account"
                     : "Saves automatically"
-                  : scored ? "Final score" : locked ? "Locked" : "Sign in to play"}
+                  : scored ? "Final score" : "Locked"}
               </span>
               {editable && filled > 0 && <button type="button" onClick={clear}>Clear</button>}
             </div>
