@@ -82,7 +82,7 @@ function AnalysisIndex() {
               <span className="analysis-team-name">{winnerTeam.name}</span>
               {selected.podium.length > 1 && <div className="analysis-podium">{selected.podium.slice(1, 3).map((code, index) => <div key={`${code}-${index}`}><span>0{index + 2}</span><DriverPhoto code={code} /><strong>{code}</strong></div>)}</div>}
             </> : <p className="analysis-awaiting">Report pending</p>}</div>
-            {story && <div className="analysis-story"><p>{story.headline}</p><LeadRibbon story={story} /></div>}
+            {story && <div className="analysis-story"><p>{story.headline}</p>{story.spells.length ? <LeadRibbon story={story} /> : null}</div>}
             {selected.hasRace && selected.slug && <Link className="analysis-primary-link" to="/analysis/$slug" params={{ slug: selected.slug }}>{story ? "Read the race story" : "Open report"} <ArrowRight width={18} height={18} /></Link>}
           </div>
         </> : <p className="analysis-empty">No races available.</p>}

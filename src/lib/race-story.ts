@@ -16,6 +16,7 @@ export type StoryDriver = {
 export type StoryBand = { kind: "red" | "sc" | "vsc"; from: number; to: number };
 export type StoryStop = { code: string; lap: number; redFlag: boolean };
 export type StorySpell = { code: string; from: number; to: number };
+export type StoryStint = { code: string; compound: string; from: number; to: number };
 
 export type StoryChapter = {
   id: string;
@@ -35,6 +36,10 @@ export type StoryChapter = {
 
 export type RaceStoryData = {
   slug: string;
+  /** "missing": no lap-by-lap running order exists, so positions, leaders and spells are empty. */
+  order?: "recorded" | "missing";
+  /** Tyre stints, written only when the running order is missing. */
+  stints?: StoryStint[];
   headline: string;
   dek: string;
   totalLaps: number;

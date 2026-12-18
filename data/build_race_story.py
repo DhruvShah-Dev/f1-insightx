@@ -3,8 +3,11 @@
 Inputs are the local race_analysis CSVs (ignored by Git) plus the curated results.
 The output under src/data/race-story is committed, so builds do not need the CSVs.
 
-Facts are computed here. Headlines and sentences are written per race below and
-guarded by `check_copy`, which fails the build if the data stops supporting them.
+Facts are computed here. Zandvoort and Silverstone have hand-written headlines and
+sentences, guarded by assertions that fail the build if the data stops supporting
+them. Every other race is written by race_story_generic.py from computed facts.
+Races without a lap-by-lap position feed (rounds 18-23) get a story with no running
+order: no leader, pass or gap is ever rebuilt from lap times or sampled gaps.
 
     python data/build_race_story.py
 """
@@ -13,7 +16,11 @@ from __future__ import annotations
 
 import csv
 import json
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from race_story_generic import check_generic, generic_story  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 ANALYSIS = ROOT / "data" / "race_analysis"
@@ -115,14 +122,19 @@ def build_base(slug: str) -> dict:
     total_laps = max(d["laps"] for d in drivers)
 
     positions: dict[str, list[int | None]] = {}
-    for row in rows_for("position_timeline", slug):
+    timeline = rows_for("position_timeline", slug)
+    for row in timeline:
         lane = positions.setdefault(row["driver"], [None] * total_laps)
         lap = int(float(row["lap_number"]))
         if 1 <= lap <= total_laps:
             lane[lap - 1] = int(float(row["position"]))
 
+    # Races without a lap-by-lap position feed get no running order at all: the
+    # order is never rebuilt from lap times or sampled gaps, which disagree with
+    # the real order too often to be shown as fact.
+    ordered = bool(timeline)
     leaders = []
-    for index in range(total_laps):
+    for index in range(total_laps if ordered else 0):
         leader = [code for code, lane in positions.items() if lane[index] == 1]
         if len(leader) != 1:
             raise ValueError(f"Lap {index + 1} has {len(leader)} leaders")
@@ -131,7 +143,9 @@ def build_base(slug: str) -> dict:
     events = rows_for("events", slug)
     stops = []
     for row in events:
-        if row["event_type"] != "pit":
+        # "Pit entry" rows without a duration are pit-lane starts, not stops; events
+        # with no driver cannot be attributed to anyone.
+        if row["event_type"] != "pit" or "Pit duration " not in row["detail"] or not row["driver"]:
             continue
         seconds = float(row["detail"].split("Pit duration ")[1].split(" s")[0])
         stops.append(
@@ -157,8 +171,13 @@ def build_base(slug: str) -> dict:
     }
     compounds = {r["compound"] for r in rows_for("stints", slug)}
 
+    stints = [
+        {"code": r["driver"], "compound": r["compound"], "from": int(float(r["start_lap"])), "to": int(float(r["end_lap"]))}
+        for r in rows_for("stints", slug)
+    ]
     return {
         "slug": slug,
+        "order": "recorded" if ordered else "missing",
         "totalLaps": total_laps,
         "drivers": drivers,
         "positions": positions,
@@ -170,6 +189,12 @@ def build_base(slug: str) -> dict:
         "_gaps": gaps,
         "_control": control,
         "_compounds": compounds,
+        "_stints": stints,
+        "_featured": [
+            int(float(r["lap_number"]))
+            for r in rows_for("featured_laps", slug)
+            if num(r.get("car_driver_count")) and 1 <= int(float(r["lap_number"])) <= total_laps
+        ],
     }
 
 
@@ -605,17 +630,36 @@ STORIES = {
 }
 
 
+def all_slugs() -> list[str]:
+    return [r["race_analysis_id"] for r in read(ANALYSIS / "race_analysis_index.csv")]
+
+
 def main() -> None:
     OUTPUT.mkdir(parents=True, exist_ok=True)
-    for slug, (write_story, check) in STORIES.items():
-        base = build_base(slug)
-        check(base)
-        payload = {**{k: v for k, v in base.items() if not k.startswith("_")}, **write_story(base)}
+    skipped = []
+    for slug in all_slugs():
+        try:
+            base = build_base(slug)
+        except ValueError as error:
+            skipped.append((slug, str(error)))
+            continue
+        if slug in STORIES:
+            write_story, check = STORIES[slug]
+            check(base)
+            story = write_story(base)
+        else:
+            story = generic_story(base)
+            check_generic(base, story)
+        payload = {**{k: v for k, v in base.items() if not k.startswith("_")}, **story}
+        if base["order"] == "missing":
+            payload["stints"] = base["_stints"]
         target = OUTPUT / f"{slug}.json"
         target.write_text(
             json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8"
         )
         print(f"{target.relative_to(ROOT)}: {target.stat().st_size:,} bytes")
+    for slug, reason in skipped:
+        print(f"skipped {slug}: {reason}")
 
 
 if __name__ == "__main__":

@@ -10,6 +10,8 @@ import { fmtDate } from "@/lib/format";
 import type { RaceStoryData, StoryChapter, StoryDriver } from "@/lib/race-story";
 import { LeadRibbon } from "./lead-ribbon";
 import { RaceChart } from "./race-chart";
+import { compoundOf } from "./compounds";
+import { StrategyChart } from "./strategy-chart";
 import "./race-story.css";
 
 const headshot = (code: string) =>
@@ -60,6 +62,17 @@ function followLine(story: RaceStoryData, driver: StoryDriver, chapter: StoryCha
         ? `retired after ${driver.laps} laps`
         : `finished P${driver.finish}`;
     return `${driver.name} started ${driver.grid ? `P${driver.grid}` : "from the pit lane"} and ${result}.`;
+  }
+  if (story.order === "missing") {
+    const tyres = (story.stints ?? [])
+      .filter((s) => s.code === driver.code && s.to >= chapter.from && s.from <= chapter.to)
+      .map((s) => compoundOf(s.compound).name);
+    const pits = story.stops.filter(
+      (s) => !s.redFlag && s.code === driver.code && s.lap >= chapter.from && s.lap <= chapter.to,
+    );
+    const stopped = pits.length ? ` Pit stop on lap ${pits.map((s) => s.lap).join(" and ")}.` : "";
+    if (!tyres.length) return `${driver.name} has no recorded tyre stint in these laps.`;
+    return `${driver.name} ran ${[...new Set(tyres)].join(" then ")} in these laps.${stopped}`;
   }
   const window = (story.positions[driver.code] ?? []).slice(chapter.from - 1, chapter.to);
   const recorded = window.filter((value): value is number => value != null);
@@ -208,7 +221,7 @@ export function RaceStory({ w, story }: { w: Weekend; story: RaceStoryData }) {
             </li>
           ))}
         </ol>
-        <LeadRibbon story={story} onSelect={goToLap} />
+        {story.spells.length ? <LeadRibbon story={story} onSelect={goToLap} /> : null}
       </header>
 
       <div className="story-bar">
@@ -302,17 +315,34 @@ export function RaceStory({ w, story }: { w: Weekend; story: RaceStoryData }) {
           })}
         </div>
         <div className="story-stage">
-          <RaceChart
-            story={story}
-            from={chapter.from}
-            to={chapter.to}
-            highlight={highlight}
-            pinnedLap={search.lap}
-          />
-          <p className="story-caption">
-            Running order at the end of each lap. Shaded: the laps you are reading about. Blue marks
-            under the axis: rain readings.
-          </p>
+          {story.order === "missing" ? (
+            <>
+              <StrategyChart
+                story={story}
+                from={chapter.from}
+                to={chapter.to}
+                highlight={highlight}
+              />
+              <p className="story-caption">
+                Tyre stints in finishing order. Shaded: the laps you are reading about. No lap-by-lap
+                running order is recorded for this race.
+              </p>
+            </>
+          ) : (
+            <>
+              <RaceChart
+                story={story}
+                from={chapter.from}
+                to={chapter.to}
+                highlight={highlight}
+                pinnedLap={search.lap}
+              />
+              <p className="story-caption">
+                Running order at the end of each lap. Shaded: the laps you are reading about. Blue
+                marks under the axis: rain readings.
+              </p>
+            </>
+          )}
         </div>
       </div>
 

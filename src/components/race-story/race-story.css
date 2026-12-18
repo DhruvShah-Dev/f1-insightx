@@ -105,3 +105,13 @@
 @media (prefers-reduced-motion: reduce) {
   .story-window, .story-window-clip { transition: none; }
 }
+
+.story-stint-row .story-stint-code { fill: #8d938f; font-size: 9px; font-weight: 700; }
+.story-stint-row { opacity: .4; }
+.story-stint-row.is-on { opacity: 1; }
+.story-stint-row.is-on .story-stint-code { fill: #fffffc; }
+.story-stint-letter { font-size: 9px; font-weight: 800; pointer-events: none; }
+.story-stint-out { font-size: 9px; font-weight: 800; }
+.story-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 8px 0 0; padding: 0; list-style: none; color: #aaa99f; font-size: 10px; }
+.story-legend li { display: flex; align-items: center; gap: 6px; }
+.story-legend i { width: 10px; height: 10px; border-radius: 2px; }
