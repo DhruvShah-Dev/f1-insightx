@@ -1094,6 +1094,7 @@ export async function fetchChampionship(season: number) {
     { data: sr },
     { data: cons },
     { data: races },
+    { data: qr },
   ] = await Promise.all([
     driverIndex(sb),
     sb
@@ -1111,7 +1112,7 @@ export async function fetchChampionship(season: number) {
     sb
       .from("race_results")
       .select(
-        "race_id, driver_id, constructor_id, grid_position, finish_position, points, finish_status, laps_completed",
+        "race_id, driver_id, constructor_id, grid_position, finish_position, points, finish_status, laps_completed, fastest_lap_rank",
       )
       .like("race_id", `${season}-%`)
       .limit(1000),
@@ -1123,9 +1124,14 @@ export async function fetchChampionship(season: number) {
     sb.from("constructors").select("id, name").limit(200),
     sb
       .from("races")
-      .select("id, round, race_name, circuit_id")
+      .select("id, round, race_name, circuit_id, scheduled_at, sprint_weekend")
       .eq("season", season)
       .order("round", { ascending: true }),
+    sb
+      .from("qualifying_results")
+      .select("race_id, driver_id, position")
+      .like("race_id", `${season}-%`)
+      .limit(1000),
   ]);
 
   const { byId } = idx;
@@ -1299,6 +1305,39 @@ export async function fetchChampionship(season: number) {
     };
   });
 
+  const roundOfRace = new Map<string, number>();
+  for (const r of (races ?? []) as Row[]) roundOfRace.set(String(r["id"]), Number(r["round"]));
+  const sprintOf = new Map<string, Row>();
+  for (const r of (sr ?? []) as Row[]) sprintOf.set(`${r["race_id"]}|${r["driver_id"]}`, r);
+  const qualiOf = new Map<string, number | null>();
+  for (const r of (qr ?? []) as Row[]) qualiOf.set(`${r["race_id"]}|${r["driver_id"]}`, num(r["position"]));
+  const roundList = ((races ?? []) as Row[]).map((r) => ({
+    round: Number(r["round"]),
+    name: String(r["race_name"] ?? ""),
+    circuit: String(r["circuit_id"] ?? ""),
+    sprint: Boolean(r["sprint_weekend"]),
+    date: String(r["scheduled_at"] ?? "").slice(0, 10),
+  }));
+  const results = ((rr ?? []) as Row[]).map((r) => {
+    const key = `${r["race_id"]}|${r["driver_id"]}`;
+    const s = sprintOf.get(key);
+    return {
+      round: roundOfRace.get(String(r["race_id"])) ?? 0,
+      code: ident(String(r["driver_id"])).code,
+      team: consName.get(String(r["constructor_id"])) ?? String(r["constructor_id"]),
+      grid: num(r["grid_position"]),
+      finish: num(r["finish_position"]),
+      points: Number(r["points"] ?? 0),
+      status: String(r["finish_status"] ?? ""),
+      laps: num(r["laps_completed"]),
+      fl: num(r["fastest_lap_rank"]),
+      quali: qualiOf.get(key) ?? null,
+      sprintFinish: s ? num(s["finish_position"]) : null,
+      sprintGrid: s ? num(s["grid_position"]) : null,
+      sprintPoints: s ? Number(s["points"] ?? 0) : 0,
+    };
+  });
+
   return {
     season,
     round: latest,
@@ -1306,6 +1345,8 @@ export async function fetchChampionship(season: number) {
     constructors,
     progression,
     constructorProgression,
+    rounds: roundList,
+    results,
     winnersByRound,
   };
 }

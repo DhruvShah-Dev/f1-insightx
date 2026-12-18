@@ -10,6 +10,7 @@ import {
 } from "@/data/season";
 import { fallbackQualifyingPredictions } from "@/data/race-week-qualifying";
 import { team } from "@/data/teams";
+import championshipSeason from "@/data/championship-2026.json";
 import { localTrackPathForCircuit } from "@/data/track-paths";
 import { historicalVegas2025, localRaceWeekSessions, trackReferenceFor } from "@/data/race-week-reference";
 
@@ -421,35 +422,69 @@ export function fallbackWeekend(slug: string) {
 
 export function fallbackChampionship(season = seasonState.season) {
   const leader = driverStandings[0]?.points ?? 0;
+  const dataset = championshipSeason;
+  const rounds = dataset.rounds.map((r) => ({
+    round: r.round,
+    name: r.name,
+    circuit: r.circuit,
+    sprint: r.sprint,
+    date: r.date,
+  }));
+  const results = dataset.results.map((r) => ({ ...r, team: constructorName(r.team) }));
+  const stats = new Map<string, { podiums: number; top10: number; dnf: number; starts: number; best: number | null; grid: number; fin: number; counted: number; sprintPts: number; gained: number; lost: number; laps: number }>();
+  for (const r of results) {
+    const a = stats.get(r.code) ?? { podiums: 0, top10: 0, dnf: 0, starts: 0, best: null, grid: 0, fin: 0, counted: 0, sprintPts: 0, gained: 0, lost: 0, laps: 0 };
+    a.starts += 1;
+    a.laps += r.laps ?? 0;
+    a.sprintPts += r.sprintPoints;
+    if (r.finish != null) {
+      if (r.finish <= 3) a.podiums += 1;
+      if (r.finish <= 10) a.top10 += 1;
+      a.best = a.best == null ? r.finish : Math.min(a.best, r.finish);
+      a.fin += r.finish;
+      if (r.grid != null) {
+        a.grid += r.grid;
+        a.counted += 1;
+        const net = r.grid - r.finish;
+        if (net > 0) a.gained += net;
+        else a.lost += -net;
+      }
+    }
+    if (r.status === "Retired") a.dnf += 1;
+    stats.set(r.code, a);
+  }
   return {
     season,
     round: seasonState.resultsThrough.round,
-    drivers: driverStandings.map((d) => ({
-      code: d.code,
-      name: d.name,
-      driverId: codeToDriverId(d.code),
-      team: constructorName(d.team),
-      position: d.pos,
-      points: d.points,
-      gapToLeader: d.points - leader,
-      wins: d.wins,
-      podiums: 0,
-      top10: 0,
-      dnf: 0,
-      starts: seasonState.resultsThrough.round,
-      bestFinish: d.wins ? 1 : null,
-      avgGrid: null,
-      avgFinish: null,
-      sprintPoints: 0,
-      raceLapsCompleted: 0,
-      sprintLapsCompleted: 0,
-      lapsCompleted: 0,
-      positionsGained: 0,
-      positionsLost: 0,
-      netPositions: 0,
-      lapsLed: null,
-      overtakes: null,
-    })),
+    drivers: driverStandings.map((d) => {
+      const a = stats.get(d.code);
+      return {
+        code: d.code,
+        name: d.name,
+        driverId: codeToDriverId(d.code),
+        team: constructorName(d.team),
+        position: d.pos,
+        points: d.points,
+        gapToLeader: d.points - leader,
+        wins: d.wins,
+        podiums: a?.podiums ?? 0,
+        top10: a?.top10 ?? 0,
+        dnf: a?.dnf ?? 0,
+        starts: a?.starts ?? seasonState.resultsThrough.round,
+        bestFinish: a?.best ?? null,
+        avgGrid: a?.counted ? a.grid / a.counted : null,
+        avgFinish: a?.counted ? a.fin / a.counted : null,
+        sprintPoints: a?.sprintPts ?? 0,
+        raceLapsCompleted: a?.laps ?? 0,
+        sprintLapsCompleted: 0,
+        lapsCompleted: a?.laps ?? 0,
+        positionsGained: a?.gained ?? 0,
+        positionsLost: a?.lost ?? 0,
+        netPositions: (a?.gained ?? 0) - (a?.lost ?? 0),
+        lapsLed: null,
+        overtakes: null,
+      };
+    }),
     constructors: constructorStandings.map((c) => ({
       id: c.team,
       name: constructorName(c.team),
@@ -457,8 +492,16 @@ export function fallbackChampionship(season = seasonState.season) {
       points: c.points,
       wins: c.wins,
     })),
-    progression: [],
-    constructorProgression: [],
+    progression: dataset.progression.map((p) => ({
+      round: p.round,
+      entries: p.entries.map((e) => ({ code: e.code, points: e.points, position: e.position })),
+    })),
+    constructorProgression: dataset.constructorProgression.map((p) => ({
+      round: p.round,
+      entries: p.entries.map((e) => ({ id: e.id, name: constructorName(e.id), points: e.points })),
+    })),
+    rounds,
+    results,
     winnersByRound: staticRaceReports.map((r) => ({
       round: r.round,
       name: r.name,

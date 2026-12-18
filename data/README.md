@@ -85,6 +85,7 @@ do not restore them during a routine refresh. After a verified deployment,
 `python data/retire_analytics_tables.py --apply --production-verified` creates
 an ignored local backup and truncates their old database copies.
 - `data/race_analysis`: completed-race reports and derived post-race intelligence views.
+- `src/data/championship-2026.json`: compact season dataset (rounds, per-round standings with sprint points, every race/sprint/qualifying result) behind `/championship` and its local fallback. Built by `python data/build_championship_season.py` from `data/curated`; the output is committed because `f1.fallback.ts` imports it statically. Rerun it after each race result lands.
 - `src/data/race-story`: one compact story file per race, read by `/analysis/<race>`. Built by `python data/build_race_story.py` from the local `data/race_analysis` and `data/curated` files, which are not in Git, so the output is committed. Zandvoort and Silverstone are hand-written and asserted; the rest come from `data/race_story_generic.py`. Rounds without a lap-by-lap position feed get no running order. Rerun it after any race-analysis rebuild.
 - `data/race_week`: current weekend context, circuit metadata, readiness views, storylines, weather risk, and strategy signals.
 - `data/strategy_lab`: deterministic race-strategy scenario inputs and outputs.
