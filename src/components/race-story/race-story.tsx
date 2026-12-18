@@ -15,7 +15,7 @@ import { StrategyChart } from "./strategy-chart";
 import "./race-story.css";
 
 const headshot = (code: string) =>
-  `/assets/drivers/2026/headshots/${code === "MAX" ? "ver" : code.toLowerCase()}.png`;
+  `/assets/drivers/2026/headshots/${{ MAX: "ver", LIN: "arv" }[code] ?? code.toLowerCase()}.png`;
 
 const scrollToId = (id: string) => {
   const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
