@@ -370,7 +370,239 @@ def check_copy(base: dict) -> None:
         assert any(needle in line for line in text), needle
 
 
-STORIES = {"2026-12-zandvoort": (zandvoort_story, check_copy)}
+# ---------------------------------------------------------------------------
+# 2026 British Grand Prix
+# ---------------------------------------------------------------------------
+
+
+def pit_seconds(slug: str, code: str, lap: int) -> float:
+    for row in rows_for("events", slug):
+        if row["event_type"] == "pit" and row["driver"] == code and int(float(row["lap_number"])) == lap:
+            return float(row["detail"].split("Pit duration ")[1].split(" s")[0])
+    raise KeyError((code, lap))
+
+
+def silverstone_story(base: dict) -> dict:
+    gaps = base["_gaps"]
+    pole = next(d for d in base["drivers"] if d["quali"] == 1)
+    second = next(d for d in base["drivers"] if d["quali"] == 2)
+    third = next(d for d in base["drivers"] if d["quali"] == 3)
+
+    def quali_gap(driver: dict) -> str:
+        return f"+{(driver['qualiMs'] - pole['qualiMs']) / 1000:.3f}s"
+
+    slow_stop = pit_seconds(base["slug"], "ANT", 41)
+    gains = sorted(base["drivers"], key=lambda d: d["finish"] - d["grid"])[:3]
+    top_gap = max(gaps[("ANT", lap)] for lap in range(11, 26))
+
+    chapters = [
+        {
+            "id": "grid",
+            "kicker": "Saturday",
+            "title": "Antonelli takes pole, with both Ferraris behind him",
+            "body": "Andrea Kimi Antonelli qualified fastest, 0.175 seconds ahead of Charles Leclerc and 0.347 ahead of Lewis Hamilton. Max Verstappen started seventh and Oscar Piastri eighth.",
+            "from": 0,
+            "to": 0,
+            "focus": ["ANT", "LEC", "HAM", "RUS"],
+            "stats": [
+                {"value": pole["code"], "label": "Pole"},
+                {"value": quali_gap(second), "label": f"{second['code']} in second"},
+                {"value": quali_gap(third), "label": f"{third['code']} in third"},
+            ],
+            "notes": [],
+            "how": "Qualifying times and the starting grid come from the curated official results.",
+        },
+        {
+            "id": "opening",
+            "kicker": "Laps 1–22",
+            "title": "Leclerc is in front by the end of lap 1",
+            "body": f"Leclerc started second and led at the end of the first lap, with Hamilton second and Antonelli third. Antonelli moved up to second on lap 11 and stayed within {top_gap:.1f} seconds of Leclerc until the first stops.",
+            "from": 1,
+            "to": 22,
+            "focus": ["LEC", "ANT", "HAM"],
+            "stats": [
+                {"value": "L1", "label": "Leclerc in front"},
+                {"value": "25", "label": "Laps led before his first stop"},
+                {"value": f"{gaps[('ANT', 25)]:.1f}s", "label": "Antonelli behind on lap 25"},
+            ],
+            "notes": [
+                {"lap": 5, "text": "Albon: 10-second penalty, collision with Bearman at turn 6"},
+                {"lap": 7, "text": "Hamilton: 5-second penalty, false start"},
+                {"lap": 22, "text": "Virtual safety car: marshals on track at turn 10"},
+            ],
+            "how": "Running order is taken at each lap completion, so a pass is dated to the first lap that ends in the new order. Gaps are the first OpenF1 sample after a lap starts. The data does not show how the places changed on lap 1.",
+            "featuredLap": 1,
+        },
+        {
+            "id": "stops",
+            "kicker": "Laps 23–35",
+            "title": "Antonelli stays out and leads for ten laps",
+            "body": "Russell and Hamilton stopped on lap 23, just after a virtual safety car, and Leclerc on lap 25. Antonelli stayed out until lap 35 and led the ten laps in between, on a set of medium tyres that was 35 laps old when he finally stopped.",
+            "from": 23,
+            "to": 35,
+            "focus": ["ANT", "LEC", "RUS", "HAM"],
+            "stats": [
+                {"value": "26–35", "label": "Antonelli leads"},
+                {"value": "35", "label": "Laps on his first set of tyres"},
+                {"value": f"{gaps[('LEC', 35)]:.1f}s", "label": "Leclerc behind on lap 35"},
+            ],
+            "notes": [],
+            "how": "Stops are recorded OpenF1 pit events and stint lengths come from the stint table. The data does not say why Antonelli stayed out.",
+        },
+        {
+            "id": "antonelli",
+            "kicker": "Laps 36–47",
+            "title": "Antonelli stops twice in three laps",
+            "body": f"Antonelli rejoined second after his stop on lap 35, {gaps[('ANT', 36)]:.1f} seconds behind Leclerc, and had closed to {gaps[('ANT', 41)]:.1f} by lap 41. His stop on lap 41 took {slow_stop:.1f} seconds, about 12 more than the others around him, and he came out sixth. He stopped again on lap 43 and was tenth a lap later.",
+            "from": 36,
+            "to": 47,
+            "focus": ["ANT", "LEC", "RUS", "HAM"],
+            "stats": [
+                {"value": f"{slow_stop:.1f}s", "label": "Antonelli's lap-41 stop"},
+                {"value": "P2 → P10", "label": "Antonelli, lap 41 to lap 44"},
+                {"value": "L47", "label": "5-second track-limits penalty"},
+            ],
+            "notes": [
+                {"lap": 39, "text": "Virtual safety car: marshals on track at turn 9"},
+                {"lap": 47, "text": "Antonelli: 5-second penalty, track limits"},
+            ],
+            "how": "Stop times are OpenF1 pit durations; the other front-runners' stops lasted 28.3 to 29.8 seconds. The data records no cause for the long stop or for the second stop two laps later.",
+        },
+        {
+            "id": "safety-car",
+            "kicker": "Laps 47–52",
+            "title": "A safety car moves Russell up to second",
+            "body": "Verstappen, running third, was out after lap 46. A safety car came out on lap 48 and Leclerc, Hamilton and Norris stopped for soft tyres. Russell had stopped on lap 34 and did not come in, so he went from fourth to second, ahead of Hamilton. The last lap took Leclerc and Russell over 140 seconds each.",
+            "from": 47,
+            "to": 52,
+            "focus": ["LEC", "RUS", "HAM", "NOR"],
+            "stats": [
+                {"value": "L48", "label": "Safety car"},
+                {"value": "P4 → P2", "label": "Russell, lap 46 to lap 49"},
+                {"value": f"{gaps[('RUS', 52)]:.1f}s", "label": "Russell behind Leclerc on lap 52"},
+            ],
+            "notes": [
+                {"lap": 48, "text": "Safety car: marshals on track at turn 15"},
+                {"lap": 51, "text": "Lapped cars may overtake the safety car"},
+            ],
+            "how": "The data shows when the stops and safety-car periods happened. It does not show what the teams decided or how much time either stop saved. Places during a safety car are running order, not racing.",
+        },
+        {
+            "id": "field",
+            "kicker": "Behind the podium",
+            "title": "Colapinto climbs ten places",
+            "body": "Franco Colapinto went from 19th on the grid to ninth, and Sergio Pérez from 20th to 14th. Oscar Piastri started eighth, stopped on lap 2 and finished 11th. Antonelli crossed the line ninth on the road and is classified 15th. Three cars did not finish: Hülkenberg, Albon and Verstappen.",
+            "from": 1,
+            "to": 52,
+            "focus": ["COL", "PER", "PIA", "ANT"],
+            "stats": [
+                {"value": f"+{d['grid'] - d['finish']}", "label": d["name"].split()[-1]} for d in gains
+            ],
+            "notes": [
+                {"lap": 38, "text": "Stroll: 5-second penalty, track limits"},
+                {"lap": 40, "text": "Stroll: 5-second penalty, track limits (fifth offence)"},
+                {"lap": 42, "text": "Stroll: 5-second penalty, track limits (sixth offence)"},
+            ],
+            "how": "Places gained compare the starting grid with the official classification. Antonelli's road position is the running order at the end of lap 52; the data does not break down the classification change. Penalties are stewards' messages during the race.",
+            "showMovement": True,
+        },
+    ]
+
+    return {
+        "headline": "Leclerc led 42 of 52 laps, while pole-sitter Antonelli finished fifteenth",
+        "dek": "Antonelli led ten laps in the middle, then stopped twice in three laps and fell from second to tenth. A safety car on lap 48 put Russell ahead of Hamilton for second at Silverstone.",
+        "chapters": chapters,
+    }
+
+
+def check_silverstone(base: dict) -> None:
+    """Every claim the Silverstone copy makes, asserted against the data."""
+    slug = base["slug"]
+    by_code = {d["code"]: d for d in base["drivers"]}
+    pos = base["positions"]
+    gaps = base["_gaps"]
+    assert base["totalLaps"] == 52
+    assert [(s["code"], s["from"], s["to"]) for s in base["spells"]] == [
+        ("LEC", 1, 25), ("ANT", 26, 35), ("LEC", 36, 52),
+    ]
+    assert 25 + (52 - 36 + 1) == 42  # "led 42 of 52 laps"
+    assert [d["code"] for d in base["drivers"][:3]] == ["LEC", "RUS", "HAM"]
+    assert [by_code[c]["quali"] for c in ("ANT", "LEC", "HAM", "VER", "PIA")] == [1, 2, 3, 7, 8]
+    assert by_code["LEC"]["qualiMs"] - by_code["ANT"]["qualiMs"] == 175
+    assert by_code["HAM"]["qualiMs"] - by_code["ANT"]["qualiMs"] == 347
+    assert (by_code["ANT"]["grid"], by_code["ANT"]["finish"]) == (1, 15)
+    assert by_code["ANT"]["status"] == "Finished"
+    assert (by_code["PIA"]["grid"], by_code["PIA"]["finish"]) == (8, 11)
+    assert [(by_code[c]["grid"], by_code[c]["finish"]) for c in ("COL", "PER")] == [(19, 9), (20, 14)]
+    assert [d["code"] for d in sorted(base["drivers"], key=lambda d: d["finish"] - d["grid"])[:3]] == ["COL", "PER", "GAS"]
+    assert {c for c, d in by_code.items() if d["status"] == "Retired"} == {"HUL", "ALB", "VER"}
+    assert (by_code["VER"]["laps"], by_code["ALB"]["laps"], by_code["HUL"]["laps"]) == (46, 43, 36)
+
+    # Lap 1 and the opening stint
+    assert (pos["LEC"][0], pos["HAM"][0], pos["ANT"][0]) == (1, 2, 3)
+    assert pos["ANT"][9] == 3 and all(pos["ANT"][i] == 2 for i in range(10, 25))
+    assert round(max(gaps[("ANT", lap)] for lap in range(11, 26)), 1) == 4.6
+    assert pos["PIA"][1] == 21
+
+    # Stops
+    racing = {(s["code"], s["lap"]) for s in base["stops"]}
+    assert not any(s["redFlag"] for s in base["stops"])
+    assert {("RUS", 23), ("HAM", 23), ("LEC", 25), ("ANT", 35), ("ANT", 41), ("ANT", 43),
+            ("RUS", 34), ("LEC", 48), ("HAM", 48), ("NOR", 48), ("PIA", 2)} <= racing
+    assert sorted(s["lap"] for s in base["stops"] if s["code"] == "RUS") == [23, 34]
+    assert not any(s["code"] == "ANT" and s["lap"] > 35 and s["lap"] not in (41, 43) for s in base["stops"])
+    stints = [r for r in rows_for("stints", slug) if r["driver"] == "ANT"]
+    assert (stints[0]["compound"], stints[0]["end_lap"]) == ("MEDIUM", "35")
+    assert round(pit_seconds(slug, "ANT", 41), 1) == 41.2
+    others = [pit_seconds(slug, c, l) for c, l in
+              (("LEC", 25), ("RUS", 34), ("NOR", 38), ("LEC", 48), ("HAM", 48), ("NOR", 48), ("RUS", 23), ("ANT", 35))]
+    assert 28.3 <= min(others) and max(others) <= 29.8 and 41.2 - 29.8 > 11.3  # "about 12 more"
+
+    # Antonelli's slide
+    assert pos["ANT"][40] == 2 and pos["ANT"][41] == 6 and pos["ANT"][43] == 10
+    assert round(gaps[("ANT", 36)], 1) == 7.1 and round(gaps[("ANT", 41)], 1) == 3.5
+    assert round(gaps[("LEC", 35)], 1) == 13.1 and round(gaps[("ANT", 25)], 1) == 2.8
+    assert pos["ANT"][51] == 9
+
+    # Safety car and the reshuffle
+    assert pos["VER"][45] == 3 and pos["VER"][46] is None
+    assert [pos["RUS"][i] for i in (45, 46, 47, 48)] == [4, 3, 3, 2]
+    assert [pos["HAM"][i] for i in (46, 47, 48)] == [2, 2, 3]
+    assert base["bands"] == [
+        {"kind": "vsc", "from": 22, "to": 22},
+        {"kind": "vsc", "from": 39, "to": 39},
+        {"kind": "sc", "from": 48, "to": 51},
+        {"kind": "sc", "from": 51, "to": 52},
+    ]
+    assert not base["rainLaps"] and not base["_compounds"] & {"INTERMEDIATE", "WET"}
+    laps52 = {r["driver"]: float(r["lap_time_s"]) for r in rows_for("pace_evolution", slug)
+              if int(float(r["lap_number"])) == 52 and r["lap_time_s"]}
+    assert laps52["LEC"] > 140 and laps52["RUS"] > 140
+    fastest = next(r for r in read(CURATED / "race_results.csv")
+                   if r["race_id"] == slug and r["driver_id"] == "antonelli")
+    assert float(fastest["fastest_lap_rank"]) == 1.0  # not used in copy; kept to document Antonelli's pace
+
+    # Race-control messages and the laps they were issued on
+    def laps_of(needle: str) -> list[int]:
+        return [int(float(r["lap_number"])) for r in base["_control"]
+                if needle in r["detail"].upper() and "PENALTY SERVED" not in r["detail"].upper()]
+
+    assert laps_of("10 SECOND TIME PENALTY FOR CAR 23 (ALB)") == [5]
+    assert laps_of("TURN 6 INCIDENT INVOLVING CARS 23 (ALB) AND 87 (BEA)")[0] == 3
+    assert laps_of("5 SECOND TIME PENALTY FOR CAR 44 (HAM) - FALSE START") == [7]
+    assert laps_of("5 SECOND TIME PENALTY FOR CAR 18 (STR) - TRACK LIMITS") == [38, 40, 42]
+    assert laps_of("5 SECOND TIME PENALTY FOR CAR 12 (ANT) - TRACK LIMITS") == [47]
+    assert laps_of("MARSHALS ON TRACK AT TURN 10") == [22]
+    assert laps_of("MARSHALS ON TRACK AT TURN 9") == [39]
+    assert laps_of("MARSHALS ON TRACK AT TURN 15") == [48]
+    assert laps_of("LAPPED CARS MAY NOW OVERTAKE THE SAFETY CAR") == [51]
+    assert laps_of("STR) - TRACK LIMITS (5TH OFFENCE)") and laps_of("STR) - TRACK LIMITS (6TH OFFENCE)")
+
+
+STORIES = {
+    "2026-12-zandvoort": (zandvoort_story, check_copy),
+    "2026-09-silverstone": (silverstone_story, check_silverstone),
+}
 
 
 def main() -> None:
